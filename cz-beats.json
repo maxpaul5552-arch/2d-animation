@@ -1,0 +1,302 @@
+[
+ {
+  "sec": "0. Cold open (about 40 s)",
+  "narr": "November 2023. A man walks into a federal courtroom in Seattle.",
+  "visual": "a courthouse at dusk, a small figure with a backpack walking up the steps."
+ },
+ {
+  "sec": "0. Cold open (about 40 s)",
+  "narr": "He built the biggest cryptocurrency exchange on Earth. And he is about to say two words in front of a judge: \"guilty.\"",
+  "visual": "a courtroom, an empty witness chair, a gavel, a speech bubble with a single word, GUILTY."
+ },
+ {
+  "sec": "0. Cold open (about 40 s)",
+  "narr": "Two years later, a president will wipe the slate clean. In between: a four-month prison sentence, a four-billion-dollar fine, and one of the strangest comebacks in modern business.",
+  "visual": "a calendar flipping, a prison door, a pile of coins, a pen signing a document."
+ },
+ {
+  "sec": "0. Cold open (about 40 s)",
+  "narr": "This is the story of Changpeng Zhao, known as CZ, and the company called Binance.",
+  "visual": "title card, THE MAN WHO BUILT BINANCE."
+ },
+ {
+  "sec": "1. A kid from Jiangsu (about 1 min)",
+  "narr": "Changpeng Zhao was born in 1977 in Ganyu, in China's Jiangsu province.",
+  "visual": "a small town by a river, a boy with a school bag."
+ },
+ {
+  "sec": "1. A kid from Jiangsu (about 1 min)",
+  "narr": "In 1989, when he was about twelve, his family moved to Canada. They settled in Vancouver.",
+  "visual": "an airplane over the Pacific, a rainy Vancouver street with mountains behind it."
+ },
+ {
+  "sec": "1. A kid from Jiangsu (about 1 min)",
+  "narr": "Money was tight. Young CZ worked a counter at McDonald's and later a gas station. Not exactly the start you expect for a future billionaire.",
+  "visual": "a boy in a paper hat at a fast-food counter, a gas pump, a small piggy bank."
+ },
+ {
+  "sec": "1. A kid from Jiangsu (about 1 min)",
+  "narr": "But he was good at numbers and even better at computers. He went to McGill University in Montreal and studied computer science.",
+  "visual": "a snowy campus, a laptop covered in stickers."
+ },
+ {
+  "sec": "2. The speed guy (about 1.5 min)",
+  "narr": "Here is the thing CZ was great at: making computers trade really, really fast.",
+  "visual": "a stock ticker racing across the screen, a tiny stopwatch."
+ },
+ {
+  "sec": "2. The speed guy (about 1.5 min)",
+  "narr": "Imagine a lemonade stand where everyone shouts what they will pay and what they will sell for. Someone has to match the buyer and the seller, instantly, without mistakes. That job is called an order-matching system. CZ built one during an internship in Tokyo, at a company working for the Tokyo Stock Exchange.",
+  "visual": "a lemonade stand with buyers on the left, sellers on the right, and a robot arm pairing them up."
+ },
+ {
+  "sec": "2. The speed guy (about 1.5 min)",
+  "narr": "Then he spent four years at Bloomberg Tradebook, writing software for futures trading.",
+  "visual": "an office tower, a desk with three monitors, a calendar with four years crossed off."
+ },
+ {
+  "sec": "2. The speed guy (about 1.5 min)",
+  "narr": "In 2005 he moved to Shanghai and started his own company, Fusion Systems, which built fast trading software.",
+  "visual": "a Shanghai skyline at night, a small office with a sign that reads FUSION."
+ },
+ {
+  "sec": "2. The speed guy (about 1.5 min)",
+  "narr": "By now he knew exactly how a marketplace works. He just didn't know yet which marketplace he would build.",
+  "visual": "a blank storefront with a \"coming soon\" paper sign."
+ },
+ {
+  "sec": "3. Meeting bitcoin (about 1.5 min)",
+  "narr": "Then came bitcoin. Here is bitcoin explained like you're five. Imagine a game with its own made-up coins. Nobody owns the game. Nobody prints the coins. Everyone keeps a copy of the score book, so nobody can cheat by changing it.",
+  "visual": "a group of kids around a giant shared notebook, each holding a copy; coins glowing in the middle."
+ },
+ {
+  "sec": "3. Meeting bitcoin (about 1.5 min)",
+  "narr": "CZ saw it and thought: this is a marketplace problem. If people want these coins, they need a place to swap them for real money. A place like a currency booth at an airport.",
+  "visual": "an airport currency booth, one side showing a bitcoin symbol, the other dollars."
+ },
+ {
+  "sec": "3. Meeting bitcoin (about 1.5 min)",
+  "narr": "He joined Blockchain.info, a bitcoin company, as one of the first people on the team, and led its development for about eight months.",
+  "visual": "a tiny three-person team around a table."
+ },
+ {
+  "sec": "3. Meeting bitcoin (about 1.5 min)",
+  "narr": "Then he became the chief technology officer of OKCoin, an exchange, for under a year.",
+  "visual": "a desk with a nameplate reading CTO, a calendar with a year torn off."
+ },
+ {
+  "sec": "3. Meeting bitcoin (about 1.5 min)",
+  "narr": "Now he had seen how exchanges are built from the inside. And he thought he could build a better one.",
+  "visual": "a blueprint unrolling on a desk."
+ },
+ {
+  "sec": "4. Binance is born (about 1.5 min)",
+  "narr": "In July 2017, Binance launched.",
+  "visual": "a bright logo-free storefront opening its doors, a ribbon being cut."
+ },
+ {
+  "sec": "4. Binance is born (about 1.5 min)",
+  "narr": "To fund it, the team sold its own digital token, BNB, in what is called an initial coin offering. It raised about 15 million dollars. Trading started eleven days later.",
+  "visual": "a calendar with eleven days crossed off, a cash register opening."
+ },
+ {
+  "sec": "4. Binance is born (about 1.5 min)",
+  "narr": "What is BNB? Think of arcade tokens. If you pay for your games with the arcade's own tokens, you get a discount. BNB worked a bit like that for trading fees.",
+  "visual": "an arcade, a kid holding a handful of tokens, a \"20% OFF\" sign."
+ },
+ {
+  "sec": "4. Binance is born (about 1.5 min)",
+  "narr": "Then the crypto boom of 2017 hit, and Binance grew like a weed. In about eight months it became the biggest crypto exchange in the world by trading volume.",
+  "visual": "a bar chart; one small bar races past all the others."
+ },
+ {
+  "sec": "4. Binance is born (about 1.5 min)",
+  "narr": "Fast, cheap, easy. That was the pitch. And it worked.",
+  "visual": "a line of people with phones, queuing at a glowing booth."
+ },
+ {
+  "sec": "5. Growth first (about 1.5 min)",
+  "narr": "But a marketplace that grows this fast has a problem. Imagine a huge nightclub that gets popular overnight. Thousands of people want in. The owner has a choice: check every ID at the door, which is slow, or wave people in, which is fast.",
+  "visual": "a nightclub with a long line, a bouncer holding a clipboard, a second door with no bouncer."
+ },
+ {
+  "sec": "5. Growth first (about 1.5 min)",
+  "narr": "For a crypto exchange, \"checking ID\" has a name: know-your-customer rules. And a bigger rule behind it: anti-money-laundering programs. The goal is to stop criminals from using the marketplace to move dirty money.",
+  "visual": "a magnifying glass over a ledger; a red flag on one transaction."
+ },
+ {
+  "sec": "5. Growth first (about 1.5 min)",
+  "narr": "In 2019 Binance opened a separate US exchange, Binance.US, to serve American customers.",
+  "visual": "two storefronts side by side, one with a small flag."
+ },
+ {
+  "sec": "5. Growth first (about 1.5 min)",
+  "narr": "Later, US authorities said Binance had put growth ahead of these rules. In 2023, the company admitted it had not run an effective anti-money-laundering program. It also admitted to running an unlicensed money-transmitting business and to breaking sanctions law.",
+  "visual": "a courtroom stamp reading ADMITTED on a stack of papers."
+ },
+ {
+  "sec": "6. The FTX earthquake (about 1.5 min)",
+  "narr": "Meanwhile, in November 2022, the crypto world cracked.",
+  "visual": "a glass tower with a crack running up its side."
+ },
+ {
+  "sec": "6. The FTX earthquake (about 1.5 min)",
+  "narr": "A rival exchange called FTX ran into trouble. FTX had its own token, called FTT. Its sister trading firm, Alameda, held a lot of it.",
+  "visual": "two buildings joined by a bridge, a pile of tokens in the second building."
+ },
+ {
+  "sec": "6. The FTX earthquake (about 1.5 min)",
+  "narr": "On November 6, CZ announced on social media that Binance would sell its FTT holdings. Customers got scared and rushed to pull money out of FTX. This is called a bank run. You may remember those from the story of J.P. Morgan.",
+  "visual": "a queue outside a glass tower, hands reaching for coins; a tiny Morgan portrait hanging on the wall."
+ },
+ {
+  "sec": "6. The FTX earthquake (about 1.5 min)",
+  "narr": "FTX could not give everyone their money back. It collapsed within days. Years later, FTX's own lawyers sued Binance, CZ and others, claiming that money paid out in an earlier deal should be returned. That is an allegation in a lawsuit, not a verdict.",
+  "visual": "a pile of paper labeled ALLEGATION with a question mark, a scale tilted."
+ },
+ {
+  "sec": "6. The FTX earthquake (about 1.5 min)",
+  "narr": "And here is the thing: that same earthquake made regulators look hard at the biggest exchange of all.",
+  "visual": "a pair of giant eyes turning toward the Binance storefront."
+ },
+ {
+  "sec": "7. \"Guilty\" (about 1.5 min)",
+  "narr": "On November 21, 2023, the US government announced a deal.",
+  "visual": "a calendar page, NOV 21, a courthouse behind it."
+ },
+ {
+  "sec": "7. \"Guilty\" (about 1.5 min)",
+  "narr": "Binance agreed to plead guilty and pay about 4.3 billion dollars. That is a lot of lemonade.",
+  "visual": "a mountain of lemonade stands made of gold coins."
+ },
+ {
+  "sec": "7. \"Guilty\" (about 1.5 min)",
+  "narr": "CZ pleaded guilty too, but to one charge: not keeping an effective anti-money-laundering program.",
+  "visual": "a clean sheet with one line highlighted."
+ },
+ {
+  "sec": "7. \"Guilty\" (about 1.5 min)",
+  "narr": "Here is that in mall words. Imagine the biggest mall in the world. Millions of shoppers. And not enough security guards to spot the pickpockets sneaking through. The charge was about the guards. It was not about stealing from the shoppers.",
+  "visual": "a giant mall, three tiny guards, a few shadowy figures slipping past them."
+ },
+ {
+  "sec": "7. \"Guilty\" (about 1.5 min)",
+  "narr": "He paid a fine of 50 million dollars and stepped down as boss. A new boss, Richard Teng, took the desk.",
+  "visual": "a nameplate sliding off a desk, a new one being screwed on."
+ },
+ {
+  "sec": "8. Four months (about 1 min)",
+  "narr": "On April 30, 2024, a judge in Seattle decided how long he would go to prison.",
+  "visual": "a courthouse, a calendar page flipping to APRIL 30."
+ },
+ {
+  "sec": "8. Four months (about 1 min)",
+  "narr": "Prosecutors asked for three years. His lawyers asked for no prison time at all. The judge landed somewhere in the middle: four months.",
+  "visual": "a seesaw with \"3 YEARS\" on one side and \"NO PRISON\" on the other, balanced at four months."
+ },
+ {
+  "sec": "8. Four months (about 1 min)",
+  "narr": "He served most of it at a federal prison in Lompoc, California, finished at a halfway house, and walked out on September 27, 2024.",
+  "visual": "a small prison gate, four months crossed off a calendar, an open door."
+ },
+ {
+  "sec": "9. The pardon (about 1.5 min)",
+  "narr": "Then came October 2025.",
+  "visual": "the White House columns, a pen over a document."
+ },
+ {
+  "sec": "9. The pardon (about 1.5 min)",
+  "narr": "On October 23, the White House announced that President Donald Trump had given CZ a full pardon. Here is what a pardon is, explained like you're five. Imagine a red mark in your school record. A pardon is the principal saying: the mark is forgiven. But nobody can un-ring the bell. The day still happened, and so did the time he already served.",
+  "visual": "a school record card with a red mark; a stamp reading PARDONED on top, the mark still faintly visible."
+ },
+ {
+  "sec": "9. The pardon (about 1.5 min)",
+  "narr": "The White House said the case had been part of the previous administration's \"war on crypto,\" and that there had been no fraud allegation and no identifiable victim.",
+  "visual": "a podium with a speech bubble labeled WHITE HOUSE SAYS."
+ },
+ {
+  "sec": "9. The pardon (about 1.5 min)",
+  "narr": "Critics, including Senator Elizabeth Warren, called it corruption, pointing to a two-billion-dollar investment that Binance helped arrange in a crypto company backed by the Trump family. Trump said he never met CZ and that he gave the pardon at the request of \"a lot of very good people.\"",
+  "visual": "two sides of a courtroom aisle, each holding a sign."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "And just days ago, the story took one more turn.",
+  "visual": "a calendar page, OCTOBER 29, 2026, a red circle around it."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "On Thursday, October 29, someone emptied wallets at Binance. About 6.3 billion dollars in bitcoin and other digital currency, gone in a matter of minutes. That is less time than a cartoon episode.",
+  "visual": "ten pipes leaving a glass vault, a clock whose hand sweeps through twenty minutes."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "Here is how to picture it. An exchange keeps most of its coins in a locked basement, and a smaller amount in a cash register upstairs, so customers can take money out quickly. Binance's leaders said the thieves hit its own wallets, not customers' individual accounts.",
+  "visual": "a basement vault with a padlock; upstairs, a cash register with coins pouring out."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "Binance paused withdrawals. Then it said it had set aside enough to cover 90 percent of the missing money, and promised customers would be paid back in full.",
+  "visual": "company coins sliding across a table to refill the vault, a small \"WITHDRAWALS PAUSED\" sign."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "How did they get in? Binance first said it seemed to start with an engineer's laptop that had been compromised, and later said investigators had found more ways in. Think of a burglar who steals the janitor's key, then finds a few more doors.",
+  "visual": "a janitor's keyring on a hook, a hand taking it; then three more doors lighting up."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "And who did it? The FBI said on Saturday, October 31, that North Korean hackers did, a unit nicknamed TraderTraitor, the same group it blamed for an earlier 1.5-billion-dollar theft from another exchange, Bybit, last year. Blockchain-analysis firms say the pattern fits. Binance has not said who did it. And President Trump said, \"We don't know if it's North Korea.\"",
+  "visual": "a world map with a question mark over one country; labels ANALYSTS SAY, REPORTS SAY, BINANCE: NOT CONFIRMED."
+ },
+ {
+  "sec": "10. One more thing: last week (about 1.5 min)",
+  "narr": "That is where things stand today. The facts may change.",
+  "visual": "a clock, a sticky note reading \"AS OF NOV 2, 2026\"."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "Let's add it up.",
+  "visual": "a chalkboard, a hand writing numbers."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "A kid from Jiangsu moved to Canada, flipped burgers, learned to code, and built a marketplace that became the largest of its kind in the world.",
+  "visual": "a staircase made of pieces from the earlier scenes: a counter, a laptop, a trading screen, a glowing exchange."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "And then the rules caught up.",
+  "visual": "a speeding car, a speed camera flash."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "First the rules. Then the locks. A marketplace that holds other people's money has to get both right: follow the rules, and keep the vault safe.",
+  "visual": "a vault door with two locks, one labeled RULES, one labeled SECURITY."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "Every fast-growing marketplace faces the same choice as the nightclub owner: grow now and fix the rules later, or check every ID at the door. Binance's story, in its own admission, is what happens when growth runs ahead of the rules.",
+  "visual": "the nightclub again, a long line; the bouncer finally holding up a hand."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "Remember J.P. Morgan? In 1907 one banker became the system. Crypto has its own version of that story: one marketplace so big that its choices shook everyone else, as the FTX collapse showed. The difference is that Morgan was asked by the government. CZ was never asked. He just built something so large that everyone had to take notice.",
+  "visual": "two portraits on a wall, an old banker and a laptop, linked by a thin string."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "In March 2026, Forbes estimated his net worth at about 110 billion dollars. CZ says that number is way off.",
+  "visual": "a big number counter rolling up, a maple leaf."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "So here is the question to keep in your pocket: when one company becomes the place where millions of people keep their money, who is responsible for making sure it follows the rules?",
+  "visual": "a pocket, a small glowing question mark."
+ },
+ {
+  "sec": "11. What the story teaches (about 1.5 min)",
+  "narr": "Thanks for watching. Next, we open another case.",
+  "visual": "end card, THE MONEY CASE, a magnifying glass over a coin."
+ }
+]

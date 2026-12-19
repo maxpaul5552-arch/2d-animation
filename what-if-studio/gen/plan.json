@@ -1,0 +1,475 @@
+{
+ "style": "LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+ "items": [
+  {
+   "id": "c01",
+   "beat": 1,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A long queue of worried 1900s New Yorkers in dark coats and bowler hats outside a stone bank at dusk, slow push-in, gas lamps glowing. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B01",
+   "ref": "gen/refs/c01-B01.jpg",
+   "what": "A long queue of worried 1900s New Yorkers in dark coats and bowler hats outside a stone bank at dusk, slow push-in, gas lamps glowing."
+  },
+  {
+   "id": "c02",
+   "beat": 2,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Close on a heavy iron shutter grille slamming down over a bank door while a crowd waves little paper books, shaking camera. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "S2",
+   "ref": "gen/refs/c02-S2.jpg",
+   "what": "Close on a heavy iron shutter grille slamming down over a bank door while a crowd waves little paper books, shaking camera."
+  },
+  {
+   "id": "c03",
+   "beat": 4,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: An old cartoon banker with a big white moustache in a dark suit plays solitaire calmly at a desk in a warm library while chaos is implied by a distant window glow, slow push-in. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "S3",
+   "ref": "gen/refs/c03-S3.jpg",
+   "what": "An old cartoon banker with a big white moustache in a dark suit plays solitaire calmly at a desk in a warm library while chaos is implied by a distant window glow, slow push-in."
+  },
+  {
+   "id": "c04",
+   "beat": 12,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A black steam locomotive racing across a wide prairie at sunset, smoke trailing, telegraph poles flashing past. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B12",
+   "ref": "gen/refs/c04-B12.jpg",
+   "what": "A black steam locomotive racing across a wide prairie at sunset, smoke trailing, telegraph poles flashing past."
+  },
+  {
+   "id": "c05",
+   "beat": 17,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Rows of electric light bulbs switching on one after another along a dark 1890s city street, warm glow spreading. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B17",
+   "ref": "gen/refs/c05-B17.jpg",
+   "what": "Rows of electric light bulbs switching on one after another along a dark 1890s city street, warm glow spreading."
+  },
+  {
+   "id": "c06",
+   "beat": 21,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A steel vault door swinging open to reveal a shrinking stack of gold bars, then empty shelves, tense lighting. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B21",
+   "ref": "gen/refs/c06-B21.jpg",
+   "what": "A steel vault door swinging open to reveal a shrinking stack of gold bars, then empty shelves, tense lighting."
+  },
+  {
+   "id": "c07",
+   "beat": 27,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Molten steel pouring from a giant ladle in a smoky mill, orange sparks, silhouettes of workers. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B27",
+   "ref": "gen/refs/c07-B27.jpg",
+   "what": "Molten steel pouring from a giant ladle in a smoky mill, orange sparks, silhouettes of workers."
+  },
+  {
+   "id": "c08",
+   "beat": 26,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Two cartoon businessmen shake hands over a bare wooden table in a dim office, no papers, camera circling slowly. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B26",
+   "ref": "gen/refs/c08-B26.jpg",
+   "what": "Two cartoon businessmen shake hands over a bare wooden table in a dim office, no papers, camera circling slowly."
+  },
+  {
+   "id": "c09",
+   "beat": 31,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A courtroom: nine small judges in black robes raise hands, a wooden gavel strikes, dust in the light. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B31",
+   "ref": "gen/refs/c09-B31.jpg",
+   "what": "A courtroom: nine small judges in black robes raise hands, a wooden gavel strikes, dust in the light."
+  },
+  {
+   "id": "c10",
+   "beat": 32,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A snowy 1900s city street at night, cold windows, empty coal carts, slow tracking shot. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B32",
+   "ref": "gen/refs/c10-B32.jpg",
+   "what": "A snowy 1900s city street at night, cold windows, empty coal carts, slow tracking shot."
+  },
+  {
+   "id": "c11",
+   "beat": 49,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Bankers in dark suits file into a candle-lit library; a brass key turns in the heavy door lock; camera moves to the keyhole. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "S6",
+   "ref": "gen/refs/c11-S6.jpg",
+   "what": "Bankers in dark suits file into a candle-lit library; a brass key turns in the heavy door lock; camera moves to the keyhole."
+  },
+  {
+   "id": "c12",
+   "beat": 51,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Sunrise through library windows over bankers asleep in chairs, one old man with a white moustache still awake at a desk. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "S9",
+   "ref": "gen/refs/c12-S9.jpg",
+   "what": "Sunrise through library windows over bankers asleep in chairs, one old man with a white moustache still awake at a desk."
+  },
+  {
+   "id": "c13",
+   "beat": 58,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A huge steamship being launched, a champagne bottle smashing on its hull, crowd cheering, sea spray. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B58",
+   "ref": "gen/refs/c13-B58.jpg",
+   "what": "A huge steamship being launched, a champagne bottle smashing on its hull, crowd cheering, sea spray."
+  },
+  {
+   "id": "c14",
+   "beat": 61,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A night train winding through marsh toward an island, men in tweed hunting coats with no guns stepping onto a pier. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B61",
+   "ref": "gen/refs/c14-B61.jpg",
+   "what": "A night train winding through marsh toward an island, men in tweed hunting coats with no guns stepping onto a pier."
+  },
+  {
+   "id": "c15",
+   "beat": 63,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A congressional hearing room: a frail old man in a witness chair, a row of serious politicians on a high bench, slow zoom. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B63",
+   "ref": "gen/refs/c15-B63.jpg",
+   "what": "A congressional hearing room: a frail old man in a witness chair, a row of serious politicians on a high bench, slow zoom."
+  },
+  {
+   "id": "c16",
+   "beat": 66,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Flags at half mast in front of a columned stock exchange, a slow line of mourners in black walking by at dusk. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B66",
+   "ref": "gen/refs/c16-B66.jpg",
+   "what": "Flags at half mast in front of a columned stock exchange, a slow line of mourners in black walking by at dusk."
+  },
+  {
+   "id": "c17",
+   "beat": 70,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A grand marble building with tall columns at dawn, great doors opening and warm light spilling out. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "S11",
+   "ref": "gen/refs/c17-S11.jpg",
+   "what": "A grand marble building with tall columns at dawn, great doors opening and warm light spilling out."
+  },
+  {
+   "id": "c18",
+   "beat": 72,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: In a school cafeteria a cartoon kid takes one coin from a big glass jar labelled with a red cross and writes in a ledger. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B72",
+   "ref": "gen/refs/c18-B72.jpg",
+   "what": "In a school cafeteria a cartoon kid takes one coin from a big glass jar labelled with a red cross and writes in a ledger."
+  },
+  {
+   "id": "c19",
+   "beat": 67,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: Calendar pages flying from 1907 to 1913 over a city skyline changing from gas lamps to electric lights. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B67",
+   "ref": "gen/refs/c19-B67.jpg",
+   "what": "Calendar pages flying from 1907 to 1913 over a city skyline changing from gas lamps to electric lights."
+  },
+  {
+   "id": "c20",
+   "beat": 76,
+   "kind": "clip",
+   "seconds": 8,
+   "prompt": "Animate this exact picture as the first frame. Keep the same characters, objects, colours, camera angle and style as the first frame; do not redesign anything. Action for 4 seconds, one simple movement: A lemonade stand at golden hour, a coin spinning in the air above it, a big question mark of light appearing. Slow, smooth, cartoon motion. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B76",
+   "ref": "gen/refs/c20-B76.jpg",
+   "what": "A lemonade stand at golden hour, a coin spinning in the air above it, a big question mark of light appearing."
+  },
+  {
+   "id": "i01",
+   "beat": 6,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A cozy brick townhouse in Hartford, Connecticut in 1837, a small boy at an upstairs window, evening light. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B06",
+   "ref": "gen/refs/i01-B06.jpg",
+   "what": "A cozy brick townhouse in Hartford, Connecticut in 1837, a small boy at an upstairs window, evening light."
+  },
+  {
+   "id": "i02",
+   "beat": 7,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A foggy 1850s London street with a bank office window, two men at ledgers, gas lamps. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B07",
+   "ref": "gen/refs/i02-B07.jpg",
+   "what": "A foggy 1850s London street with a bank office window, two men at ledgers, gas lamps."
+  },
+  {
+   "id": "i03",
+   "beat": 8,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A boy with a suitcase covered in travel stickers boarding a steamship, Swiss mountains painted on a poster behind him. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B08",
+   "ref": "gen/refs/i03-B08.jpg",
+   "what": "A boy with a suitcase covered in travel stickers boarding a steamship, Swiss mountains painted on a poster behind him."
+  },
+  {
+   "id": "i04",
+   "beat": 8,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A snowy Swiss alpine boarding school building with a boy looking out of a window. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B08",
+   "ref": "gen/refs/i04-B08.jpg",
+   "what": "A snowy Swiss alpine boarding school building with a boy looking out of a window."
+  },
+  {
+   "id": "i05",
+   "beat": 8,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A German university town with a clock tower, students with books in cobbled streets. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B08",
+   "ref": "gen/refs/i05-B08.jpg",
+   "what": "A German university town with a clock tower, students with books in cobbled streets."
+  },
+  {
+   "id": "i06",
+   "beat": 9,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A bright lemonade stand, a child handing coins to a smiling man in a suit, stylised simple shapes. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B09",
+   "ref": "gen/refs/i06-B09.jpg",
+   "what": "A bright lemonade stand, a child handing coins to a smiling man in a suit, stylised simple shapes."
+  },
+  {
+   "id": "i07",
+   "beat": 12,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A map-like top-down view of railroad tracks multiplying across a landscape, tiny red crosses where they fail. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B12",
+   "ref": "gen/refs/i07-B12.jpg",
+   "what": "A map-like top-down view of railroad tracks multiplying across a landscape, tiny red crosses where they fail."
+  },
+  {
+   "id": "i08",
+   "beat": 13,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A messy boardroom table of arguing men that goes quiet as one calm man sits down. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B13",
+   "ref": "gen/refs/i08-B13.jpg",
+   "what": "A messy boardroom table of arguing men that goes quiet as one calm man sits down."
+  },
+  {
+   "id": "i09",
+   "beat": 15,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A brass nameplate on a heavy wooden door reading a firm name, close-up, no readable words. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B15",
+   "ref": "gen/refs/i09-B15.jpg",
+   "what": "A brass nameplate on a heavy wooden door reading a firm name, close-up, no readable words."
+  },
+  {
+   "id": "i10",
+   "beat": 16,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: Two cartoon light bulbs glaring at each other, one with wild hair, one with round glasses. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B16",
+   "ref": "gen/refs/i10-B16.jpg",
+   "what": "Two cartoon light bulbs glaring at each other, one with wild hair, one with round glasses."
+  },
+  {
+   "id": "i11",
+   "beat": 19,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A government treasury building with a tiny shrinking pile of gold in the window. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B19",
+   "ref": "gen/refs/i11-B19.jpg",
+   "what": "A government treasury building with a tiny shrinking pile of gold in the window."
+  },
+  {
+   "id": "i12",
+   "beat": 20,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A dollar bill with a tiny gold bar stapled to it, many hands reaching for it. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B20",
+   "ref": "gen/refs/i12-B20.jpg",
+   "what": "A dollar bill with a tiny gold bar stapled to it, many hands reaching for it."
+  },
+  {
+   "id": "i13",
+   "beat": 22,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: Three men around a table, a ship visible in the window, a handshake between two of them. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B22",
+   "ref": "gen/refs/i13-B22.jpg",
+   "what": "Three men around a table, a ship visible in the window, a handshake between two of them."
+  },
+  {
+   "id": "i14",
+   "beat": 25,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A steel mill chimney line at dusk, a small stern man with white hair and beard in front. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B25",
+   "ref": "gen/refs/i14-B25.jpg",
+   "what": "A steel mill chimney line at dusk, a small stern man with white hair and beard in front."
+  },
+  {
+   "id": "i15",
+   "beat": 28,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A lemon tree, lemonade stands and a road, each stamped with the same red seal. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B28",
+   "ref": "gen/refs/i15-B28.jpg",
+   "what": "A lemon tree, lemonade stands and a road, each stamped with the same red seal."
+  },
+  {
+   "id": "i16",
+   "beat": 29,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A cartoon president with a big moustache and round glasses holding a big stick, looking at a large map. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B29",
+   "ref": "gen/refs/i16-B29.jpg",
+   "what": "A cartoon president with a big moustache and round glasses holding a big stick, looking at a large map."
+  },
+  {
+   "id": "i17",
+   "beat": 30,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A playground with a single tall fence around swings and slides, a price tag hanging from a swing. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B30",
+   "ref": "gen/refs/i17-B30.jpg",
+   "what": "A playground with a single tall fence around swings and slides, a price tag hanging from a swing."
+  },
+  {
+   "id": "i18",
+   "beat": 33,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: Coal bosses and miners sitting on opposite sides of one long table, a calm man in the middle. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B33",
+   "ref": "gen/refs/i18-B33.jpg",
+   "what": "Coal bosses and miners sitting on opposite sides of one long table, a calm man in the middle."
+  },
+  {
+   "id": "i19",
+   "beat": 35,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: An art gallery with framed paintings, a lone man in a dark suit walking slowly with hands behind his back. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B35",
+   "ref": "gen/refs/i19-B35.jpg",
+   "what": "An art gallery with framed paintings, a lone man in a dark suit walking slowly with hands behind his back."
+  },
+  {
+   "id": "i20",
+   "beat": 36,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: An Italian-style marble library with a wall of golden book spines and a tiny desk in the middle. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B36",
+   "ref": "gen/refs/i20-B36.jpg",
+   "what": "An Italian-style marble library with a wall of golden book spines and a tiny desk in the middle."
+  },
+  {
+   "id": "i21",
+   "beat": 37,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A young woman librarian with a notebook beside a world map covered in red pins. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B37",
+   "ref": "gen/refs/i21-B37.jpg",
+   "what": "A young woman librarian with a notebook beside a world map covered in red pins."
+  },
+  {
+   "id": "i22",
+   "beat": 40,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A pile of copper coins with a hand grabbing at it, a stock certificate showing a copper mine. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B40",
+   "ref": "gen/refs/i22-B40.jpg",
+   "what": "A pile of copper coins with a hand grabbing at it, a stock certificate showing a copper mine."
+  },
+  {
+   "id": "i23",
+   "beat": 43,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: Two bank vaults side by side: a big full one and a small half-empty one with a cheerful sign. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B43",
+   "ref": "gen/refs/i23-B43.jpg",
+   "what": "Two bank vaults side by side: a big full one and a small half-empty one with a cheerful sign."
+  },
+  {
+   "id": "i24",
+   "beat": 45,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A long chain of dominoes falling, a single hand stopping the chain. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B45",
+   "ref": "gen/refs/i24-B45.jpg",
+   "what": "A long chain of dominoes falling, a single hand stopping the chain."
+  },
+  {
+   "id": "i25",
+   "beat": 47,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A noisy stock exchange floor with traders shouting, a big clock, bills flying. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B47",
+   "ref": "gen/refs/i25-B47.jpg",
+   "what": "A noisy stock exchange floor with traders shouting, a big clock, bills flying."
+  },
+  {
+   "id": "i26",
+   "beat": 52,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A telegram on a president's desk with a bold APPROVED stamp coming down. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B52",
+   "ref": "gen/refs/i26-B52.jpg",
+   "what": "A telegram on a president's desk with a bold APPROVED stamp coming down."
+  },
+  {
+   "id": "i27",
+   "beat": 55,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A fireman with a white moustache aiming a hose at a burning building, a SOLD sign on the next house. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B55",
+   "ref": "gen/refs/i27-B55.jpg",
+   "what": "A fireman with a white moustache aiming a hose at a burning building, a SOLD sign on the next house."
+  },
+  {
+   "id": "i28",
+   "beat": 60,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A circular congress chamber with warm lamps and curved rows of desks. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B60",
+   "ref": "gen/refs/i28-B60.jpg",
+   "what": "A circular congress chamber with warm lamps and curved rows of desks."
+  },
+  {
+   "id": "i29",
+   "beat": 65,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: A web of red threads joining many portraits to one gold circle in the middle. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B65",
+   "ref": "gen/refs/i29-B65.jpg",
+   "what": "A web of red threads joining many portraits to one gold circle in the middle."
+  },
+  {
+   "id": "i30",
+   "beat": 69,
+   "kind": "image",
+   "prompt": "Create a new picture in exactly the same drawing style, palette and character designs as the reference image. Scene: Two lawmakers at a desk, a map of the whole country with twelve glowing dots. LOOK GUIDE (keep identical in every clip and image): flat 2D animated cartoon, thick dark navy outlines, flat colour fills with one soft shadow side, warm rim light on edges facing the light. Palette: dusk sky from purple to orange, warm yellow lamp light, dark teal and plum shadows, muted stone and wood. Main banker: elderly man, slicked white hair, big white moustache, round red nose, charcoal suit, white shirt, red tie. Other bankers: dark suits, simple round faces, some in top hats or bowlers. Crowds are dark silhouettes in long coats. Round-headed, simple faces with dot eyes. No text, no logos, no real people, no speech, no photorealism. 16:9. ",
+   "ref_shot": "B69",
+   "ref": "gen/refs/i30-B69.jpg",
+   "what": "Two lawmakers at a desk, a map of the whole country with twelve glowing dots."
+  }
+ ]
+}

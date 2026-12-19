@@ -1,0 +1,874 @@
+{
+ "id": "MorganFull",
+ "slug": "morgan-full",
+ "topic": "J.P. Morgan explained like you are 5",
+ "title": [
+  "J.P. MORGAN",
+  "THE BANKER WHO WAS THE FED"
+ ],
+ "fps": 30,
+ "tail": 2.5,
+ "shots": [
+  {
+   "id": "B01",
+   "size": "0. Cold open",
+   "set": "",
+   "key": 30,
+   "note": "Wall Street at dusk, a long queue outside a bank (built, S1)."
+  },
+  {
+   "id": "S2",
+   "size": "0. Cold open",
+   "set": "",
+   "key": 30,
+   "note": "bank door, grille half down, NO CASH sign (built, S2)."
+  },
+  {
+   "id": "B03",
+   "size": "0. Cold open",
+   "set": "",
+   "key": 30,
+   "note": "an empty phone on a desk, a dusty rule book labeled \"WHAT TO DO IN A PANIC\", with blank pages."
+  },
+  {
+   "id": "S3",
+   "size": "0. Cold open",
+   "set": "",
+   "key": 30,
+   "note": "Morgan at his desk, calm, playing solitaire (built, S3)."
+  },
+  {
+   "id": "S1",
+   "size": "0. Cold open",
+   "set": "",
+   "key": 30,
+   "note": "title card, THE BANKER WHO WAS THE FED."
+  },
+  {
+   "id": "B06",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 30,
+   "note": "a Hartford townhouse, a small boy at a window."
+  },
+  {
+   "id": "B07",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 30,
+   "note": "two men at a desk with ledgers, a London street outside."
+  },
+  {
+   "id": "B08",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 30,
+   "note": "a boy with a suitcase covered in stamps, a ship."
+  },
+  {
+   "id": "B09",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 56,
+   "note": "a lemonade stand; coins flowing in, slightly more flowing back."
+  },
+  {
+   "id": "B10",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 50,
+   "note": "lemonade stands morph into locomotives, light bulbs, and steel beams."
+  },
+  {
+   "id": "B11",
+   "size": "1. A rich kid with a very big idea",
+   "set": "",
+   "key": 40,
+   "note": "a classroom; one kid with a stack of pencils, a line of classmates, each handing over a pencil."
+  },
+  {
+   "id": "B12",
+   "size": "2. The railroad fixer",
+   "set": "",
+   "key": 44,
+   "note": "a map with rails multiplying, red crosses appearing."
+  },
+  {
+   "id": "B13",
+   "size": "2. The railroad fixer",
+   "set": "",
+   "key": 44,
+   "note": "a messy table of arguing men; Morgan sits; they go quiet."
+  },
+  {
+   "id": "B14",
+   "size": "2. The railroad fixer",
+   "set": "",
+   "key": 40,
+   "note": "a stamped paper reading REORGANIZED, with a tiny white moustache drawn on it."
+  },
+  {
+   "id": "B15",
+   "size": "2. The railroad fixer",
+   "set": "",
+   "key": 24,
+   "note": "a brass plate going up on a door."
+  },
+  {
+   "id": "B16",
+   "size": "3. The man who put the lights on",
+   "set": "",
+   "key": 30,
+   "note": "two light bulbs, one wearing Edison's hair, one wearing glasses, each glaring at the other."
+  },
+  {
+   "id": "B17",
+   "size": "3. The man who put the lights on",
+   "set": "",
+   "key": 30,
+   "note": "two hands pulling together two electric plugs, a socket glowing between them."
+  },
+  {
+   "id": "B18",
+   "size": "3. The man who put the lights on",
+   "set": "",
+   "key": 30,
+   "note": "a bulb with Morgan's moustache drawn in the filament."
+  },
+  {
+   "id": "B19",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 40,
+   "note": "a vault, gold bars dwindling on a shelf."
+  },
+  {
+   "id": "B20",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 30,
+   "note": "a dollar bill with a tiny gold bar stapled to it; a crowd of hands all reaching for the bar."
+  },
+  {
+   "id": "B21",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 30,
+   "note": "a calendar, a clock, a nervous man in a stovepipe hat."
+  },
+  {
+   "id": "B22",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 30,
+   "note": "Morgan, Belmont, and the president around a table; a ship in the window."
+  },
+  {
+   "id": "B23",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 34,
+   "note": "a pen, a contract, ships carrying crates across the ocean."
+  },
+  {
+   "id": "B24",
+   "size": "4. The day Morgan rescued the government",
+   "set": "",
+   "key": 30,
+   "note": "newspaper headlines in two columns, cheers and boos."
+  },
+  {
+   "id": "B25",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 30,
+   "note": "a smoky steel mill, a small Scottish man in front."
+  },
+  {
+   "id": "B26",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 30,
+   "note": "two men shake hands over a table with no papers on it."
+  },
+  {
+   "id": "B27",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 44,
+   "note": "a counter ticking up toward a billion; factories joining together."
+  },
+  {
+   "id": "B28",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 40,
+   "note": "lemon tree, stands, a road, all with the same stamp."
+  },
+  {
+   "id": "B29",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 30,
+   "note": "a mustached president with a big stick, looking at a big map."
+  },
+  {
+   "id": "B30",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 44,
+   "note": "a playground with a single huge fence around it and a price tag on the swing."
+  },
+  {
+   "id": "B31",
+   "size": "5. The man who built the biggest company on Earth",
+   "set": "",
+   "key": 50,
+   "note": "a courtroom, a gavel, a five-four vote shown as nine little figures."
+  },
+  {
+   "id": "B32",
+   "size": "6. Morgan, the peacemaker",
+   "set": "",
+   "key": 30,
+   "note": "a snowy city, empty coal bins."
+  },
+  {
+   "id": "B33",
+   "size": "6. Morgan, the peacemaker",
+   "set": "",
+   "key": 30,
+   "note": "bosses and miners sitting at one long table."
+  },
+  {
+   "id": "B34",
+   "size": "6. Morgan, the peacemaker",
+   "set": "",
+   "key": 30,
+   "note": "a president's door, with a sign swinging from SUE to HELP."
+  },
+  {
+   "id": "B35",
+   "size": "7. The man with the library",
+   "set": "",
+   "key": 30,
+   "note": "Morgan wandering a gallery, hands behind his back."
+  },
+  {
+   "id": "B36",
+   "size": "7. The man with the library",
+   "set": "",
+   "key": 30,
+   "note": "a marble library, a wall of golden spines, a tiny desk in the middle."
+  },
+  {
+   "id": "B37",
+   "size": "7. The man with the library",
+   "set": "",
+   "key": 30,
+   "note": "a young woman with a notebook, a world map with pins."
+  },
+  {
+   "id": "B38",
+   "size": "7. The man with the library",
+   "set": "",
+   "key": 30,
+   "note": "the library door, slightly open, light on the floor."
+  },
+  {
+   "id": "B39",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "the same Wall Street dusk as the cold open."
+  },
+  {
+   "id": "B40",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a pile of copper coins, a hand grabbing at them."
+  },
+  {
+   "id": "B41",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a falling graph, a banker's face going white."
+  },
+  {
+   "id": "B42",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a classroom, hands shooting up, one teacher holding a tiny cash box."
+  },
+  {
+   "id": "B43",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "two vaults side by side: a big full one, and a small half-empty one with a cheerful sign saying HIGHER INTEREST."
+  },
+  {
+   "id": "B44",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a shuttered bank, a crowd standing in the street."
+  },
+  {
+   "id": "B45",
+   "size": "8. The panic",
+   "set": "",
+   "key": 40,
+   "note": "dominoes, a hand stopping the chain."
+  },
+  {
+   "id": "S4",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "two bank fronts, one lit with a tick, one dark with a cross (built, S4)."
+  },
+  {
+   "id": "B47",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a trading floor, a city hall clock, stacks of money moving."
+  },
+  {
+   "id": "S5",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "Morgan's study, bankers filing in (built, S5)."
+  },
+  {
+   "id": "S6",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "the key turning in the lock (built, S6), Morgan pocketing it (built, S7)."
+  },
+  {
+   "id": "S7",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "the key turning in the lock (built, S6), Morgan pocketing it (built, S7)."
+  },
+  {
+   "id": "B50",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a long table of frowning bankers, each one looking at the clock; Morgan sits quietly, with the solitaire cards."
+  },
+  {
+   "id": "S8",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a signature, ticks stamped down the page (built, S8). Dawn through the window, bankers asleep (built, S9)."
+  },
+  {
+   "id": "S9",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a signature, ticks stamped down the page (built, S8). Dawn through the window, bankers asleep (built, S9)."
+  },
+  {
+   "id": "B52",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a telegram, a president's desk, a stamped APPROVED."
+  },
+  {
+   "id": "S10",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "the calm street from the cold open (built, S10)."
+  },
+  {
+   "id": "B54",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "Morgan, huge, standing over a tiny city."
+  },
+  {
+   "id": "B55",
+   "size": "8. The panic",
+   "set": "",
+   "key": 30,
+   "note": "a fireman with a moustache holding a hose, looking at a \"SOLD\" sign on the building next door."
+  },
+  {
+   "id": "B56",
+   "size": "9. The ship that was not his fault",
+   "set": "",
+   "key": 30,
+   "note": "a ship's bow, a champagne bottle, a crowd."
+  },
+  {
+   "id": "B57",
+   "size": "9. The ship that was not his fault",
+   "set": "",
+   "key": 40,
+   "note": "an org chart: Morgan, IMM, White Star, a ship, each arrow a little smaller."
+  },
+  {
+   "id": "B58",
+   "size": "9. The ship that was not his fault",
+   "set": "",
+   "key": 30,
+   "note": "a ticket, an envelope marked CANCELLED, a train station clock."
+  },
+  {
+   "id": "B59",
+   "size": "9. The ship that was not his fault",
+   "set": "",
+   "key": 30,
+   "note": "Morgan at the edge of a crowd, looking away."
+  },
+  {
+   "id": "B60",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 30,
+   "note": "a congressional chamber, a calendar page flipping to 1908."
+  },
+  {
+   "id": "B61",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 30,
+   "note": "a train at night, men in hunting coats carrying no guns."
+  },
+  {
+   "id": "B62",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 34,
+   "note": "a draft with \"PLAN\" stamped, then a red \"NO\"."
+  },
+  {
+   "id": "B63",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 30,
+   "note": "an old man in a big chair, a row of congressmen in front."
+  },
+  {
+   "id": "B64",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 30,
+   "note": "a gold bar on a table, a spotlight."
+  },
+  {
+   "id": "B65",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 36,
+   "note": "a web of threads between portraits, all joined at one point."
+  },
+  {
+   "id": "B66",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 30,
+   "note": "a train of mourners, flags at half-staff, the stock exchange quiet for the morning."
+  },
+  {
+   "id": "B67",
+   "size": "10. The bill comes due",
+   "set": "",
+   "key": 48,
+   "note": "a quick montage: railroad, light bulb, steel mill, vault, library, each framed in a small card that flips over to the next."
+  },
+  {
+   "id": "B68",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 30,
+   "note": "a Congress chamber, lamps lit."
+  },
+  {
+   "id": "B69",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 30,
+   "note": "two lawmakers at a desk, a map of the country with twelve dots."
+  },
+  {
+   "id": "S11",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 30,
+   "note": "a timeline: 1907, a line, 1913, six years counting (built, S11)."
+  },
+  {
+   "id": "S12",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 30,
+   "note": "a columned building drawing itself on (built, S12)."
+  },
+  {
+   "id": "B72",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 34,
+   "note": "a school cafeteria; a big glass jar labeled EMERGENCY; a kid takes one coin and writes in a ledger."
+  },
+  {
+   "id": "B73",
+   "size": "11. Six years later",
+   "set": "",
+   "key": 30,
+   "note": "the lit window of a columned building, a quiet street in front."
+  },
+  {
+   "id": "B74",
+   "size": "12. The strange ending",
+   "set": "",
+   "key": 22,
+   "note": "Morgan's desk, the pendant light turning off."
+  },
+  {
+   "id": "B75",
+   "size": "12. The strange ending",
+   "set": "",
+   "key": 30,
+   "note": "the library doors, a little sign reading OPEN TO THE PUBLIC."
+  },
+  {
+   "id": "B76",
+   "size": "12. The strange ending",
+   "set": "",
+   "key": 30,
+   "note": "a lemonade stand, a coin, a question mark."
+  }
+ ],
+ "edit": [
+  {
+   "shot": "B01",
+   "at": "s:0"
+  },
+  {
+   "shot": "S2",
+   "at": "s:3.63"
+  },
+  {
+   "shot": "B03",
+   "at": "s:10.13"
+  },
+  {
+   "shot": "S3",
+   "at": "s:15.71"
+  },
+  {
+   "shot": "S1",
+   "at": "s:18.85"
+  },
+  {
+   "shot": "B06",
+   "at": "s:29.27"
+  },
+  {
+   "shot": "B07",
+   "at": "s:38.21"
+  },
+  {
+   "shot": "B08",
+   "at": "s:49.09"
+  },
+  {
+   "shot": "B09",
+   "at": "s:56.97"
+  },
+  {
+   "shot": "B10",
+   "at": "s:70.35"
+  },
+  {
+   "shot": "B11",
+   "at": "s:80.07"
+  },
+  {
+   "shot": "B12",
+   "at": "s:102.61"
+  },
+  {
+   "shot": "B13",
+   "at": "s:111.93"
+  },
+  {
+   "shot": "B14",
+   "at": "s:127.29"
+  },
+  {
+   "shot": "B15",
+   "at": "s:138.01"
+  },
+  {
+   "shot": "B16",
+   "at": "s:143.77"
+  },
+  {
+   "shot": "B17",
+   "at": "s:156.61"
+  },
+  {
+   "shot": "B18",
+   "at": "s:168.69"
+  },
+  {
+   "shot": "B19",
+   "at": "s:176.17"
+  },
+  {
+   "shot": "B20",
+   "at": "s:183.05"
+  },
+  {
+   "shot": "B21",
+   "at": "s:197.65"
+  },
+  {
+   "shot": "B22",
+   "at": "s:216.83"
+  },
+  {
+   "shot": "B23",
+   "at": "s:234.53"
+  },
+  {
+   "shot": "B24",
+   "at": "s:248.11"
+  },
+  {
+   "shot": "B25",
+   "at": "s:258.95"
+  },
+  {
+   "shot": "B26",
+   "at": "s:269.57"
+  },
+  {
+   "shot": "B27",
+   "at": "s:283.65"
+  },
+  {
+   "shot": "B28",
+   "at": "s:296.15"
+  },
+  {
+   "shot": "B29",
+   "at": "s:304.25"
+  },
+  {
+   "shot": "B30",
+   "at": "s:310.35"
+  },
+  {
+   "shot": "B31",
+   "at": "s:332.57"
+  },
+  {
+   "shot": "B32",
+   "at": "s:350.65"
+  },
+  {
+   "shot": "B33",
+   "at": "s:370.21"
+  },
+  {
+   "shot": "B34",
+   "at": "s:376.73"
+  },
+  {
+   "shot": "B35",
+   "at": "s:382.57"
+  },
+  {
+   "shot": "B36",
+   "at": "s:386.85"
+  },
+  {
+   "shot": "B37",
+   "at": "s:406.55"
+  },
+  {
+   "shot": "B38",
+   "at": "s:424.33"
+  },
+  {
+   "shot": "B39",
+   "at": "s:427.89"
+  },
+  {
+   "shot": "B40",
+   "at": "s:430.99"
+  },
+  {
+   "shot": "B41",
+   "at": "s:443.73"
+  },
+  {
+   "shot": "B42",
+   "at": "s:448.65"
+  },
+  {
+   "shot": "B43",
+   "at": "s:462.23"
+  },
+  {
+   "shot": "B44",
+   "at": "s:483.17"
+  },
+  {
+   "shot": "B45",
+   "at": "s:491.83"
+  },
+  {
+   "shot": "S4",
+   "at": "s:495.85"
+  },
+  {
+   "shot": "B47",
+   "at": "s:509.61"
+  },
+  {
+   "shot": "S5",
+   "at": "s:523.13"
+  },
+  {
+   "shot": "S6",
+   "at": "s:524.87"
+  },
+  {
+   "shot": "S7",
+   "at": "s:532.87"
+  },
+  {
+   "shot": "B50",
+   "at": "s:541.47"
+  },
+  {
+   "shot": "S8",
+   "at": "s:563.99"
+  },
+  {
+   "shot": "S9",
+   "at": "s:566.77"
+  },
+  {
+   "shot": "B52",
+   "at": "s:570.37"
+  },
+  {
+   "shot": "S10",
+   "at": "s:587.03"
+  },
+  {
+   "shot": "B54",
+   "at": "s:591.19"
+  },
+  {
+   "shot": "B55",
+   "at": "s:604.01"
+  },
+  {
+   "shot": "B56",
+   "at": "s:626.47"
+  },
+  {
+   "shot": "B57",
+   "at": "s:630.25"
+  },
+  {
+   "shot": "B58",
+   "at": "s:638.19"
+  },
+  {
+   "shot": "B59",
+   "at": "s:646.23"
+  },
+  {
+   "shot": "B60",
+   "at": "s:652.67"
+  },
+  {
+   "shot": "B61",
+   "at": "s:663.99"
+  },
+  {
+   "shot": "B62",
+   "at": "s:680.69"
+  },
+  {
+   "shot": "B63",
+   "at": "s:688.65"
+  },
+  {
+   "shot": "B64",
+   "at": "s:701.47"
+  },
+  {
+   "shot": "B65",
+   "at": "s:711.97"
+  },
+  {
+   "shot": "B66",
+   "at": "s:721.45"
+  },
+  {
+   "shot": "B67",
+   "at": "s:727.35"
+  },
+  {
+   "shot": "B68",
+   "at": "s:749.43"
+  },
+  {
+   "shot": "B69",
+   "at": "s:753.79"
+  },
+  {
+   "shot": "S11",
+   "at": "s:767.21"
+  },
+  {
+   "shot": "S12",
+   "at": "s:772.85"
+  },
+  {
+   "shot": "B72",
+   "at": "s:784.29"
+  },
+  {
+   "shot": "B73",
+   "at": "s:803.75"
+  },
+  {
+   "shot": "B74",
+   "at": "s:817.11"
+  },
+  {
+   "shot": "B75",
+   "at": "s:830.69"
+  },
+  {
+   "shot": "B76",
+   "at": "s:837.29"
+  }
+ ],
+ "fx": []
+}

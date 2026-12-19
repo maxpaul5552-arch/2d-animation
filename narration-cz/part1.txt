@@ -1,0 +1,69 @@
+November 2023. A man walks into a federal courtroom in Seattle.
+
+He built the biggest cryptocurrency exchange on Earth. And he is about to say two words in front of a judge: "guilty."
+
+Two years later, a president will wipe the slate clean. In between: a four-month prison sentence, a four-billion-dollar fine, and one of the strangest comebacks in modern business.
+
+This is the story of Changpeng Zhao, known as CZ, and the company called Binance.
+
+Changpeng Zhao was born in 1977 in Ganyu, in China's Jiangsu province.
+
+In 1989, when he was about twelve, his family moved to Canada. They settled in Vancouver.
+
+Money was tight. Young CZ worked a counter at McDonald's and later a gas station. Not exactly the start you expect for a future billionaire.
+
+But he was good at numbers and even better at computers. He went to McGill University in Montreal and studied computer science.
+
+Here is the thing CZ was great at: making computers trade really, really fast.
+
+Imagine a lemonade stand where everyone shouts what they will pay and what they will sell for. Someone has to match the buyer and the seller, instantly, without mistakes. That job is called an order-matching system. CZ built one during an internship in Tokyo, at a company working for the Tokyo Stock Exchange.
+
+Then he spent four years at Bloomberg Tradebook, writing software for futures trading.
+
+In 2005 he moved to Shanghai and started his own company, Fusion Systems, which built fast trading software.
+
+By now he knew exactly how a marketplace works. He just didn't know yet which marketplace he would build.
+
+Then came bitcoin.
+
+Here is bitcoin explained like you're five. Imagine a game with its own made-up coins. Nobody owns the game. Nobody prints the coins. Everyone keeps a copy of the score book, so nobody can cheat by changing it.
+
+CZ saw it and thought: this is a marketplace problem. If people want these coins, they need a place to swap them for real money. A place like a currency booth at an airport.
+
+He joined Blockchain.info, a bitcoin company, as one of the first people on the team, and led its development for about eight months.
+
+Then he became the chief technology officer of OKCoin, an exchange, for under a year.
+
+Now he had seen how exchanges are built from the inside. And he thought he could build a better one.
+
+In July 2017, Binance launched.
+
+To fund it, the team sold its own digital token, BNB, in what is called an initial coin offering. It raised about 15 million dollars. Trading started eleven days later.
+
+What is BNB? Think of arcade tokens. If you pay for your games with the arcade's own tokens, you get a discount. BNB worked a bit like that for trading fees.
+
+Then the crypto boom of 2017 hit, and Binance grew like a weed. In about eight months it became the biggest crypto exchange in the world by trading volume.
+
+Fast, cheap, easy. That was the pitch. And it worked.
+
+But a marketplace that grows this fast has a problem.
+
+Imagine a huge nightclub that gets popular overnight. Thousands of people want in. The owner has a choice: check every ID at the door, which is slow, or wave people in, which is fast.
+
+For a crypto exchange, "checking ID" has a name: know-your-customer rules. And a bigger rule behind it: anti-money-laundering programs. The goal is to stop criminals from using the marketplace to move dirty money.
+
+In 2019 Binance opened a separate US exchange, Binance.US, to serve American customers.
+
+Later, US authorities said Binance had put growth ahead of these rules. In 2023, the company admitted it had not run an effective anti-money-laundering program. It also admitted to running an unlicensed money-transmitting business and to breaking sanctions law.
+
+Meanwhile, in November 2022, the crypto world cracked.
+
+A rival exchange called FTX ran into trouble. FTX had its own token, called FTT. Its sister trading firm, Alameda, held a lot of it.
+
+On November 6, CZ announced on social media that Binance would sell its FTT holdings. Customers got scared and rushed to pull money out of FTX. This is called a bank run. You may remember those from the story of J.P. Morgan.
+
+FTX could not give everyone their money back. It collapsed within days. Years later, FTX's own lawyers sued Binance, CZ and others, claiming that money paid out in an earlier deal should be returned. That is an allegation in a lawsuit, not a verdict.
+
+And here is the thing: that same earthquake made regulators look hard at the biggest exchange of all.
+
+On November 21, 2023, the US government announced a deal.

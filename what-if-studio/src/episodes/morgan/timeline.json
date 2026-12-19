@@ -1,0 +1,229 @@
+{
+ "slug": "morgan",
+ "title": "NEW YORK, 1907 THE BANKER WHO WAS THE FED",
+ "fps": 30,
+ "total": 1136,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 128,
+   "t0": 0,
+   "t1": 128,
+   "line": "October 1907. New York's banks are running dry."
+  },
+  {
+   "shot": "S2",
+   "a": 128,
+   "b": 220,
+   "t0": 0,
+   "t1": 92,
+   "line": "Crowds line up to grab their cash."
+  },
+  {
+   "shot": "S3",
+   "a": 220,
+   "b": 326,
+   "t0": 0,
+   "t1": 106,
+   "line": "One man can stop it: J.P. Morgan."
+  },
+  {
+   "shot": "S4",
+   "a": 326,
+   "b": 439,
+   "t0": 0,
+   "t1": 113,
+   "line": "He saves one bank. He lets another fall."
+  },
+  {
+   "shot": "S5",
+   "a": 439,
+   "b": 624,
+   "t0": 0,
+   "t1": 185,
+   "line": "Then he calls every banker in the city to his library. The story goes he"
+  },
+  {
+   "shot": "S6",
+   "a": 624,
+   "b": 676,
+   "t0": 0,
+   "t1": 52,
+   "line": "locked the door, and"
+  },
+  {
+   "shot": "S7",
+   "a": 676,
+   "b": 725,
+   "t0": 0,
+   "t1": 49,
+   "line": "pocketed the key."
+  },
+  {
+   "shot": "S8",
+   "a": 725,
+   "b": 844,
+   "t0": 0,
+   "t1": 119,
+   "line": "Nobody leaves until they agree to a rescue. By"
+  },
+  {
+   "shot": "S9",
+   "a": 844,
+   "b": 906,
+   "t0": 0,
+   "t1": 62,
+   "line": "morning, they do. The"
+  },
+  {
+   "shot": "S10",
+   "a": 906,
+   "b": 941,
+   "t0": 0,
+   "t1": 35,
+   "line": "panic ends."
+  },
+  {
+   "shot": "S11",
+   "a": 941,
+   "b": 1071,
+   "t0": 0,
+   "t1": 130,
+   "line": "Six years later, America builds its own Morgan: the"
+  },
+  {
+   "shot": "S12",
+   "a": 1071,
+   "b": 1136,
+   "t0": 0,
+   "t1": 65,
+   "line": "Federal Reserve."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "title, wide",
+   "key": 52,
+   "len": 128,
+   "first": 0,
+   "line": "October 1907. New York's banks are running dry.",
+   "note": "Wall Street at dusk: a long queue outside a bank, the title card over it"
+  },
+  {
+   "id": "S2",
+   "size": "medium",
+   "key": 26,
+   "len": 92,
+   "first": 128,
+   "line": "Crowds line up to grab their cash.",
+   "note": "the bank's door: a shutter half down, a sign reading NO CASH, hands thrusting passbooks"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 30,
+   "len": 106,
+   "first": 220,
+   "line": "One man can stop it: J.P. Morgan.",
+   "note": "Morgan behind his desk, calm, playing solitaire while the city panics; name tag J.P. MORGAN"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 36,
+   "len": 113,
+   "first": 326,
+   "line": "He saves one bank. He lets another fall.",
+   "note": "two bank fronts side by side: one lit with a tick, one dark with a cross"
+  },
+  {
+   "id": "S5",
+   "size": "wide",
+   "key": 34,
+   "len": 185,
+   "first": 439,
+   "line": "Then he calls every banker in the city to his library. The story goes he",
+   "note": "bankers file into the library, Morgan seated at the desk at the back"
+  },
+  {
+   "id": "S6",
+   "size": "macro insert",
+   "key": 24,
+   "len": 52,
+   "first": 624,
+   "line": "locked the door, and",
+   "note": "a key turns in the lock; the lock clunks shut"
+  },
+  {
+   "id": "S7",
+   "size": "medium over the shoulder",
+   "key": 28,
+   "len": 49,
+   "first": 676,
+   "line": "pocketed the key.",
+   "note": "Morgan pockets the key; bankers stare, a blurred banker fills the foreground"
+  },
+  {
+   "id": "S8",
+   "size": "top-down insert",
+   "key": 30,
+   "len": 119,
+   "first": 725,
+   "line": "Nobody leaves until they agree to a rescue. By",
+   "note": "an agreement paper, a pen signing, ticks stamping down the page"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 40,
+   "len": 62,
+   "first": 844,
+   "line": "morning, they do. The",
+   "note": "dawn through the window; bankers slumped asleep in chairs, Morgan still at the desk"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 40,
+   "len": 35,
+   "first": 906,
+   "line": "panic ends.",
+   "note": "the same street, calm: doors open, queue gone, lamps lit; tag PANIC OVER"
+  },
+  {
+   "id": "S11",
+   "size": "schematic",
+   "key": 40,
+   "len": 130,
+   "first": 941,
+   "line": "Six years later, America builds its own Morgan: the",
+   "note": "a timeline: 1907 draws across to 1913, six years counting"
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 60,
+   "len": 65,
+   "first": 1071,
+   "line": "Federal Reserve.",
+   "note": "a columned building draws on: THE FEDERAL RESERVE"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "shake",
+   "len": 6,
+   "amp": 8,
+   "f": 638
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.25,
+   "f": 747
+  }
+ ],
+ "audio": {}
+}

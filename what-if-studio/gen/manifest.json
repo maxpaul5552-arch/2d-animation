@@ -1,0 +1,344 @@
+{
+ "converted": [
+  {
+   "id": "c01",
+   "beat": 1,
+   "kind": "clip",
+   "file": "morgan-full/assets/c01.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c02",
+   "beat": 2,
+   "kind": "clip",
+   "file": "morgan-full/assets/c02.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c04",
+   "beat": 12,
+   "kind": "clip",
+   "file": "morgan-full/assets/c04.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c05",
+   "beat": 17,
+   "kind": "clip",
+   "file": "morgan-full/assets/c05.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c06",
+   "beat": 21,
+   "kind": "clip",
+   "file": "morgan-full/assets/c06.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c07",
+   "beat": 27,
+   "kind": "clip",
+   "file": "morgan-full/assets/c07.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c08",
+   "beat": 26,
+   "kind": "clip",
+   "file": "morgan-full/assets/c08.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c09",
+   "beat": 31,
+   "kind": "clip",
+   "file": "morgan-full/assets/c09.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c10",
+   "beat": 32,
+   "kind": "clip",
+   "file": "morgan-full/assets/c10.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c11",
+   "beat": 49,
+   "kind": "clip",
+   "file": "morgan-full/assets/c11.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c12",
+   "beat": 51,
+   "kind": "clip",
+   "file": "morgan-full/assets/c12.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c13",
+   "beat": 58,
+   "kind": "clip",
+   "file": "morgan-full/assets/c13.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c14",
+   "beat": 61,
+   "kind": "clip",
+   "file": "morgan-full/assets/c14.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c16",
+   "beat": 66,
+   "kind": "clip",
+   "file": "morgan-full/assets/c16.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c17",
+   "beat": 70,
+   "kind": "clip",
+   "file": "morgan-full/assets/c17.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c18",
+   "beat": 72,
+   "kind": "clip",
+   "file": "morgan-full/assets/c18.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c19",
+   "beat": 67,
+   "kind": "clip",
+   "file": "morgan-full/assets/c19.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "c20",
+   "beat": 76,
+   "kind": "clip",
+   "file": "morgan-full/assets/c20.mp4",
+   "seconds": 8.0
+  },
+  {
+   "id": "i01",
+   "beat": 6,
+   "kind": "image",
+   "file": "morgan-full/assets/i01.png",
+   "seconds": 0
+  },
+  {
+   "id": "i02",
+   "beat": 7,
+   "kind": "image",
+   "file": "morgan-full/assets/i02.png",
+   "seconds": 0
+  },
+  {
+   "id": "i03",
+   "beat": 8,
+   "kind": "image",
+   "file": "morgan-full/assets/i03.png",
+   "seconds": 0
+  },
+  {
+   "id": "i04",
+   "beat": 8,
+   "kind": "image",
+   "file": "morgan-full/assets/i04.png",
+   "seconds": 0
+  },
+  {
+   "id": "i05",
+   "beat": 8,
+   "kind": "image",
+   "file": "morgan-full/assets/i05.png",
+   "seconds": 0
+  },
+  {
+   "id": "i06",
+   "beat": 9,
+   "kind": "image",
+   "file": "morgan-full/assets/i06.png",
+   "seconds": 0
+  },
+  {
+   "id": "i07",
+   "beat": 12,
+   "kind": "image",
+   "file": "morgan-full/assets/i07.png",
+   "seconds": 0
+  },
+  {
+   "id": "i08",
+   "beat": 13,
+   "kind": "image",
+   "file": "morgan-full/assets/i08.png",
+   "seconds": 0
+  },
+  {
+   "id": "i09",
+   "beat": 15,
+   "kind": "image",
+   "file": "morgan-full/assets/i09.png",
+   "seconds": 0
+  },
+  {
+   "id": "i10",
+   "beat": 16,
+   "kind": "image",
+   "file": "morgan-full/assets/i10.png",
+   "seconds": 0
+  },
+  {
+   "id": "i11",
+   "beat": 19,
+   "kind": "image",
+   "file": "morgan-full/assets/i11.png",
+   "seconds": 0
+  },
+  {
+   "id": "i12",
+   "beat": 20,
+   "kind": "image",
+   "file": "morgan-full/assets/i12.png",
+   "seconds": 0
+  },
+  {
+   "id": "i13",
+   "beat": 22,
+   "kind": "image",
+   "file": "morgan-full/assets/i13.png",
+   "seconds": 0
+  },
+  {
+   "id": "i14",
+   "beat": 25,
+   "kind": "image",
+   "file": "morgan-full/assets/i14.png",
+   "seconds": 0
+  },
+  {
+   "id": "i15",
+   "beat": 28,
+   "kind": "image",
+   "file": "morgan-full/assets/i15.png",
+   "seconds": 0
+  },
+  {
+   "id": "i16",
+   "beat": 29,
+   "kind": "image",
+   "file": "morgan-full/assets/i16.png",
+   "seconds": 0
+  },
+  {
+   "id": "i17",
+   "beat": 30,
+   "kind": "image",
+   "file": "morgan-full/assets/i17.png",
+   "seconds": 0
+  },
+  {
+   "id": "i18",
+   "beat": 33,
+   "kind": "image",
+   "file": "morgan-full/assets/i18.png",
+   "seconds": 0
+  },
+  {
+   "id": "i19",
+   "beat": 35,
+   "kind": "image",
+   "file": "morgan-full/assets/i19.png",
+   "seconds": 0
+  },
+  {
+   "id": "i20",
+   "beat": 36,
+   "kind": "image",
+   "file": "morgan-full/assets/i20.png",
+   "seconds": 0
+  },
+  {
+   "id": "i21",
+   "beat": 37,
+   "kind": "image",
+   "file": "morgan-full/assets/i21.png",
+   "seconds": 0
+  },
+  {
+   "id": "i22",
+   "beat": 40,
+   "kind": "image",
+   "file": "morgan-full/assets/i22.png",
+   "seconds": 0
+  },
+  {
+   "id": "i23",
+   "beat": 43,
+   "kind": "image",
+   "file": "morgan-full/assets/i23.png",
+   "seconds": 0
+  },
+  {
+   "id": "i24",
+   "beat": 45,
+   "kind": "image",
+   "file": "morgan-full/assets/i24.png",
+   "seconds": 0
+  },
+  {
+   "id": "i25",
+   "beat": 47,
+   "kind": "image",
+   "file": "morgan-full/assets/i25.png",
+   "seconds": 0
+  },
+  {
+   "id": "i26",
+   "beat": 52,
+   "kind": "image",
+   "file": "morgan-full/assets/i26.png",
+   "seconds": 0
+  },
+  {
+   "id": "i27",
+   "beat": 55,
+   "kind": "image",
+   "file": "morgan-full/assets/i27.png",
+   "seconds": 0
+  },
+  {
+   "id": "i28",
+   "beat": 60,
+   "kind": "image",
+   "file": "morgan-full/assets/i28.png",
+   "seconds": 0
+  },
+  {
+   "id": "i29",
+   "beat": 65,
+   "kind": "image",
+   "file": "morgan-full/assets/i29.png",
+   "seconds": 0
+  },
+  {
+   "id": "i30",
+   "beat": 69,
+   "kind": "image",
+   "file": "morgan-full/assets/i30.png",
+   "seconds": 0
+  }
+ ],
+ "missing": [
+  "c03",
+  "c15"
+ ]
+}

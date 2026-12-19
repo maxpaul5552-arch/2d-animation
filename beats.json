@@ -1,0 +1,382 @@
+[
+ {
+  "sec": "0. Cold open (about 50 s)",
+  "narr": "October 1907. New York's banks are running dry.",
+  "visual": "Wall Street at dusk, a long queue outside a bank (built, S1)."
+ },
+ {
+  "sec": "0. Cold open (about 50 s)",
+  "narr": "Crowds line up to grab their cash. Not because they want to spend it. Because they are scared that tomorrow, it won't be there.",
+  "visual": "bank door, grille half down, NO CASH sign (built, S2)."
+ },
+ {
+  "sec": "0. Cold open (about 50 s)",
+  "narr": "There is no Federal Reserve to call. No emergency lender. No national plan.",
+  "visual": "an empty phone on a desk, a dusty rule book labeled \"WHAT TO DO IN A PANIC\", with blank pages."
+ },
+ {
+  "sec": "0. Cold open (about 50 s)",
+  "narr": "There is one man. And he doesn't work for the government.",
+  "visual": "Morgan at his desk, calm, playing solitaire (built, S3)."
+ },
+ {
+  "sec": "0. Cold open (about 50 s)",
+  "narr": "This is the story of J.P. Morgan: the banker who, for a few weeks, was America's central bank. All by himself. And the story of what the country did about it afterward.",
+  "visual": "title card, THE BANKER WHO WAS THE FED."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "John Pierpont Morgan was born in Hartford, Connecticut, on April 17, 1837. His family was already comfortable. Very comfortable.",
+  "visual": "a Hartford townhouse, a small boy at a window."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "His father, Junius, was a partner in a London bank, George Peabody and Company. So young John grew up learning one simple lesson: banking is a business, and the business is trust.",
+  "visual": "two men at a desk with ledgers, a London street outside."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "He was sent to school in Switzerland and Germany, because rich families did that. He came home with languages, good manners, and a head for numbers.",
+  "visual": "a boy with a suitcase covered in stamps, a ship."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "Here is how banking works, explained like you're five. Imagine you want to open a lemonade stand, but you have no money for lemons. A banker lends you the money. You pay it back with a little extra. The extra is the banker's pay.",
+  "visual": "a lemonade stand; coins flowing in, slightly more flowing back."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "Now imagine you could lend not to one stand, but to every stand in the country. Only instead of lemonade, the stands sell railroads, and electricity, and steel.",
+  "visual": "lemonade stands morph into locomotives, light bulbs, and steel beams."
+ },
+ {
+  "sec": "1. A rich kid with a very big idea (about 1.5 min)",
+  "narr": "Why would anyone hand their money to one banker? Think about the kid in your class who always keeps his promises. If he says he'll bring your pencil back, he does. After a few years, everyone lends him pencils, and he can lend them to everyone else. That kid was Morgan, only with railroads. His whole career was built on a reputation: when J.P. Morgan said yes, the deal got done.",
+  "visual": "a classroom; one kid with a stack of pencils, a line of classmates, each handing over a pencil."
+ },
+ {
+  "sec": "2. The railroad fixer (about 1.5 min)",
+  "narr": "In the 1800s, America was laying track as fast as it could. Too fast. Dozens of railroads competed, over-borrowed, and kept going broke.",
+  "visual": "a map with rails multiplying, red crosses appearing."
+ },
+ {
+  "sec": "2. The railroad fixer (about 1.5 min)",
+  "narr": "A bankrupt railroad was a mess: many owners, many fights, many lawyers. Morgan stepped in, got everyone to the table, cut the debt, and put his own people on the board. The railroad worked again. And the people who had lent money trusted Morgan more than before.",
+  "visual": "a messy table of arguing men; Morgan sits; they go quiet."
+ },
+ {
+  "sec": "2. The railroad fixer (about 1.5 min)",
+  "narr": "By the 1890s, the same idea even had a nickname. It was called \"Morganizing\" a company. You didn't want your company to fail. But if it did, you hoped Morgan would be the one to fix it.",
+  "visual": "a stamped paper reading REORGANIZED, with a tiny white moustache drawn on it."
+ },
+ {
+  "sec": "2. The railroad fixer (about 1.5 min)",
+  "narr": "His firm grew with him. By 1895 it carried his own name: J.P. Morgan and Company.",
+  "visual": "a brass plate going up on a door."
+ },
+ {
+  "sec": "3. The man who put the lights on (about 1 min)",
+  "narr": "Banks fix companies. But Morgan also liked to make them. Take electricity. In the 1880s, two electric companies were fighting each other: one built around Thomas Edison, one around Elihu Thomson.",
+  "visual": "two light bulbs, one wearing Edison's hair, one wearing glasses, each glaring at the other."
+ },
+ {
+  "sec": "3. The man who put the lights on (about 1 min)",
+  "narr": "In 1892 Morgan helped arrange a merger of the two. The result was a new company with a name you probably know: General Electric. Its first president came from the other side, Charles Coffin.",
+  "visual": "two hands pulling together two electric plugs, a socket glowing between them."
+ },
+ {
+  "sec": "3. The man who put the lights on (about 1 min)",
+  "narr": "And that was the Morgan way. Don't fight. Combine. Put one wise adult in charge. Then make sure the adult has your phone number.",
+  "visual": "a bulb with Morgan's moustache drawn in the filament."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "Now it gets wild. In the 1890s, the U.S. Treasury had a problem: its gold was running out.",
+  "visual": "a vault, gold bars dwindling on a shelf."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "Quick explainer. In those days, the dollar in your pocket was basically an IOU for gold. Every bill said, in effect, \"you can swap me for real gold.\" That works fine as long as nobody checks. It stops working the moment everyone checks at once.",
+  "visual": "a dollar bill with a tiny gold bar stapled to it; a crowd of hands all reaching for the bar."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "Back then, paper money could be swapped for gold. If too many people asked at once, the government could not pay. In early 1895 the Treasury's gold reserve was so low that officials feared they could not meet demand. One account says the Treasury Secretary warned the president that only about nine million dollars was left.",
+  "visual": "a calendar, a clock, a nervous man in a stovepipe hat."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "The government first tried to raise money by selling bonds to the public. That was too slow. So Morgan stepped up with a faster plan. He teamed up with August Belmont, who spoke for the Rothschild banking family in Europe, and together they would sell bonds that could be paid for in gold, in effect lending the government what it needed.",
+  "visual": "Morgan, Belmont, and the president around a table; a ship in the window."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "It needed a legal trick. Morgan found a Civil War-era law that let the government do the deal without Congress.  The deal was signed on February 8, 1895, and gold began to arrive.",
+  "visual": "a pen, a contract, ships carrying crates across the ocean."
+ },
+ {
+  "sec": "4. The day Morgan rescued the government (about 2 min)",
+  "narr": "The panic cooled. The Treasury was saved. And Morgan and his partners made a profit. That upset a lot of people. Why does a private banker get to rescue the country? And why does he get paid for it?",
+  "visual": "newspaper headlines in two columns, cheers and boos."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "Keep that question in your pocket. It comes back. In the late 1890s there was a king of steel: Andrew Carnegie. His steel was cheap, good, and everywhere.",
+  "visual": "a smoky steel mill, a small Scottish man in front."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "Morgan did not like fighting over prices. He liked order. So he made Carnegie an offer. Carnegie named his price: four hundred and eighty million dollars. Morgan agreed. By some accounts, there were no lawyers and no long contract.",
+  "visual": "two men shake hands over a table with no papers on it."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "In 1901 Morgan merged Carnegie's company with a pile of others and created U.S. Steel. It was announced as the first billion-dollar corporation in the world, with authorized capital of one point four billion dollars.",
+  "visual": "a counter ticking up toward a billion; factories joining together."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "Imagine you owned all the lemon trees, all the lemonade stands, and the road in between. That is the kind of company Morgan built.",
+  "visual": "lemon tree, stands, a road, all with the same stamp."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "The government noticed. President Theodore Roosevelt was not a man who liked being told something was too big to touch.",
+  "visual": "a mustached president with a big stick, looking at a big map."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "Here is what Roosevelt worried about, explained like you're five. Imagine one kid owns every swing, every slide, and every seesaw at the playground. He can charge whatever he likes to play. The other kids can complain, but where else would they go? That, said Roosevelt and many Americans, was the problem with trusts: a few giant companies, and no competition.",
+  "visual": "a playground with a single huge fence around it and a price tag on the swing."
+ },
+ {
+  "sec": "5. The man who built the biggest company on Earth (about 2 min)",
+  "narr": "In 1901 Morgan and railroad man James J. Hill formed Northern Securities, a company that controlled two huge railroads. In 1902 Roosevelt's government sued it under the Sherman Act, and in 1904 the Supreme Court ruled against it, five to four.",
+  "visual": "a courtroom, a gavel, a five-four vote shown as nine little figures."
+ },
+ {
+  "sec": "6. Morgan, the peacemaker (about 1 min)",
+  "narr": "Morgan was furious. But he also learned something: the country was changing. The days when one man could quietly shape a market were numbered. And yet, the same government needed him again. In 1902, coal miners went on strike. Winter was coming. Homes would freeze.",
+  "visual": "a snowy city, empty coal bins."
+ },
+ {
+  "sec": "6. Morgan, the peacemaker (about 1 min)",
+  "narr": "Morgan helped bring the mine owners to the table with the labor leader, John Mitchell, and the strike was settled that autumn.",
+  "visual": "bosses and miners sitting at one long table."
+ },
+ {
+  "sec": "6. Morgan, the peacemaker (about 1 min)",
+  "narr": "It showed a strange thing about the era. Presidents sued him in the morning and asked for his help in the afternoon.",
+  "visual": "a president's door, with a sign swinging from SUE to HELP."
+ },
+ {
+  "sec": "7. The man with the library (about 1.5 min)",
+  "narr": "Now let's meet the other Morgan. The one who collected beautiful things.",
+  "visual": "Morgan wandering a gallery, hands behind his back."
+ },
+ {
+  "sec": "7. The man with the library (about 1.5 min)",
+  "narr": "Morgan bought art, rare books, and old manuscripts by the room-full. In 1896 he got his first Gutenberg Bible, the famous first book printed with movable type.  He built a library next to his home in New York, designed by the architect Charles McKim and finished in 1906. It looked like an Italian palace.",
+  "visual": "a marble library, a wall of golden spines, a tiny desk in the middle."
+ },
+ {
+  "sec": "7. The man with the library (about 1.5 min)",
+  "narr": "To run it he hired a young librarian named Belle da Costa Greene in 1905. She became a major force in collecting for him: tracking down rare books and manuscripts around the world. Years later, her story would become better known. Born to a Black family, she lived her entire career passing as white.",
+  "visual": "a young woman with a notebook, a world map with pins."
+ },
+ {
+  "sec": "7. The man with the library (about 1.5 min)",
+  "narr": "Keep this room in mind. It matters in a minute.",
+  "visual": "the library door, slightly open, light on the floor."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Now we're back in October 1907.",
+  "visual": "the same Wall Street dusk as the cold open."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "It started with a gamble. A copper man named Augustus Heinze and his partners tried to corner the stock of a company called United Copper. A corner means you buy up nearly every share so the price has to go up.",
+  "visual": "a pile of copper coins, a hand grabbing at them."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "It failed. The stock crashed in two days. And Heinze was tied to banks.",
+  "visual": "a falling graph, a banker's face going white."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "When people hear that a bank is in trouble, they all run to get their money out at once. A bank only keeps a little cash on hand; it lends out the rest. So a run is like everyone in a classroom asking for their lunch money back in the same minute.",
+  "visual": "a classroom, hands shooting up, one teacher holding a tiny cash box."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Now here is the dangerous part. Big banks had rules about keeping cash in the vault. But a newer kind of company, called a trust company, had looser rules. They paid higher interest, they took bigger risks, and they kept less cash. In 1907 they were the fastest-growing part of New York finance. They were also the easiest to knock over.",
+  "visual": "two vaults side by side: a big full one, and a small half-empty one with a cheerful sign saying HIGHER INTEREST."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "The Knickerbocker Trust, one of the biggest trust companies in New York, was hit around October 22. It could not pay. It closed.",
+  "visual": "a shuttered bank, a crowd standing in the street."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Banks were falling like dominoes. And there was one man who could stop it.",
+  "visual": "dominoes, a hand stopping the chain."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Morgan did what a doctor does in an emergency. He decided who could be saved. He had the books of the Trust Company of America checked, and when they looked sound, he helped it with cash. The Knickerbocker was too far gone, so it was let go.",
+  "visual": "two bank fronts, one lit with a tick, one dark with a cross (built, S4)."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "He organized other bankers to put money into the stock market so it could keep trading. One account says about twenty-three million dollars was raised on October 24.  He even bought New York City bonds, so the city itself wouldn't go broke.",
+  "visual": "a trading floor, a city hall clock, stacks of money moving."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Then came the library.",
+  "visual": "Morgan's study, bankers filing in (built, S5)."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Morgan called the city's bankers to his private library. One famous version says he locked the door and pocketed the key until they agreed. That is how the story is told. There is no solid proof of the key. But there is plenty of evidence that he kept them there for hours until they gave way.",
+  "visual": "the key turning in the lock (built, S6), Morgan pocketing it (built, S7)."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "Why did the bankers stay? Because they were afraid of the same thing everyone else was afraid of. If one bank fell, they all could. Morgan did not have to threaten them. He just had to make the problem so clear, and the solution so simple, that leaving felt worse than staying. He was, in a way, the only adult in a room full of very rich children.",
+  "visual": "a long table of frowning bankers, each one looking at the clock; Morgan sits quietly, with the solitaire cards."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "They signed. A rescue fund was set up to hold the banks together. By morning, the worst was over.",
+  "visual": "a signature, ticks stamped down the page (built, S8). Dawn through the window, bankers asleep (built, S9)."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "One more fire to put out. A big brokerage called Moore and Schley was about to fail. It was loaded with stock in a Tennessee steel and coal company. If it fell, more banks would follow. Morgan's U.S. Steel offered to buy that company, and President Roosevelt approved the deal on November 4.",
+  "visual": "a telegram, a president's desk, a stamped APPROVED."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "The panic ended. The runs slowed. The lights stayed on.",
+  "visual": "the calm street from the cold open (built, S10)."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "But sit with this for a second. One of the richest countries in the world had been saved from a financial disaster by a single private banker and a locked room. Was that a hero? Or was that a very big problem?",
+  "visual": "Morgan, huge, standing over a tiny city."
+ },
+ {
+  "sec": "8. The panic (about 3.5 min): the heart of the story",
+  "narr": "And here is the uncomfortable part. Critics noticed that the rescue was also good for Morgan. His own bank grew stronger. His own company bought a rival. When the person who puts out the fire also owns the house next door, people ask questions. Morgan's defenders said he acted to save the system. His critics said he used a crisis to make himself bigger. Both can be partly true.",
+  "visual": "a fireman with a moustache holding a hose, looking at a \"SOLD\" sign on the building next door."
+ },
+ {
+  "sec": "9. The ship that was not his fault (about 1 min)",
+  "narr": "A quick detour, because you will hear this one at parties.",
+  "visual": "a ship's bow, a champagne bottle, a crowd."
+ },
+ {
+  "sec": "9. The ship that was not his fault (about 1 min)",
+  "narr": "Morgan's shipping company, the International Mercantile Marine, owned the White Star Line. And the White Star Line owned a ship called the Titanic.",
+  "visual": "an org chart: Morgan, IMM, White Star, a ship, each arrow a little smaller."
+ },
+ {
+  "sec": "9. The ship that was not his fault (about 1 min)",
+  "narr": "Morgan attended the ship's launch in Belfast in 1911. He is said to have booked a seat on its first voyage and cancelled at the last minute.",
+  "visual": "a ticket, an envelope marked CANCELLED, a train station clock."
+ },
+ {
+  "sec": "9. The ship that was not his fault (about 1 min)",
+  "narr": "Does that mean he planned anything? No. It means he was, as usual, in the middle of everything.",
+  "visual": "Morgan at the edge of a crowd, looking away."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "Congress asked the same question about the panic. In 1908 it passed the Aldrich-Vreeland Act, creating a way to issue emergency money, and it set up a commission to study what had gone wrong.",
+  "visual": "a congressional chamber, a calendar page flipping to 1908."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "Then, in 1910, a small group of bankers and a senator named Nelson Aldrich took a very secret trip. They went to an island off Georgia called Jekyll Island. They told people they were going duck hunting. They used only first names. They wrote a plan for a central bank.",
+  "visual": "a train at night, men in hunting coats carrying no guns."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "Their plan was called the Aldrich Plan. Critics hated it. It looked like bankers writing their own rules. The plan stalled.",
+  "visual": "a draft with \"PLAN\" stamped, then a red \"NO\"."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "Then, in December 1912, Morgan was called before a congressional committee, the Pujo Committee, to answer a question: did a small group of banks control too much of America's money? Some called it \"the money trust\".",
+  "visual": "an old man in a big chair, a row of congressmen in front."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "The committee's lawyer, Samuel Untermyer, asked him whether banking really rests on trust. The line people remember from the hearings is that for Morgan, money was gold, and nothing else.",
+  "visual": "a gold bar on a table, a spotlight."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "The committee's report named six banking houses, including Morgan's, that concentrated money and credit, and it pointed to bankers who sat on the boards of many banks and companies at once.",
+  "visual": "a web of threads between portraits, all joined at one point."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "He was old. He was tired. On March 31, 1913, he died in Rome.",
+  "visual": "a train of mourners, flags at half-staff, the stock exchange quiet for the morning."
+ },
+ {
+  "sec": "10. The bill comes due (about 2.5 min)",
+  "narr": "Let's take a breath and add up what we've seen. Morgan fixed railroads, lit up cities, built a steel giant, bailed out the Treasury, and held a country together with a locked door. In less than twenty years, the same man was a hero to some, a threat to others, and the only phone number a president could call in a crisis. The question was never whether Morgan was good at it. The question was whether any country should need him.",
+  "visual": "a quick montage: railroad, light bulb, steel mill, vault, library, each framed in a small card that flips over to the next."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "And then the plan the country had been avoiding finally happened.",
+  "visual": "a Congress chamber, lamps lit."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "After the 1912 election, Senator Robert Owen and Representative Carter Glass wrote a new bill that kept regional banks but added a Board of Governors, chosen by the president and confirmed by the Senate. Not by the bankers.",
+  "visual": "two lawmakers at a desk, a map of the country with twelve dots."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "On December 23, 1913, President Woodrow Wilson signed the Federal Reserve Act.",
+  "visual": "a timeline: 1907, a line, 1913, six years counting (built, S11)."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "The idea was simple. The country should not have to depend on one rich man and a locked room to save its banks. It needed a bank for the banks: a place that could lend in an emergency, owned by no single person.",
+  "visual": "a columned building drawing itself on (built, S12)."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "Here is what that building does, explained like you're five. Imagine a school with a big emergency jar of lunch money. If one kid runs out, they can borrow from the jar, as long as they pay it back. Nobody has to go beg the richest kid in the room. That jar is the idea behind a central bank. It is called a lender of last resort.",
+  "visual": "a school cafeteria; a big glass jar labeled EMERGENCY; a kid takes one coin and writes in a ledger."
+ },
+ {
+  "sec": "11. Six years later (about 1.5 min)",
+  "narr": "It is not magic. It makes its own mistakes, and people still argue about how much power it should have. But after 1913, a panic did not have to end with one banker locking the door.",
+  "visual": "the lit window of a columned building, a quiet street in front."
+ },
+ {
+  "sec": "12. The strange ending (about 1 min)",
+  "narr": "That is the strange ending to Morgan's story. The man who saved the system showed how fragile it was. And the lesson was learned in a way he could never have planned: the country built a replacement for him.",
+  "visual": "Morgan's desk, the pendant light turning off."
+ },
+ {
+  "sec": "12. The strange ending (about 1 min)",
+  "narr": "His son, Jack, carried on the business. His library, in time, became a public museum.",
+  "visual": "the library doors, a little sign reading OPEN TO THE PUBLIC."
+ },
+ {
+  "sec": "12. The strange ending (about 1 min)",
+  "narr": "So the next time someone says one person is too important to fail, remember a lamp-lit library in October 1907, a handful of nervous bankers, and a very big question. Who should be in charge of the money?",
+  "visual": "a lemonade stand, a coin, a question mark."
+ }
+]

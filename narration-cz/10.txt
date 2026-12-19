@@ -1,0 +1,13 @@
+And just days ago, the story took one more turn.
+
+On Thursday, October 29, someone emptied wallets at Binance. About 6.3 billion dollars in bitcoin and other digital currency, gone in a matter of minutes. That is less time than a cartoon episode.
+
+Here is how to picture it. An exchange keeps most of its coins in a locked basement, and a smaller amount in a cash register upstairs, so customers can take money out quickly. Binance's leaders said the thieves hit its own wallets, not customers' individual accounts.
+
+Binance paused withdrawals. Then it said it had set aside enough to cover 90 percent of the missing money, and promised customers would be paid back in full.
+
+How did they get in? Binance first said it seemed to start with an engineer's laptop that had been compromised, and later said investigators had found more ways in. Think of a burglar who steals the janitor's key, then finds a few more doors.
+
+And who did it? The FBI said on Saturday, October 31, that North Korean hackers did, a unit nicknamed TraderTraitor, the same group it blamed for an earlier 1.5-billion-dollar theft from another exchange, Bybit, last year. Blockchain-analysis firms say the pattern fits. Binance has not said who did it. And President Trump said, "We don't know if it's North Korea."
+
+That is where things stand today. The facts may change.

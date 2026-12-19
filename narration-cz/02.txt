@@ -1,0 +1,9 @@
+Here is the thing CZ was great at: making computers trade really, really fast.
+
+Imagine a lemonade stand where everyone shouts what they will pay and what they will sell for. Someone has to match the buyer and the seller, instantly, without mistakes. That job is called an order-matching system. CZ built one during an internship in Tokyo, at a company working for the Tokyo Stock Exchange.
+
+Then he spent four years at Bloomberg Tradebook, writing software for futures trading.
+
+In 2005 he moved to Shanghai and started his own company, Fusion Systems, which built fast trading software.
+
+By now he knew exactly how a marketplace works. He just didn't know yet which marketplace he would build.

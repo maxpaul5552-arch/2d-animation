@@ -1,0 +1,433 @@
+{
+ "id": "CzBinance",
+ "slug": "cz-binance",
+ "topic": "Changpeng Zhao and Binance explained like you are 5",
+ "title": [
+  "THE MAN WHO",
+  "BUILT BINANCE"
+ ],
+ "fps": 30,
+ "tail": 2.5,
+ "shots": [
+  {
+   "id": "C01",
+   "size": "0. Cold open (about 40 s)",
+   "set": "",
+   "key": 30,
+   "note": "a courthouse at dusk, a small figure with a backpack walking up the steps."
+  },
+  {
+   "id": "C02",
+   "size": "0. Cold open (about 40 s)",
+   "set": "",
+   "key": 30,
+   "note": "a courtroom, an empty witness chair, a gavel, a speech bubble with a single word, GUILTY."
+  },
+  {
+   "id": "C03",
+   "size": "0. Cold open (about 40 s)",
+   "set": "",
+   "key": 30,
+   "note": "a calendar flipping, a prison door, a pile of coins, a pen signing a document."
+  },
+  {
+   "id": "C04",
+   "size": "0. Cold open (about 40 s)",
+   "set": "",
+   "key": 30,
+   "note": "title card, THE MAN WHO BUILT BINANCE."
+  },
+  {
+   "id": "C05",
+   "size": "1. A kid from Jiangsu (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a small town by a river, a boy with a school bag."
+  },
+  {
+   "id": "C06",
+   "size": "1. A kid from Jiangsu (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "an airplane over the Pacific, a rainy Vancouver street with mountains behind it."
+  },
+  {
+   "id": "C07",
+   "size": "1. A kid from Jiangsu (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a boy in a paper hat at a fast-food counter, a gas pump, a small piggy bank."
+  },
+  {
+   "id": "C08",
+   "size": "1. A kid from Jiangsu (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a snowy campus, a laptop covered in stickers."
+  },
+  {
+   "id": "C09",
+   "size": "2. The speed guy (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a stock ticker racing across the screen, a tiny stopwatch."
+  },
+  {
+   "id": "C10",
+   "size": "2. The speed guy (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a lemonade stand with buyers on the left, sellers on the right, and a robot arm pairing them up."
+  },
+  {
+   "id": "C11",
+   "size": "2. The speed guy (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "an office tower, a desk with three monitors, a calendar with four years crossed off."
+  },
+  {
+   "id": "C12",
+   "size": "2. The speed guy (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a Shanghai skyline at night, a small office with a sign that reads FUSION."
+  },
+  {
+   "id": "C13",
+   "size": "2. The speed guy (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a blank storefront with a \"coming soon\" paper sign."
+  },
+  {
+   "id": "C14",
+   "size": "3. Meeting bitcoin (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a group of kids around a giant shared notebook, each holding a copy; coins glowing in the middle."
+  },
+  {
+   "id": "C15",
+   "size": "3. Meeting bitcoin (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "an airport currency booth, one side showing a bitcoin symbol, the other dollars."
+  },
+  {
+   "id": "C16",
+   "size": "3. Meeting bitcoin (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a tiny three-person team around a table."
+  },
+  {
+   "id": "C17",
+   "size": "3. Meeting bitcoin (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a desk with a nameplate reading CTO, a calendar with a year torn off."
+  },
+  {
+   "id": "C18",
+   "size": "3. Meeting bitcoin (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a blueprint unrolling on a desk."
+  },
+  {
+   "id": "C19",
+   "size": "4. Binance is born (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a bright logo-free storefront opening its doors, a ribbon being cut."
+  },
+  {
+   "id": "C20",
+   "size": "4. Binance is born (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a calendar with eleven days crossed off, a cash register opening."
+  },
+  {
+   "id": "C21",
+   "size": "4. Binance is born (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "an arcade, a kid holding a handful of tokens, a \"20% OFF\" sign."
+  },
+  {
+   "id": "C22",
+   "size": "4. Binance is born (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a bar chart; one small bar races past all the others."
+  },
+  {
+   "id": "C23",
+   "size": "4. Binance is born (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a line of people with phones, queuing at a glowing booth."
+  },
+  {
+   "id": "C24",
+   "size": "5. Growth first (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a nightclub with a long line, a bouncer holding a clipboard, a second door with no bouncer."
+  },
+  {
+   "id": "C25",
+   "size": "5. Growth first (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a magnifying glass over a ledger; a red flag on one transaction."
+  },
+  {
+   "id": "C26",
+   "size": "5. Growth first (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "two storefronts side by side, one with a small flag."
+  },
+  {
+   "id": "C27",
+   "size": "5. Growth first (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a courtroom stamp reading ADMITTED on a stack of papers."
+  },
+  {
+   "id": "C28",
+   "size": "6. The FTX earthquake (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a glass tower with a crack running up its side."
+  },
+  {
+   "id": "C29",
+   "size": "6. The FTX earthquake (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "two buildings joined by a bridge, a pile of tokens in the second building."
+  },
+  {
+   "id": "C30",
+   "size": "6. The FTX earthquake (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a queue outside a glass tower, hands reaching for coins; a tiny Morgan portrait hanging on the wall."
+  },
+  {
+   "id": "C31",
+   "size": "6. The FTX earthquake (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a pile of paper labeled ALLEGATION with a question mark, a scale tilted."
+  },
+  {
+   "id": "C32",
+   "size": "6. The FTX earthquake (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a pair of giant eyes turning toward the Binance storefront."
+  },
+  {
+   "id": "C33",
+   "size": "7. \"Guilty\" (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a calendar page, NOV 21, a courthouse behind it."
+  },
+  {
+   "id": "C34",
+   "size": "7. \"Guilty\" (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a mountain of gold coins with a lemonade stand on top, $4.3 BILLION."
+  },
+  {
+   "id": "C35",
+   "size": "7. \"Guilty\" (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a clean sheet with one line highlighted."
+  },
+  {
+   "id": "C36",
+   "size": "7. \"Guilty\" (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a giant mall, three tiny guards, a few shadowy figures slipping past them."
+  },
+  {
+   "id": "C37",
+   "size": "7. \"Guilty\" (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a nameplate sliding off a desk, a new one being screwed on."
+  },
+  {
+   "id": "C38",
+   "size": "8. Four months (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a courthouse, a calendar page flipping to APRIL 30."
+  },
+  {
+   "id": "C39",
+   "size": "8. Four months (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a seesaw with \"3 YEARS\" on one side and \"NO PRISON\" on the other, balanced at four months."
+  },
+  {
+   "id": "C40",
+   "size": "8. Four months (about 1 min)",
+   "set": "",
+   "key": 30,
+   "note": "a small prison gate, four months crossed off a calendar, an open door."
+  },
+  {
+   "id": "C41",
+   "size": "9. The pardon (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "the White House columns, a pen over a document."
+  },
+  {
+   "id": "C42",
+   "size": "9. The pardon (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a school record card with a red mark; a stamp reading PARDONED on top, the mark still faintly visible."
+  },
+  {
+   "id": "C43",
+   "size": "9. The pardon (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a podium with a speech bubble labeled WHITE HOUSE SAYS."
+  },
+  {
+   "id": "C44",
+   "size": "9. The pardon (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "two sides of a courtroom aisle, each holding a sign."
+  },
+  {
+   "id": "C45",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a calendar page, OCTOBER 29, 2026, a red circle around it."
+  },
+  {
+   "id": "C46",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "ten pipes leaving a glass vault, a clock whose hand sweeps through minutes."
+  },
+  {
+   "id": "C47",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a basement vault with a padlock; upstairs, a cash register with coins pouring out."
+  },
+  {
+   "id": "C48",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "company coins sliding across a table to refill the vault, a small \"WITHDRAWALS PAUSED\" sign."
+  },
+  {
+   "id": "C49",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a janitor's keyring on a hook, a hand taking it; then three more doors lighting up."
+  },
+  {
+   "id": "C50",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a world map with a question mark over one country; labels FBI SAYS, ANALYSTS SAY, BINANCE: NOT CONFIRMED."
+  },
+  {
+   "id": "C51",
+   "size": "10. One more thing: last week (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a clock, a sticky note reading \"AS OF NOV 2, 2026\"."
+  },
+  {
+   "id": "C52",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a chalkboard, a hand writing numbers."
+  },
+  {
+   "id": "C53",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a staircase made of pieces from the earlier scenes: a counter, a laptop, a trading screen, a glowing exchange."
+  },
+  {
+   "id": "C54",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a speeding car, a speed camera flash."
+  },
+  {
+   "id": "C55",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a vault door with two locks, one labeled RULES, one labeled SECURITY."
+  },
+  {
+   "id": "C56",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "the nightclub again, a long line; the bouncer finally holding up a hand."
+  },
+  {
+   "id": "C57",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "two portraits on a wall, an old banker and a laptop, linked by a thin string."
+  },
+  {
+   "id": "C58",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a big number counter rolling up to $110B, labeled FORBES, MARCH 2026, and CZ SAYS: WAY OFF."
+  },
+  {
+   "id": "C59",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "a pocket, a small glowing question mark."
+  },
+  {
+   "id": "C60",
+   "size": "11. What the story teaches (about 1.5 min)",
+   "set": "",
+   "key": 30,
+   "note": "end card, THE MONEY CASE, a magnifying glass over a coin."
+  }
+ ]
+}

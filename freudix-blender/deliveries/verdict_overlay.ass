@@ -1,0 +1,23 @@
+[Script Info]
+; Speech bubbles, place/date stamps and the dramatization tag for the verdict scene (22 s, 1920x1080)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Bubble,Segoe Print,58,&H00201A14,&H00201A14,&H00FFFFFF,&H64000000,1,0,0,0,100,100,0,0,3,22,0,8,40,40,40,1
+Style: Stamp,Segoe Print,50,&H00FFFFFF,&H00FFFFFF,&H00221A14,&H96000000,1,1,0,0,100,100,1,0,1,5,3,7,60,60,50,1
+Style: Tag,Segoe UI,30,&H00FFFFFF,&H00FFFFFF,&H00221A14,&H80000000,0,1,0,0,100,100,1,0,1,3,1,3,40,40,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:05.60,Stamp,,0,0,0,,{\an7\pos(70,50)\fad(250,250)}Seattle · April 30, 2024
+Dialogue: 0,0:00:06.15,0:00:07.95,Bubble,,0,0,0,,{\an8\pos(760,70)\fscx60\fscy60\t(0,140,\fscx100\fscy100)}Three years!
+Dialogue: 0,0:00:08.15,0:00:09.95,Bubble,,0,0,0,,{\an8\pos(1380,70)\fscx60\fscy60\t(0,140,\fscx100\fscy100)}No prison time at all!
+Dialogue: 0,0:00:12.80,0:00:13.78,Bubble,,0,0,0,,{\an8\pos(1360,250)\fscx60\fscy60\t(0,120,\fscx100\fscy100)}Four months.
+Dialogue: 0,0:00:06.00,0:00:13.80,Tag,,0,0,0,,{\an3\pos(1880,1050)}dramatization
+Dialogue: 0,0:00:14.00,0:00:17.10,Stamp,,0,0,0,,{\an7\pos(70,50)\fad(250,250)}Lompoc, California
+Dialogue: 0,0:00:18.60,0:00:21.80,Stamp,,0,0,0,,{\an7\pos(70,50)\fad(250,300)}September 27, 2024

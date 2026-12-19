@@ -1,0 +1,242 @@
+[
+ {
+  "name": "phone_ring",
+  "prompt": "An old-fashioned candlestick telephone ringing twice, short, no voices",
+  "prefix": "An_old-fashioned_can"
+ },
+ {
+  "name": "coin_clink",
+  "prompt": "Coin clink as a few gold coins drop on a wooden counter, short",
+  "prefix": "Coin_clink_as_a_few_"
+ },
+ {
+  "name": "coin_pile",
+  "prompt": "Coin pile clattering as a handful of coins slide together, two seconds",
+  "prefix": "Coin_pile_clattering"
+ },
+ {
+  "name": "stamp_thud",
+  "prompt": "Rubber stamp hitting a sheet of paper with a heavy thud, short",
+  "prefix": "Rubber_stamp_hitting"
+ },
+ {
+  "name": "lock_key",
+  "prompt": "Brass key sliding into a door lock and turning with a click then a heavy bolt clunk",
+  "prefix": "Brass_key_sliding_in"
+ },
+ {
+  "name": "key_pocket",
+  "prompt": "Key jingle as a brass key drops into a coat pocket, short",
+  "prefix": "Key_jingle_as_a_bras"
+ },
+ {
+  "name": "gavel",
+  "prompt": "Judge gavel banging twice in a quiet courtroom",
+  "prefix": "Judge_gavel_banging_"
+ },
+ {
+  "name": "grille_slam",
+  "prompt": "Metal shutter grille slamming down and rattling, short",
+  "prefix": "Metal_shutter_grille"
+ },
+ {
+  "name": "card_flick",
+  "prompt": "Playing cards flicked and placed on a wooden desk, short",
+  "prefix": "Playing_cards_flicke"
+ },
+ {
+  "name": "pen_scratch",
+  "prompt": "Pen scratching as a fountain pen signs a document, two seconds",
+  "prefix": "Pen_scratching_as_a_"
+ },
+ {
+  "name": "paper_slap",
+  "prompt": "Paper slap as a stack of newspapers lands on a table, short",
+  "prefix": "Paper_slap_as_a_stac"
+ },
+ {
+  "name": "whoosh",
+  "prompt": "Soft cinematic whoosh transition, short, no music",
+  "prefix": "Soft_cinematic_whoos"
+ },
+ {
+  "name": "pop_sparkle",
+  "prompt": "Cartoon pop with a small sparkle chime, short",
+  "prefix": "Cartoon_pop_with_a_s"
+ },
+ {
+  "name": "shine_chime",
+  "prompt": "Gentle shimmering magical reveal chime, short",
+  "prefix": "Gentle_shimmering_ma"
+ },
+ {
+  "name": "title_boom",
+  "prompt": "Deep cinematic low boom with a long tail, one hit",
+  "prefix": "Deep_cinematic_low_b"
+ },
+ {
+  "name": "bell_toll",
+  "prompt": "Slow deep church bell tolling three times",
+  "prefix": "Slow_deep_church_bel"
+ },
+ {
+  "name": "cash_register",
+  "prompt": "Vintage cash register ka-ching, one ring",
+  "prefix": "Vintage_cash_registe"
+ },
+ {
+  "name": "ship_horn",
+  "prompt": "Deep steamship horn blowing once, distant, over the sea",
+  "prefix": "Deep_steamship_horn_"
+ },
+ {
+  "name": "train_whistle",
+  "prompt": "Steam locomotive whistle followed by chugging, short",
+  "prefix": "Steam_locomotive_whi"
+ },
+ {
+  "name": "clock_ticking",
+  "prompt": "Loud wall clock ticking steadily, eight seconds, no music",
+  "prefix": "Loud_wall_clock_tick"
+ },
+ {
+  "name": "footsteps",
+  "prompt": "Slow footsteps of a man walking on a wooden floor, six seconds",
+  "prefix": "Slow_footsteps_of_a_"
+ },
+ {
+  "name": "door_creak",
+  "prompt": "Old wooden door creaking open slowly, short",
+  "prefix": "Old_wooden_door_crea"
+ },
+ {
+  "name": "wood_knocks",
+  "prompt": "Quick knocks of wooden planks being hammered, one second each",
+  "prefix": "Quick_knocks_of_wood"
+ },
+ {
+  "name": "dominoes",
+  "prompt": "Long chain of dominoes toppling over then stopping suddenly",
+  "prefix": "Long_chain_of_domino"
+ },
+ {
+  "name": "vault_door",
+  "prompt": "Heavy steel vault door unlocking with a clunk",
+  "prefix": "Heavy_steel_vault_do"
+ },
+ {
+  "name": "electric_crackle",
+  "prompt": "Sparks crackling between two wires, short, electrical",
+  "prefix": "Sparks_crackling_bet"
+ },
+ {
+  "name": "plug_in",
+  "prompt": "Electrical plug sliding into a socket with a click and a soft rising hum",
+  "prefix": "Electrical_plug_slid"
+ },
+ {
+  "name": "bottle_smash",
+  "prompt": "Champagne bottle smashing against a ship hull, glass tinkling",
+  "prefix": "Champagne_bottle_sma"
+ },
+ {
+  "name": "crowd_cheer",
+  "prompt": "Large crowd cheering and applauding, three seconds",
+  "prefix": "Large_crowd_cheering"
+ },
+ {
+  "name": "crowd_boo",
+  "prompt": "Crowd booing and groaning, three seconds",
+  "prefix": "Crowd_booing_and_gro"
+ },
+ {
+  "name": "telegraph",
+  "prompt": "Morse code telegraph key beeping rapidly, short",
+  "prefix": "Morse_code_telegraph"
+ },
+ {
+  "name": "lamp_off",
+  "prompt": "Old lamp switch clicking off with a power down hum, short",
+  "prefix": "Old_lamp_switch_clic"
+ },
+ {
+  "name": "falling_whistle",
+  "prompt": "Descending cartoon whistle, like prices falling, short",
+  "prefix": "Descending_cartoon_w"
+ },
+ {
+  "name": "crowd_gasp",
+  "prompt": "Crowd gasping in surprise, short",
+  "prefix": "Crowd_gasping_in_sur"
+ },
+ {
+  "name": "chalk_scribble",
+  "prompt": "Chalk scratching on a blackboard, two seconds",
+  "prefix": "Chalk_scratching_on_"
+ },
+ {
+  "name": "fire_hose",
+  "prompt": "Water spraying from a hose onto a crackling fire",
+  "prefix": "Water_spraying_from_"
+ },
+ {
+  "name": "boing",
+  "prompt": "Cartoon rubbery boing, short",
+  "prefix": "Cartoon_rubbery_boin"
+ },
+ {
+  "name": "coin_spin",
+  "prompt": "Coin spinning on a table and settling, short",
+  "prefix": "Coin_spinning_on_a_t"
+ },
+ {
+  "name": "amb_crowd",
+  "prompt": "Street crowd murmuring anxiously, looping ambience, ten seconds",
+  "prefix": "Street_crowd_murmuri"
+ },
+ {
+  "name": "amb_wind",
+  "prompt": "Cold winter wind with soft snow, looping ambience, ten seconds",
+  "prefix": "Cold_winter_wind_wit"
+ },
+ {
+  "name": "amb_library",
+  "prompt": "Quiet old library room tone with a faint clock, looping ambience, ten seconds",
+  "prefix": "Quiet_old_library_ro"
+ },
+ {
+  "name": "amb_sea",
+  "prompt": "Gentle ocean waves against a ship hull, looping ambience, ten seconds",
+  "prefix": "Gentle_ocean_waves_a"
+ },
+ {
+  "name": "amb_night",
+  "prompt": "Night crickets with a distant train, looping ambience, ten seconds",
+  "prefix": "Night_crickets_with_"
+ },
+ {
+  "name": "amb_mill",
+  "prompt": "Distant steel mill machinery rumbling and clanking, looping ambience, ten seconds",
+  "prefix": "Distant_steel_mill_m"
+ },
+ {
+  "name": "amb_trading",
+  "prompt": "Noisy stock exchange floor with shouting traders, looping ambience, ten seconds",
+  "prefix": "Noisy_stock_exchange"
+ },
+ {
+  "name": "amb_birds",
+  "prompt": "Calm dawn birdsong in a city, looping ambience, ten seconds",
+  "prefix": "Calm_dawn_birdsong_i"
+ },
+ {
+  "name": "amb_classroom",
+  "prompt": "Children chatting in a classroom, looping ambience, ten seconds",
+  "prefix": "Children_chatting_in"
+ },
+ {
+  "name": "amb_flags",
+  "prompt": "Flags flapping in a light wind, looping ambience, eight seconds",
+  "prefix": "Flags_flapping_in_a_"
+ }
+]

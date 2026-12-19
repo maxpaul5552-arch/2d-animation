@@ -1,0 +1,11 @@
+Then came bitcoin.
+
+Here is bitcoin explained like you're five. Imagine a game with its own made-up coins. Nobody owns the game. Nobody prints the coins. Everyone keeps a copy of the score book, so nobody can cheat by changing it.
+
+CZ saw it and thought: this is a marketplace problem. If people want these coins, they need a place to swap them for real money. A place like a currency booth at an airport.
+
+He joined Blockchain.info, a bitcoin company, as one of the first people on the team, and led its development for about eight months.
+
+Then he became the chief technology officer of OKCoin, an exchange, for under a year.
+
+Now he had seen how exchanges are built from the inside. And he thought he could build a better one.

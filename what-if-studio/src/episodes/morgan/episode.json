@@ -1,0 +1,64 @@
+{
+  "id": "Morgan",
+  "slug": "morgan",
+  "topic": "The night J.P. Morgan locked the bankers in his library (Panic of 1907)",
+  "title": ["NEW YORK, 1907", "THE BANKER WHO WAS THE FED"],
+  "accent": "FED",
+  "script": [
+    {"beat": "1 cold open: the run on the banks", "text": "October 1907. New York's banks are running dry."},
+    {"beat": "1 crowds", "text": "Crowds line up to grab their cash."},
+    {"beat": "2 the one man", "text": "One man can stop it: J.P. Morgan."},
+    {"beat": "3 his choice", "text": "He saves one bank. He lets another fall."},
+    {"beat": "3 the summons", "text": "Then he calls every banker in the city to his library."},
+    {"beat": "4 the story", "text": "The story goes he locked the door, and pocketed the key."},
+    {"beat": "4 the deal", "text": "Nobody leaves until they agree to a rescue."},
+    {"beat": "5 dawn", "text": "By morning, they do. The panic ends."},
+    {"beat": "7 the turn", "text": "Six years later, America builds its own Morgan: the Federal Reserve."}
+  ],
+  "science": [
+    {"claim": "The Panic of 1907 hit New York in October 1907; the Knickerbocker Trust failed on 22 October, and Morgan backed the Trust Company of America.",
+     "working": "Dates and the Knickerbocker/Trust Company of America contrast are consistent across the sources found; accounts differ by a day on the Knickerbocker closing (22 or 23 Oct), so the script gives no date.",
+     "source": "ABA Banking Journal (John Steele Gordon); NPR transcripts; Coolidge Review, 'Before the Fed, J.P. Morgan WAS America's Central Bank'"},
+    {"claim": "Morgan convened the city's bankers in his library until they agreed on a rescue.",
+     "working": "Well sourced. The detail that he locked the door and pocketed the key is anecdote in popular accounts, not a primary source, so the script says 'The story goes'.",
+     "source": "ThinkAdvisor 2007 ('T.R. vs J.P.'); ABA Banking Journal"},
+    {"claim": "Six years later, America created the Federal Reserve.",
+     "working": "1907 + 6 = 1913, the year of the Federal Reserve Act (the panic is the usual spur for it). Verify against the Fed's own history page before publishing.",
+     "source": "federalreservehistory.org (to confirm)"}
+  ],
+  "fps": 30,
+  "cast": ["morgan", "banker", "depositor"],
+  "shots": [
+    {"id": "S1", "size": "title, wide", "set": "street", "key": 52, "note": "Wall Street at dusk: a long queue outside a bank, the title card over it"},
+    {"id": "S2", "size": "medium", "set": "street", "key": 26, "note": "the bank's door: a shutter half down, a sign reading NO CASH, hands thrusting passbooks"},
+    {"id": "S3", "size": "medium", "set": "study (library)", "key": 30, "note": "Morgan behind his desk, calm, playing solitaire while the city panics; name tag J.P. MORGAN"},
+    {"id": "S4", "size": "insert", "set": "street", "key": 36, "note": "two bank fronts side by side: one lit with a tick, one dark with a cross"},
+    {"id": "S5", "size": "wide", "set": "study (library)", "key": 34, "note": "bankers file into the library, Morgan seated at the desk at the back"},
+    {"id": "S6", "size": "macro insert", "set": "library door", "key": 24, "note": "a key turns in the lock; the lock clunks shut"},
+    {"id": "S7", "size": "medium over the shoulder", "set": "study (library)", "key": 28, "note": "Morgan pockets the key; bankers stare, a blurred banker fills the foreground"},
+    {"id": "S8", "size": "top-down insert", "set": "desk top", "key": 30, "note": "an agreement paper, a pen signing, ticks stamping down the page"},
+    {"id": "S9", "size": "wide", "set": "study (library)", "key": 40, "note": "dawn through the window; bankers slumped asleep in chairs, Morgan still at the desk"},
+    {"id": "S10", "size": "wide", "set": "street", "key": 40, "note": "the same street, calm: doors open, queue gone, lamps lit; tag PANIC OVER"},
+    {"id": "S11", "size": "schematic", "set": "schematic", "key": 40, "note": "a timeline: 1907 draws across to 1913, six years counting"},
+    {"id": "S12", "size": "schematic", "set": "schematic", "key": 60, "note": "a columned building draws on: THE FEDERAL RESERVE"}
+  ],
+  "edit": [
+    {"shot": "S1", "at": "October"},
+    {"shot": "S2", "at": "Crowds"},
+    {"shot": "S3", "at": "One"},
+    {"shot": "S4", "at": "He"},
+    {"shot": "S5", "at": "Then"},
+    {"shot": "S6", "at": "locked"},
+    {"shot": "S7", "at": "pocketed"},
+    {"shot": "S8", "at": "Nobody"},
+    {"shot": "S9", "at": "morning"},
+    {"shot": "S10", "at": "panic"},
+    {"shot": "S11", "at": "Six"},
+    {"shot": "S12", "at": "Federal"}
+  ],
+  "tail": 1.0,
+  "fx": [
+    {"at": "S6+14", "kind": "shake", "len": 6, "amp": 8},
+    {"at": "S8+22", "kind": "flash", "color": "#FFF3DC", "o": 0.25}
+  ]
+}

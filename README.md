@@ -1,0 +1,23 @@
+# 2d-animation
+
+Animated explainer videos made in code for the YouTube channel **The Money Case**.
+
+| Folder | What it is |
+|---|---|
+| `what-if-studio/` | Remotion project (React + SVG): the episode engine, characters, cutaway cards and charts, and the sound pipeline (`sound/`) for the J.P. Morgan and Binance episodes |
+| `launch-studio/` | Remotion project for the 30-second launch video and the channel kit (profile picture, banner, intro) |
+| `freudix-blender/` | Blender scene scripts: the Binance verdict scene (courtroom and prison, cartoon cast, six shots), the audio mix overlay and a still-check helper |
+| `blender-short/`, `skit-test/` | Earlier Blender tests: a 2D puppet in a 3D street, and 2D rig characters in a 3D courtroom |
+| `narration/`, `narration-cz/` | Narration scripts per section, as sent to the voice generator |
+| `*-script.md` | Episode scripts with sources and the fact-check tables |
+
+Media (renders, voice, music, effects) and `node_modules` are not in the repository; the scripts regenerate them.
+
+## Rebuild
+
+```bash
+cd what-if-studio && npm install
+npx remotion render src/index.ts CzBinance out/cz-binance/binance-1080p.mp4
+```
+
+The Blender scene scripts run inside Blender 5.2 (`blender -b --python freudix-blender/check_stills.py -- <scene.py> <frames> <out dir>`).
