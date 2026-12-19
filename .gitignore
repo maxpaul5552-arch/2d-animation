@@ -39,3 +39,15 @@ what-if-studio/study/whisper-log.txt
 
 # Final videos, stored with Git LFS
 !videos/*.mp4
+
+# Kept with Git LFS: the generated narration, the effects library, voice samples, generated clips and images, small mixes
+!narration/*.mp3
+!narration-cz/*.mp3
+!what-if-studio/sfx/*.mp3
+!what-if-studio/library/sfx/*.mp3
+!what-if-studio/voice-samples/*
+!what-if-studio/public/**/*.mp3
+!what-if-studio/public/**/*.png
+!what-if-studio/public/morgan-full/assets/*.mp4
+!launch-studio/public/*.wav
+!freudix-blender/deliveries/verdict_audio.wav
