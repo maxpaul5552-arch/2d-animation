@@ -36,3 +36,6 @@ blender-short/assets/
 blender-short/*.blend
 what-if-studio/study/crayon-segments.json
 what-if-studio/study/whisper-log.txt
+
+# Final videos, stored with Git LFS
+!videos/*.mp4

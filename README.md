@@ -11,7 +11,8 @@ Animated explainer videos made in code for the YouTube channel **The Money Case*
 | `narration/`, `narration-cz/` | Narration scripts per section, as sent to the voice generator |
 | `*-script.md` | Episode scripts with sources and the fact-check tables |
 
-Media (renders, voice, music, effects) and `node_modules` are not in the repository; the scripts regenerate them.
+The finished videos are in `videos/`, stored with Git LFS (run `git lfs install` before cloning to get them). Other media
+(intermediate renders, voice, music, effects) and `node_modules` are not in the repository; the scripts regenerate them.
 
 ## Rebuild
 
