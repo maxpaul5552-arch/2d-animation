@@ -71,3 +71,7 @@ nokia-2d/check/
 
 # finished videos stay on this computer; GitHub is only for rendering
 videos/
+nokia-2d/out/
+nokia-2d/sfx/
+nokia-2d/audio/*.log
+!nokia-2d/audio/vo_*.mp3

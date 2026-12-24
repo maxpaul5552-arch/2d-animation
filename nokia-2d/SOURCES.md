@@ -20,3 +20,5 @@ Changed from the first script:
 - "Nokia's engineers tore one apart immediately": no source found, removed.
 
 Not checked again here (from the first research file): 1865-1992 history, Ericsson talks, Finland's economy figures, 3310 and 1100 sales, Microsoft deal, payout and Moon network. The Mobira Cityman, N95 and iPhone feature details and the App Store comparison are from general knowledge.
+
+Voice: Brian (same as the Henry Ford film), 16 parts, 19 min 16 s. Sound effects: placed by `sfx.txt`; the sound files come from vidIQ's library and our own `what-if-studio` library, and the vidIQ ones are kept only on the computer (`sfx/`).

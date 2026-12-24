@@ -60,7 +60,7 @@ And one of the company's own top managers later explained the choice: it takes y
 ## 10. The store that changed the war
 Then Apple moved the battlefield again. On July 10, 2008, it opened the App Store with around five hundred apps. In the first weekend alone, people downloaded ten million of them. Suddenly your phone could be a flute, a spirit level, a map, a game console. Every new app made the iPhone better, and Apple didn't have to write it.
 Here's the irony. Nokia phones could already run extra apps, and had for years. But first you had to find one, often on some website. Then you had to check that it matched your exact model. Then you clicked through security warnings that made it sound as if the phone might explode. On the iPhone, there was one shop, one button, and a few seconds of waiting. The idea was the same. The effort was completely different.
-That same autumn, the first Android phone went on sale. Now any manufacturer could get a modern touch system, free, from Google. Nokia was no longer fighting one expensive American phone. It was fighting an army.
+That autumn, the first Android phone went on sale. Now any manufacturer could get a modern touch system, free, from Google. Nokia was no longer fighting one expensive American phone. It was fighting an army.
 [Developer] I want to make an app for Nokia. Which phone?
 [Nokia manager] Which of our many phones would you like to start with?
 [Developer] I'll go with the iPhone.

@@ -1,0 +1,133 @@
+# part | phrase in the script (the sound starts on its first word) | sound | volume | longest seconds (optional)
+1 | a phone so tough | body_thud | .5
+1 | meteor strike | explosion | .4
+1 | two hundred billion dollars | cash_register | .4
+1 | a sheet of glass | glass_tap | .6
+1 | secret report | paper_shuffle | .45
+1 | sold off | gavel | .45
+1 | is a fake | vinyl_stop | .5
+1 | on the Moon | shine_chime | .4
+2 | started out making paper | paper_slap | .45
+2 | wood-pulp mill | amb_mill | .18 | 4
+2 | near a river | amb_sea | .15 | 3
+2 | all three formally merged | stamp_thud | .5
+2 | Toilet paper, rubber boots | pop | .4
+2 | Makes total sense | boing | .3
+2 | buying up TV factories | coin_pile | .35
+2 | making mobile phones | phone_ring | .3 | 1.5
+2 | a bag of sugar | body_thud | .45
+2 | was photographed | camera_shutter | .5
+3 | Then disaster hit | title_boom | .45
+3 | brutal recession | falling_whistle | .3
+3 | Soviet Union collapsed | shatter | .35
+3 | offered to sell | card_flick | .4
+3 | saw a nightmare | gasp | .4
+3 | Absolutely not | buzzer | .25
+3 | Then no deal | door_slam | .5
+3 | walked away | footsteps | .35 | 2.5
+4 | handed the keys | key_pocket | .5
+4 | boldest gambles | coin_spin | .35
+4 | the paper went | whoosh | .3
+4 | The rubber boots went | whoosh | .3
+4 | the TVs went | power_down | .3
+4 | first commercial GSM call | phone_ringing | .3 | 1.8
+4 | Spanish guitar | paper_shuffle | .3
+4 | twenty thousand times | counter_tick | .4 | 2
+5 | Swappable covers | copy_click | .5
+5 | Games like Snake | keypad_tone | .4
+5 | came the legendary | shine_chime | .4
+5 | dust, heat | amb_wind | .2 | 3
+5 | built-in flashlight | switch_off | .5
+5 | one-billionth phone | crowd_cheer | .3 | 2.5
+5 | most valuable company | coin_pile | .35
+5 | stock exchange | amb_trading | .2 | 2.5
+5 | everything changes | drone_hit | .4
+6 | the part that hurts | heartbeat_hit | .4
+6 | a prototype with | sparkle | .35
+6 | You just touch it | glass_tap | .55
+6 | People love buttons | keypad_tone | .4
+6 | They killed it | gavel | .5
+6 | quickly disappeared | whoosh | .3
+6 | in the drawer | drawer_close | .55
+7 | Steve Jobs walked onto a stage | amb_crowd | .2 | 4
+7 | He called it iPhone | applause | .4
+7 | plastic keyboards | typing | .35 | 1.8
+7 | you lose them | clink | .35
+7 | You flicked a list | card_flick | .4
+7 | You pinched a photo | select_draw | .4
+7 | It had no 3G | error_tone | .35
+7 | Nokia won | crowd_cheer | .25 | 2
+7 | Apple had sold a million | cash_register | .45
+8 | simply laughed | laugh | .3 | 2
+8 | a confidential presentation | lock_key | .5
+8 | design archive | vault_door | .35
+8 | the biggest threat | drone_hit | .35
+8 | came the prescription | pen_scratch | .4
+8 | We need touch | wood_knocks | .4
+8 | Put it with the others | paper_slap | .5
+8 | was speed | clock_ticking | .35 | 2
+9 | He gave Apple credit | camera_shutter | .35
+9 | four hundred million phones | coin_pile | .35
+9 | the trap | grille_slam | .4
+9 | from the ground up | footsteps | .25 | 1.5
+9 | a horse carriage | horses | .35 | 3
+9 | still moving | crack | .35
+9 | already making money | cash_register | .35
+10 | opened the App Store | bell_toll | .25 | 2
+10 | ten million of them | counter_tick | .4 | 1.8
+10 | security warnings | error_tone | .4
+10 | phone might explode | explosion | .4
+10 | one button | copy_click | .5
+10 | first Android phone | power_hum | .3 | 2
+10 | fighting an army | footsteps | .4 | 2.5
+10 | go with the iPhone | boing | .3
+10 | so slow and unstable | glitch | .35
+10 | walking next door | door_creak | .35 | 2
+11 | it unveiled | shine_chime | .35
+11 | half late | clock_ticking | .3 | 2
+11 | you had to push it | glass_tap | .5
+11 | A stylus | sad_trombone | .3
+11 | little stick in the box | clink | .35
+11 | iPhone killer | riser | .3
+11 | slow to a crawl | power_down | .35
+11 | a total fiasco | shatter | .35
+11 | glued a touchscreen | paste_pop | .45
+11 | you flicked, and | card_flick | .35
+11 | pressed, dragged | glass_tap | .45
+11 | and falling | falling_whistle | .3
+12 | stop the train | train_whistle | .35 | 2
+12 | a chilling answer | cold_wind | .3 | 3
+12 | They stayed silent | lamp_off | .4
+12 | Right on schedule | ding_ok | .35
+12 | It doesn't even start | buzzer | .25
+12 | green charts | ding | .35
+13 | took off | fall_whoosh | .35
+13 | in the winter | cold_wind | .3 | 3
+13 | Yes, that's real | vinyl_stop | .4
+13 | biggest phone maker on Earth | crowd_cheer | .3 | 2.5
+14 | hired its first | stamp_thud | .45
+14 | a memo that leaked | message_chime | .4
+14 | burning oil platform | fire_crackle | .4 | 5
+14 | freezing water | splash | .45
+14 | it's on fire | fire_crackle | .4 | 3
+14 | You simply swiped | card_flick | .4
+14 | sentenced to death | gavel | .5
+14 | agreed to buy | cash_register | .4
+14 | a payout of | coin_pile | .4
+14 | called it outrageous | crowd_boo | .25 | 2
+14 | the Trojan Horse | door_creak | .4 | 2.5
+15 | it wrote off | paper_slap | .45
+15 | faded away | power_down | .3
+15 | seen the famous quote | camera_shutter | .4
+15 | no evidence it was ever | vinyl_stop | .45
+15 | something wrong. It saw | drone_hit | .3
+15 | until it was too late | bell_toll | .3 | 3
+16 | But wait | rewind_start | .35
+16 | the twist | sparkle | .35
+16 | took over the French-American | stamp_thud | .45
+16 | talking to a Nokia antenna | message_chime | .35
+16 | NASA even picked | radio_static | .3 | 2
+16 | tipped over on its side | tumble | .4
+16 | box switched on | ding_ok | .45
+16 | It's a Nokia | shine_chime | .35
+16 | a sheet of glass | glass_tap | .6
