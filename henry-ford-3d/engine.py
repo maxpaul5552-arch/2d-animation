@@ -480,22 +480,34 @@ def panel():
     return PANEL.copy()
 
 
-def bars(items, t, title):
-    """items: (time, label, value text, relative height, colour)"""
-    im = panel()
+def motes(im, t):
+    """Slow drifting discs that keep a plain background alive."""
+    lay = np.zeros((H, W), np.uint8)
+    for i, (x, y, r, v, a) in enumerate(DUST[:26]):
+        ell(lay, ((x + 34 * t * (1 if i % 2 else -1) + 40 * math.sin(t * .6 + a)) % W, (y - (v + 22) * t) % (H + 160) - 80), (r * 16, r * 16), 60 + 40 * (i % 3))
+    return tint(im, lay, (150, 118, 84), .5)
+
+
+def bars(items, t, title, t0=0, dur=5):
+    """items: (time, label, value text, relative height, colour). The first bar grows as the shot opens; its value pops on the word."""
+    im = motes(panel(), t)
     if title:
-        put(im, sprite(title, fit(title, 70, 1600), CREAM), W / 2, 120)
+        put(im, sprite(title, fit(title, 70, 1600), CREAM), W / 2, 92)
     n = len(items)
     bw = min(330, 1300 // n)
     line(im, [(180, 900), (W - 180, 900)], (235, 245, 250), 8)
     for i, (at, lab, val, rel, col) in enumerate(items):
-        u = t - at
-        if u < 0:
+        g = t - (min(at, t0 + .25) if i == 0 else at)
+        if g < 0:
             continue
         cx = W / 2 + (i - (n - 1) / 2) * (bw + 130)
-        h = 620 * rel * (1 - (1 - min(1, u / .5)) ** 3)
+        k = min(1, g / .55)
+        h = 600 * rel * (1 - (1 - k) ** 3) * (1 + .07 * math.sin(min(1, g / .8) * math.pi)) + 3 * math.sin(t * 3 + i)
+        h = max(8, h)
         cv2.rectangle(im, (int(cx - bw / 2), int(896 - h)), (int(cx + bw / 2), 896), col, -1, cv2.LINE_AA)
         cv2.rectangle(im, (int(cx - bw / 2), int(896 - h)), (int(cx + bw / 2), 896), INK, 8, cv2.LINE_AA)
         put(im, sprite(lab, fit(lab, 56, bw + 120), CREAM), cx, 965)
-        pop(im, val, cx, max(215, 896 - h - 60), 84, YEL, u, bw + 130)
-    return im
+        if t >= at:
+            pop(im, val, cx, max(222, 896 - h - 60), 84, YEL, t - at, bw + 130)
+    z = 1 + .07 * min(1, (t - t0) / dur)
+    return cv2.warpAffine(im, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H * .55 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR)

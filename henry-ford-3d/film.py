@@ -174,7 +174,7 @@ def frame(part, S, t):
         say = int(caps[-1][1][1])
     tr, proj = (0, 0, 1), None
     if img == 'PANEL':
-        im = e.panel()
+        im = e.motes(e.panel(), t)
     elif img == 'EARTH':
         im = globe(t)
     elif img.startswith('BARS'):
@@ -183,7 +183,7 @@ def frame(part, S, t):
         for c in s['caps']:
             a, b, r = c[2].split('=')
             it.append((c[0], a, b, float(r), cols[c[1][-1]]))
-        im = e.bars(it, t, img[5:])
+        im = e.bars(it, t, img[5:], s['t'], dur)
         caps = []
     else:
         if img in ('USA', 'SA'):
@@ -436,9 +436,13 @@ if __name__ == '__main__':
             for c in range(a, b, 600):
                 J.append((n, t0, c, min(b, c + 600), i))
                 i += 1
+        todo = J
+        if sys.argv[2:]:        # render charts : only the segments that show one of these pictures
+            hit = [(n, t0 + s['t'], t0 + s['end']) for n, t0, a, b in spans() for s in P[n] if any(s['img'].startswith(x) for x in sys.argv[2:])]
+            todo = [j for j in J if any(n == j[0] and x * FPS < j[3] + 1 and y * FPS > j[2] - 1 for n, x, y in hit)]
         with Pool(8) as pool:
-            for k, o in enumerate(pool.imap(render, J, chunksize=1)):
-                print(k + 1, '/', len(J), o, flush=True)
+            for k, o in enumerate(pool.imap(render, todo, chunksize=1)):
+                print(k + 1, '/', len(todo), o, flush=True)
         open('out/list.txt', 'w').write(''.join(f"file 'seg_{j[4]:03d}.mp4'\n" for j in J))
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-i', 'out/list.txt', '-i', 'out/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'out/henry_ford_full.mp4'], check=True)
         print('done')
