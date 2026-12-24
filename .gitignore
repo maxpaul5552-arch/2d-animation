@@ -68,3 +68,6 @@ __pycache__/
 nokia-2d/check/
 !nokia-2d/chars/*.png
 !nokia-2d/scenes/*.jpg
+
+# finished videos stay on this computer; GitHub is only for rendering
+videos/
