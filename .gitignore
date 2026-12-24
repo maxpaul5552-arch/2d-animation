@@ -65,3 +65,6 @@ henry-ford-3d/scenes/PROMPTS_ANTIGRAVITY.md
 __pycache__/
 !henry-ford-3d/maps/Blank_US_Map_(states_only).png
 !henry-ford-3d/maps/South_America_blank_map.png
+nokia-2d/check/
+!nokia-2d/chars/*.png
+!nokia-2d/scenes/*.jpg
