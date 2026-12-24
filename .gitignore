@@ -51,3 +51,11 @@ what-if-studio/study/whisper-log.txt
 !what-if-studio/public/morgan-full/assets/*.mp4
 !launch-studio/public/*.wav
 !freudix-blender/deliveries/verdict_audio.wav
+
+# Keys and passwords
+.env
+.env.*
+
+# Henry Ford: the scene pictures (small enough for plain git)
+!henry-ford-3d/scenes/*.jpg
+henry-ford-3d/scenes/PROMPTS_ANTIGRAVITY.md

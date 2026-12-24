@@ -1,0 +1,21 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Line,Segoe Print,64,&H00FFFFFF,&H00101010,&H80000000,1,0,1,5,2,2,80,80,60,1
+Style: Say,Segoe Print,60,&H0082DCFF,&H00101010,&H80000000,1,0,1,5,2,2,80,80,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:03.90,Line,,0,0,0,,{\fad(120,80)}June 4, 1896 — 2:00 a.m.
+Dialogue: 0,0:00:04.30,0:00:05.95,Line,,0,0,0,,{\fad(80,60)}Finished!
+Dialogue: 0,0:00:06.50,0:00:08.25,Line,,0,0,0,,{\fad(80,60)}One tiny problem.
+Dialogue: 0,0:00:08.50,0:00:10.40,Line,,0,0,0,,{\fad(80,60)}Wider than the shed door
+Dialogue: 0,0:00:11.30,0:00:13.00,Say,,0,0,0,,{\fad(80,60)}“So we take it apart?”
+Dialogue: 0,0:00:14.95,0:00:15.45,Say,,0,0,0,,“No.”
+Dialogue: 0,0:00:15.45,0:00:16.80,Say,,0,0,0,,“Hand me the axe.”
+Dialogue: 0,0:00:18.45,0:00:20.25,Line,,0,0,0,,{\fad(60,60)}Straight through the wall
+Dialogue: 0,0:00:20.85,0:00:23.00,Line,,0,0,0,,{\fad(80,80)}His first car, out in the rain
