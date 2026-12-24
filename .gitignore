@@ -59,3 +59,7 @@ what-if-studio/study/whisper-log.txt
 # Henry Ford: the scene pictures (small enough for plain git)
 !henry-ford-3d/scenes/*.jpg
 henry-ford-3d/scenes/PROMPTS_ANTIGRAVITY.md
+
+# Henry Ford narration (Git LFS)
+!henry-ford-3d/audio/vo_*.mp3
+__pycache__/
