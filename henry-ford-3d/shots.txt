@@ -1,0 +1,364 @@
+# start word or second | picture | camera from > to | effects | sounds | captions (word:position:style:text)
+== 1
+0 | sc01_hook | w*1.0>w*1.1 | burst | title_boom | 0.25::yB:FORD
+one | p6f_jam | w*1.35>w*1.0 | | amb_crowd*.3 | recognizable::y:Known everywhere on Earth
+But | p8b_rouge | w*1.0>w*1.12 | smoke | amb_mill*.3 | company::w:Before the company...
+one | sc02_farm | w*1.0>f0*m | | amb_birds*.4 | stubborn::y:One stubborn farm boy
+hated | . | .8,.5*1.7>.84,.42*2.3 | shake | bonk | hated::rB:HATED horses
+A | p6a_rich | w*1.0>w*1.15 | | cash_register*.4 | expensive::y:A toy for millionaires
+put | p6b_farmer | w*1.0>w*1.2 | bump | whoosh | half::y:Half the world on wheels
+And | sc06_line | w*1.0>f0*m | | amb_mill*.4 | tried::w:Then he tried to run...
+world | p7f_obey | w*1.25>w*1.0 | | drone_hit*.5 | 17.1::r:...THE WHOLE WORLD
+So | sc09_sixcents | f0*m>f0*c | | boing*.4 | kid::w:So how did a kid... & history::y:...who failed a history quiz
+reshaped | q14c_picnic | w*1.0>w*1.12 | | shine_chime*.5 | modern::yB:Change modern life?
+== 2
+0 | p2a_watch | w*1.0>f0*m | dust | whoosh | meet::yB:Young Henry
+Dearborn | USA | .5,.5*1.0>.505,.585*2.1 | | whoosh | dearborn::pin:Dearborn, Michigan@1154,334 & 1875::y+:1875
+Henry | sc02_farm | w*1.15>w*1.0 | | amb_birds*.4 | farm::w:Born on a farm
+from | . | f0*m>f0*c | | | walk::w:From his first steps...
+hated | . | f0*c1.15>f0*c1.25 | shake | bonk | hated::rB:HATED IT
+Too | . | .62,.8*1.9>.7,.8*1.9 | | squish*.0 | mud::w:Too much mud
+too | . | .42,.45*2.0>.42,.45*2.2 | | | sweat::w:Too much sweat
+too | . | .85,.4*1.7>.85,.4*1.9 | | | work::w:Too much work & little::r:Too little result
+Then | . | .33,.36*2.2>.31,.45*3.2 | | shine_chime*.5 | 12::y:Age 12 & pocket::y:A pocket watch
+Most | p2b_clocks | .1,.2*2.4>.27,.25*2.4 | | clock_ticking*.5 | check::w:Most kids check the time
+Henry | p2a_watch | f0*c>f0*c1.1 | | watch_tick | immediately::y:Not Henry
+entire | . | .4,.75*2.0>.65,.8*2.3 | | coin_spin*.4 | dozens::y:Dozens of tiny pieces
+put | . | w*1.4>w*1.0 | dust | ding*.5 | back::y:...and back together
+By | p2b_clocks | w*1.0>w*1.1 | | clock_ticking*.4 | 15::y:Age 15
+every | . | .7,.4*1.9>.8,.4*1.9 | | bell_toll*.3 | broken::w:Every broken clock in the county
+34.25 | p2c_corn | f1*m>f1*m1.1 | | amb_wind*.3 | 34.3::s1:Henry, the corn / needs plowing.
+What | . | f0*m>f0*m1.15 | | | what::s0:What if a machine / did it instead?
+Machines | . | w*1.0>w*1.04 | | | machines::s1:Machines don't / plow corn, Henry.
+Not | . | f0*c>f0*c1.15 | | ding*.5 | not::s0:Not yet.
+At | p2d_detroit | w*1.0>w*1.1 | | footsteps*.5 | 16::y:Age 16
+straight | . | w*1.12>.85,.5*2.2 | | train_whistle*.4 | detroit::yB:DETROIT
+== 3
+0 | p3a_edisonco | w*1.0>f0*m | | amb_mill*.35 | day::y:BY DAY & engineer::w:Engineer at Edison Illuminating
+By | p3b_shednight | w*1.0>.6,.68*2.2 | | amb_night*.5 | night::y:BY NIGHT
+tiny | . | .6,.68*2.2>.6,.68*2.9 | | | coal::w:A tiny coal shed
+building | sc03_shed_axe | .5,.55*1.3>.5,.6*1.7 | dust | wood_knocks*.4 | 10::y:A 500-pound contraption
+four | . | .33,.75*2.0>.68,.75*2.0 | | | bicycle::w:Four bicycle wheels
+He | . | w*1.0>w*1.1 | | ding*.5 | quadra::yB:The Quadricycle
+15.72 | SHED | | | |
+36.6 | USA | .6,.55*1.25>.72,.57*1.35 | | train_whistle*.4 | 36.7::pin:Detroit@1160,332 & later::route:1160,332>1418,345 & new::pin+:New York@1418,345
+showed | p3c_banquet | w*1.0>w*1.12 | | amb_crowd*.25 | sketches::w:He shows his sketches
+hero | . | f1*m>f1*c | | | thomas::y:Thomas Edison, his hero
+43.28 | . | .4,.42*2.2>.4,.42*2.7 | | paper_slap*.5 | gas::w:A gas engine
+slammed | p3d_fist | w*1.15>w*1.0 | shake,flash | stamp_thud*.9,shatter*.35 | slammed::rB:BAM!
+young | . | f0*m>f0*m1.1 | | | young::s0:Young man, / that's the thing!
+You | . | f0*c>f0*c1.1 | | | you::s0:You have it.
+Keep | . | f0*c1.1>f0*c1.25 | | | keep::s0:Keep at it!
+That | p3c_banquet | f0*c>f0*c1.15 | | | permission::y:Permission granted
+He | p3e_quits | w*1.0>w*1.12 | | door_creak*.4,footsteps*.4 | quit::yB:HE QUIT
+== 4
+0 | p4a_failed | w*1.25>w*1.0 | rain,shake | power_down*.6,amb_wind*.3 | failed::rB:FAILED & twice::rB:TWICE
+His | . | .3,.35*1.6>.4,.4*1.6 | rain | | detroit::w:Detroit Automobile Company
+burned | PANEL | | bills | coin_pile*.5 | 6.6::r:Investors' money: gone
+built | p4a_failed | .75,.62*1.7>.8,.62*1.9 | rain | | fewer::y:Fewer than 20 cars
+went | . | .43,.45*2.0>.42,.48*3.0 | rain | gavel*.5 | bankrupt::rB:BANKRUPT & january::w:January 1901
+Suddenly | . | f0*m>f0*c | rain | | nobody::w:Nobody would fund him
+So | p4b_sweep | f0*m>f0*m1.15 | | boing*.4 | slightly::y:Something slightly insane
+He | . | .65,.5*1.2>.65,.45*1.7 | | wood_knocks*.4 | 26::y:26 horsepower & sweepstakes::yB:SWEEPSTAKES
+challenged | sc04_race | f2*c>f2*c1.2 | speed | crowd_boo*.3 | alexander::w:vs. Alexander Winton & undefeated::r:The undefeated champion
+On | . | .12,.25*2.0>.3,.3*1.8 | | crowd_cheer*.4 | october::y:October 10, 1901 & 31.6::w:8,000 spectators
+Winton | . | f2*m>f2*c | speed,bump | whoosh | early::r:Winton leads
+Then | . | .86,.22*2.0>.8,.3*2.6 | shake | power_down*.5,bonk*.4 | engine::rB:Engine trouble!
+Ford | . | w*1.3>w*1.0 | speed,bump | whoosh | flew::yB:FORD PASSES!
+won | p4c_winner | w*1.0>f0*m | confetti | crowd_cheer*.5 | 39.8::y:$1,000 prize & famous::yB:FAMOUS
+Investors | p4d_investors | w*1.0>w*1.1 | | coin_pile*.4 | rushed::w:The investors are back
+second | . | .53,.4*1.7>.53,.4*2.0 | | stamp_thud*.4 | second::y:Company no. 2
+48.79 | . | f1*m>f1*m1.1 | | | 48.84::s1:Great! Now build / us a car we can sell.
+Wait | . | f0*m>f0*m1.1 | | | wait::s0:Wait, look at this / faster race car!
+Henry | . | f1*c>f1*c1.15 | | | henry::s1:Henry. Please.
+Four | p4e_pushed | w*1.0>w*1.1 | | door_creak*.4 | months::w:Four months later & pushed::rB:PUSHED OUT
+kept | . | f1*m>f1*c | | lock_key*.5 | factory::r:They kept his factory
+hired | p4f_cadillac | f0*m>f0*c | | | engineer::w:Hired another engineer
+That | . | w*1.0>.6,.5*1.4 | | drone_hit*.4 | name::w:The new name?
+Cadillac | . | .65,.45*1.4>.65,.45*1.6 | burst,shake | title_boom | cadillac::yB:CADILLAC
+Yes | p4e_pushed | f0*c>f0*c1.15 | | boing*.4 | failed::w:His failed startup...
+became | p4f_cadillac | .65,.45*1.2>.65,.45*1.5 | flash | shine_chime*.5 | became::y:...became Cadillac
+== 5
+0 | p5a_founding | w*1.0>w*1.1 | | whoosh | 1903::y:June 1903 & last::w:One last shot
+3.2 | . | .4,.55*2.0>.4,.55*2.6 | | cash_register*.5 | 4::y:#0>28000#${:,}
+12 | . | .8,.35*1.6>.85,.35*1.7 | | | 12::w:12 investors
+two | . | f2*m>f1*m | | | tough::w:Tough shop owners & dodge::y:John & Horace Dodge
+He | . | f0*m>f0*c | | stamp_thud*.6 | ford::yB:Ford Motor Company
+Within | PANEL | | bills | counter_tick*.5,power_down*.4 | bank::w:Bank account & 16.6::rB+:#28000>223.65#${:,.2f}
+They | p5a_founding | f0*c>f0*c1.2 | | bell_toll*.5 | days::r:Days from dying
+Then | USA | .5,.6*1.5>.52,.6*1.7 | | telegraph*.4 | 21.9::y:July 23, 1903 & chicago::pin+:Chicago@1040,362 & dr::route+:1040,362>1160,332 & 26::pin+:Detroit@1160,332
+wrote | sc05_cheque | w*1.0>f1*m | | pen_scratch*.6 | 26.3::w:Dr. Ernst Pfennig & 27.2::yB:$850 check
+very | . | .62,.42*2.4>.62,.42*3.0 | | cash_register*.6 | first::y:First Ford ever sold
+The | . | f0*m>f0*c | | | survived::y:They survived!
+33.2 | p5b_selden | .72,.35*1.8>.72,.35*2.2 | shake | gavel*.7 | 33.4::rB:SUED
+You | . | w*1.0>.45,.35*1.5 | | | clever::w:George Selden, lawyer
+patented | . | .7,.3*2.0>.7,.3*2.6 | | stamp_thud*.6 | basic::y:Patent: "a gasoline car"
+even | . | .45,.3*1.7>.45,.3*2.0 | | boing*.3 | never::r:He never built one to sell
+44.69 | p5c_fee | w*1.0>.35,.55*1.6 | | drone_hit*.4 | powerful::w:A powerful cartel
+forced | p5b_selden | w*1.1>.45,.35*1.4 | | coin_clink*.6 | every::w:Every American automaker... & royalty::r:...pays on every car
+52.37 | p5c_fee | f1*m>f1*m1.1 | | | 52.42::s1:Pay us your fee, / Mr. Ford.
+You | . | f0*m>f0*m1.1 | | | you::s0:You didn't build a car. & filed::s0:You filed paperwork.
+Then | . | f1*c>f1*c1.1 | | | then::s1:Then we'll see / you in court.
+Ford | . | f0*c>f0*c1.2 | | clock_ticking*.4 | alone::w:Alone & eight::yB:8 years
+In | p5e_appeal | f0*m>w*1.0 | | gavel*.8 | 1911::y:1911 & favor::y:Ford wins
+shattered | . | .5,.62*1.6>.5,.62*1.9 | shake,flash | shatter*.6 | patent::rB:Patent monopoly: broken
+Overnight | p5d_hero | w*1.0>w*1.1 | confetti | crowd_cheer*.5 | overnight::w:Overnight
+He | . | f0*m>f0*c | confetti,burst | shine_chime*.5 | folk::yB:America's folk hero
+== 6
+0 | sc01_hook | f0*m>w*1.0 | burst | title_boom*.7 | idea::y:The idea that changed / the 20th century
+In | p6a_rich | w*1.0>w*1.1 | | amb_birds*.3 | 1908::y:1908 & luxury::w:Handmade toys for the rich
+Ford | . | f1*c>f1*c1.2 | | | opposite::y:Ford wanted the opposite
+One | sc01_hook | .7,.55*1.3>.7,.55*1.6 | | wood_knocks*.4 | simple::w:Simple & indestructible::y:Indestructible
+any | p6b_farmer | w*1.0>w*1.12 | bump | whoosh | farmer::y:For any farmer or worker
+He | . | f0*m>f1*m | bump | shine_chime*.6 | model::yB:MODEL T
+17.0 | sc01_hook | .7,.55*1.2>.7,.55*1.5 | | cash_register*.6 | 17.6::yB:$850
+but | p6a_rich | f1*m>f1*c | | power_down*.3 | expensive::r:Still too expensive
+Ford | sc06_line | f0*m>f0*c | | | only::w:Only one way...
+build | . | w*1.0>w*1.15 | speed | whoosh | faster::yB:BUILD IT FASTER
+Inspired | USA | .5,.6*1.4>.45,.62*1.9 | | whoosh*.4 | chicago::pin:Chicago@1040,362
+where | p6c_meat | w*1.0>w*1.12 | | amb_crowd*.2 | 31::w:Meatpacking plants
+past | . | .2,.2*2.0>.75,.2*2.0 | | step*.5 | overhead::y:The work comes to the worker
+34 | p6d_oldway | f0*m>f0*c | | ding*.4 | flipped::yB:FLIP IT
+Instead | . | .7,.5*1.4>.7,.5*1.6 | | footsteps*.5 | walking::w:Before: workers walk
+he | sc06_line | w*1.0>.7,.55*1.5 | | amb_mill*.4 | moving::y:Now: the car moves
+Each | . | .8,.45*2.0>.8,.45*2.3 | | wood_knocks*.4 | one::y:One spot & single::y:One task
+all | . | .3,.45*1.7>.7,.5*1.7 | | clock_ticking*.4 | day::r:All. Day. Long.
+The | BARS Time to build one car | | | drone_hit*.4 | 50.9::bar-r:Before=12 h 30=1.0 & 54.1::bar-g:After=93 min=.124
+Everything | sc06_line | f0*c>f0*c1.2 | | whoosh*.4 | stripped::w:Stripped down for speed
+even | p6e_paint | w*1.0>.2,.6*1.6 | | bottle_smash*.0 | paint::y:Even the paint
+Colored | . | .2,.65*1.7>.2,.65*2.0 | | buzzer*.4 | too::r:Too slow to dry & clogged::r:Clogs the line
+Only | . | .5,.62*1.8>.5,.62*2.2 | | | japan::yB:"Japan Black"
+dried | . | .77,.45*1.6>.77,.45*1.9 | | electric_crackle*.3 | fast::w:Dries fast in the ovens
+69.0 | . | f0*m>f0*c | | | 70.9::w:"Any color they want...
+so | . | w*1.0>.8,.5*1.5 | flash | stamp_thud*.6 | black::yB:...so long as it's BLACK"
+74.9 | BARS Price of a Model T | | | cash_register*.5 | 75.0::bar-r:1908=$850=1.0 & 79.5::bar-g:1925=$260=.306
+80.9 | sc01_hook | .7,.55*1.2>.7,.55*1.45 | | coin_pile*.4 | 81::y:About $4,700 today
+Ford | p6f_jam | .5,.7*1.8>w*1.0 | | amb_crowd*.3,counter_tick*.4 | 86.2::yB:#0>15000000#{:,}
+At | . | w*1.0>w*1.15 | | | peak::w:At its peak...
+half | EARTH | | | shine_chime*.5 | half::y:Over half of all cars on Earth & model::yB:Model T
+== 7
+0 | sc06_line | w*1.0>w*1.1 | | amb_mill*.4 | giant::w:One giant problem
+turning | p7a_tired | w*1.0>.6,.35*1.4 | | | machines::w:Humans as machines
+People | . | .62,.35*1.7>.62,.35*2.0 | shake | bonk | hated::rB:PEOPLE HATED IT
+Repeating | . | .72,.72*1.8>.8,.72*2.2 | | wood_knocks*.5 | exact::w:Same turn. Same bolt.
+nine | . | .87,.3*2.0>.87,.3*2.6 | | clock_ticking*.5 | nine::y:9 hours a day & soul::r:Soul-crushing
+Workers | p7b_turnover | w*1.0>w*1.12 | | footsteps*.6 | walked::yB:THEY WALKED OUT
+in | . | f0*m>f0*c | | counter_tick*.5 | 1913::w:1913 turnover & 16.8::rB+:#0>370#{}%
+Think | p7b_turnover | w*1.12>w*1.2| | drone_hit*.3 | 19::w:Think about that
+Ford | BARS Every year | | | whoosh*.4 | 21.6::bar-r:Men hired=50,000=1.0 & 24.3::bar-g:Jobs to fill=14,000=.28
+Training | p7b_turnover | .75,.55*1.6>.85,.55*1.7 | | coin_clink*.5 | constantly::w:Always training new men & bleeding::r:Bleeding money
+So | p7c_press | w*1.0>w*1.1 | snow0 | paper_slap*.4 | january::y:January 5, 1914
+Ford | . | f0*m>f0*c | cameras,flash | title_boom*.6 | bombshell::rB:BOMBSHELL
+terrified | . | f2*m>f3*m | cameras | gasp*.5 | terrified::r:Every CEO is terrified
+37.0 | BARS The workday | | | clock_ticking*.4 | 37.4::bar-r:Before=9 hours=1.0 & eight::bar-g:After=8 hours=.889
+40.4 | BARS Daily pay | | | cash_register*.6 | 40.6::bar-r:Before=$2.34=.468 & 43.7::bar-g:After=$5=1.0
+45.7 | p7d_mob | w*1.0>w*1.12 | snow | crowd_cheer*.4,amb_wind*.4 | 46::y:10,000 men
+factory | . | f1*m>f0*m | snow,shake | crowd_gasp*.3 | freezing::w:In the freezing snow
+Newspapers | p8f_leak | w*1.0>.6,.4*1.3 | | paper_slap*.5 | saint::yB:"A SAINT!"
+Other | p4d_investors | .1,.35*2.0>f1*c | | crowd_boo*.3 | crazy::rB:"CRAZY!"
+What | sc01_hook | f0*c>f0*c1.2 | | | nobody::w:What nobody noticed...
+58 | . | f0*c1.2>f0*c1.35 | | drone_hit*.5 | 58.1::r:the fine print
+The | PANEL | | | stamp_thud*.5 | 59.2::yB:$5 a day* & automatic::r:*Not automatic & half::y:Half = a bonus, on conditions
+To | sc07_inspector | w*1.0>f0*m | | | pass::w:You must pass inspection
+Ford's | p7e_army | w*1.0>w*1.12 | | footsteps*.5 | sociological::y:The Sociological Department
+An | . | f0*m>f1*m | | footsteps*.5 | investigators::w:An army of investigators
+your | . | .88,.45*1.8>.9,.45*2.2 | | wood_knocks*.7 | unannounced::rB:KNOCK KNOCK
+Kitchen | sc07_inspector | w*1.0>w*1.08 | | | kitchen::s0:Kitchen looks tidy.
+Wait | . | f0*c>f0*c1.1 | | gasp*.3 | wait::s0:Wait... / is that whiskey?
+It's | . | f1*m>f1*m1.1 | | | it's::s1:It's my own house!
+and | . | f0*m>f0*c | | | and::s0:And it's / Mr. Ford's $5.
+No | . | f0*c>f0*c1.1 | | | no::s0:No drinking. & gambling::s0:No gambling. & save::s0:Save your money.
+stay | . | f0*c1.1>f0*c1.2 | | | stay::s0:Stay married. & or::s0:Or go back to $2.
+Turnover | p7f_obey | w*1.25>w*1.0 | | amb_mill*.4 | vanished::y:Turnover: gone & exploded::y:Productivity: up
+Ford | . | f0*m>f0*c | | drone_hit*.5 | dangerous::r:Something dangerous
+Money | . | f2*m>f1*m | | | labor::w:Money bought labor...
+95.4 | . | f0*c>f0*c1.2 | dark | title_boom*.7 | 95.6::rB:...and OBEDIENCE
+== 8
+0 | p8a_vault | w*1.0>w*1.12 | | vault_door*.6 | 1916::y:1916 & drowning::yB:DROWNING IN CASH
+sitting | . | f0*m>f0*c | bills | coin_pile*.6 | 5.1::yB:$100,000,000+
+Most | p4d_investors | w*1.0>.2,.4*1.5 | | | shareholders::w:Most bosses pay shareholders
+Henry | p8a_vault | f0*c>f0*c1.2 | | boing*.3 | opposite::yB:Not Henry
+He | p5a_founding | .8,.4*1.5>.8,.4*1.7 | | buzzer*.4 | dividends::r:Special dividends: cut
+cutting | sc01_hook | .7,.55*1.2>.7,.55*1.5 | | cash_register*.4 | prices::y:Cheaper cars
+building | p8b_rouge | w*1.0>w*1.15 | smoke | amb_mill*.4 | enormous::y:An enormous new factory
+His | p5a_founding | f2*m>f1*m | | | horace::w:John & Horace Dodge
+24.3 | . | f1*c>f1*c1.15 | | ding*.4 | 24.6::yB:10% of Ford
+26 | p8c_scheme | w*1.0>f0*m | | drone_hit*.4 | secretly::w:Secretly...
+launch | . | .75,.5*1.4>.75,.5*1.7 | | whoosh*.4 | rival::r:...a rival car company
+Were | sc08_dodge | f0*m>f0*c | shake | crowd_boo*.3 | furious::rB:FURIOUS
+sued | . | w*1.0>w*1.1 | | gavel*.7 | sued::rB:THEY SUED
+Inside | p8d_court | w*1.0>f0*m | | amb_crowd*.2 | courtroom::w:In the courtroom & simple::w:One simple question
+Wasn't | . | f0*m>f0*c | | | supposed::w:Maximum profits / for the owners?
+Ford | . | f1*m>f1*c | | gulp*.4 | wince::y:His own lawyers wince
+My | . | f1*m>f1*m1.1 | | | my::s1:My ambition is to / employ still more men,
+47 | . | f1*c>f1*c1.1 | | | 47.1::s1:to spread the benefits / of this system,
+incidentally | . | f1*c1.1>f1*c1.2 | | | incidentally::s1:and incidentally / to make money.
+Did | . | f0*m>f0*c | | gasp*.4 | did::s0:Did you just say / "incidentally"?
+Yes | . | f1*c>f1*c1.1 | | ding*.4 | yes::s1:Yes.
+In | sc08_dodge | f1*m>f1*c | | gavel*.6 | 1919::y:February 1919 & michigan::w:Michigan Supreme Court
+crushed | . | f2*m>f2*c | shake | gavel*.9 | crushed::rB:CRUSHED
+They | . | f1*c>w*1.0 | | | exists::w:A company exists for the / profit of shareholders
+ordered | p8e_angry | .5,.78*1.5>.5,.8*1.8 | | cash_register*.6 | 68.3::rB:$19.2 million
+69.9 | . | .47,.8*1.9>.47,.8*2.2 | | pen_scratch*.7 | check::w:He signs the check
+swore | . | f0*m>f0*c | shake | power_down*.3 | nobody::rB:NEVER AGAIN
+Weeks | p8a_vault | f0*m>f0*c1.1 | dark | drone_hit*.5 | bluffs::y:The coldest bluff
+80.0 | p8f_leak | w*1.0>.6,.4*1.3 | | paper_slap*.5 | resigning::rB:"FORD RESIGNS!"
+start | . | f0*c>f0*c1.1 | | | brand::w:"A brand new company!" & cheaper::y:"An even cheaper car!"
+Without | p8g_panic | .5,.4*1.3>w*1.0 | | crowd_gasp*.5 | collapse::r:The stock would collapse
+Panicked | . | f0*m>f1*m | shake | crowd_gasp*.5,footsteps*.5 | panicked::rB:PANIC! & sell::rB:SELL! SELL!
+Using | p8h_buyout | w*1.0>w*1.1 | | | secret::w:A secret loan
+bought | . | .7,.75*1.6>.7,.75*1.9 | bills | cash_register*.6 | bought::w:He buys everyone out & 101.5::yB:$105 million
+103.7 | . | f0*m>f1*m | | | 103.9::y:Nearly $2 billion today
+For | p8i_alone | w*1.0>w*1.15 | | | 108.9::yB:#0>100#{}%
+No | . | .3,.7*1.6>.7,.7*1.6 | | buzzer*.3 | board::w:No board & 111.9::w:No shareholders
+no | . | f0*m>f0*c | dark | title_boom*.7 | left::rB:No one left to say no
+== 9
+0 | sc01_hook | f0*m>f0*c | | whoosh | summer::y:Summer 1919
+4.6 | p9c_buttons | f0*m>f0*c | | boing*.4 | genius::yB:A genius... & everything::w:...at everything?
+Three | sc01_hook | f0*c>f0*c1.2 | | | earlier::w:Three years earlier & history::y:"History is more or less... & bunk::yB:...BUNK."
+The | p9a_editor | w*1.0>w*1.12 | | telegraph*.5 | tribune::wv:The Chicago Tribune
+calling | . | .45,.45*1.25>.45,.45*1.45 | | stamp_thud*.6 | anarchist::rBv:"ANARCHIST" & ignorant::rv:"Ignorant idealist"
+Ford | p9b_outraged | f0*m>f0*c | shake | bottle_smash*.4 | outraged::rB:OUTRAGED
+sued | . | w*1.0>.5,.55*1.4 | | gavel*.6 | 24.4::yB:$1,000,000 lawsuit
+Big | . | f0*c>f0*c1.2 | | buzzer*.4 | big::r:Big mistake
+The | sc09_sixcents | f1*m>f1*c | | | elliot::w:Elliott Stevenson, / the paper's lawyer
+Henry | . | w*1.0>f0*m | | amb_crowd*.2 | eight::r:8 brutal days
+simply | . | w*1.1>w*1.0 | | | fifth::yB:A 5th-grade history quiz
+36.2 | . | f1*m>f1*m1.1 | | | 36.3::s1:When was the / American Revolution?
+1812 | . | f0*c>f0*c1.15 | | buzzer*.6 | 1812::s0:1812?
+Did | . | f1*c>f1*c1.1 | | | did::s1:Did you ever hear / of Benedict Arnold?
+I | . | f0*m>f0*m1.1 | | | i::s0:I have heard the name.
+Who | . | f1*c1.1>f1*c1.2 | | | who::s1:Who was he?
+I've | . | f0*c>f0*c1.1 | | | i've::s0:I've forgotten just / who he is... & 47.7::s0:He is a writer, / I think.
+The | p9d_laugh | w*1.0>w*1.12 | shake | laugh*.7,crowd_cheer*.3 | erupted::yBv:HA HA HA!
+Ford | p9b_outraged | f0*m>f0*c | | | clutter::w:"Why clutter my brain / with facts?"
+54.9 | p9c_buttons | .4,.65*1.8>.55,.65*1.8 | | copy_click*.7 | push::y:A row of buttons
+summon | . | w*1.0>.85,.4*1.6 | | door_creak*.5 | summon::w:Press one, get an answer
+Technically | p9d_laugh | f0*m>f0*c | | gavel*.6 | agreed::w:The jury agreed & anarchist::w:Not an anarchist
+so | p9c_buttons | f0*c>f0*c1.1 | confetti | crowd_cheer*.3 | won::yB:FORD WON!
+65.2 | sc09_sixcents | .53,.88*2.0>.53,.88*2.5 | | coin_spin*.6 | 65.3::w:The jury awarded him... & 67.4::rB:6 cents
+Six | p9e_pennies | .5,.85*1.9>.5,.8*1.6 | | coin_clink*.6 | six::yB^:Six pennies
+laughed | . | w*1.0>w*1.1 | | laugh*.6 | laughed::r:The whole country laughed
+Ford | . | f0*m>f0*c | dark | drone_hit*.5 | never::r:He never forgave them
+== 10
+0 | p8i_alone | w*1.0>f0*m | | whoosh | survival::yB:SURVIVAL
+Two | q10a_slump | w*1.0>w*1.12 | | power_down*.5,amb_wind*.4 | 1921::y:1921 & slammed::rB:RECESSION
+Still | p8e_angry | f0*m>f0*c | | | debt::w:Still in debt
+13 | BARS A few months to pay | | | counter_tick*.4 | 13.8::bar-r:Debt=$58M=1.0 & 17.5::bar-g:Cash=$20M=.345
+On | USA | .7,.55*1.4>.8,.58*1.9 | | whoosh*.4 | wall::pin:Wall Street@1418,345
+big | q10b_vultures | w*1.0>f0*m | dark0 | drone_hit*.6 | smelled::rB:They smelled blood
+Just | . | f1*m>f2*m | | bell_toll*.4 | morgan::w:Like J.P. Morgan / and the railroads
+waited | . | .15,.12*2.0>.2,.15*2.4 | | amb_night*.4 | begging::w:Waiting for Ford to beg
+rescue | q10c_loan | .15,.75*1.8>.4,.45*1.6 | | paper_slap*.5 | rescue::w:A rescue loan... & treasurer::r:...if they run his company
+We | . | f1*m>f1*m1.1 | | | we::s1:We can lend you / the money, Mr. Ford.
+36.3 | . | f1*c>f1*c1.1 | | | 36.4::s1:We just need to appoint / your new financial boss.
+No | . | f0*c>f0*c1.1 | | | no::s0:No thanks.
+Get | . | f0*c1.1>f0*c1.3 | shake | stamp_thud*.6 | get::s0:Get out.
+Instead | sc10_bankers | w*1.0>w*1.1 | | vault_door*.5 | borrowing::y:No Wall Street money
+Ford | p4e_pushed | f0*m>w*1.0 | | door_creak*.4 | managers::r:Managers fired
+liquidated | p7a_tired | .8,.75*1.6>.8,.75*1.9 | | cash_register*.5 | idle::w:Idle parts sold & trains::y:Faster trains
+shipped | q10d_dealer | .5,.35*1.4>.5,.35*1.1 | | train_whistle*.4 | thousands::w:Thousands of cars... & ordered::r:...nobody ordered
+demanding | . | .85,.45*1.7>.85,.45*2.0 | | cash_register*.5 | cash::yB:CASH ON DELIVERY
+We | . | f1*m>f1*m1.1 | | | we::s1:We didn't order / 50 cars!
+Pay | . | f0*m>f0*c | | | pay::s0:Pay cash... & or::s0:...or lose your / Ford dealership.
+Desperate | . | f1*c>f1*c1.15 | | gulp*.4 | desperate::r:Desperate dealers
+ran | q10e_localbank | w*1.0>w*1.1 | | footsteps*.6 | local::w:Off to the local bank
+borrowed | . | .75,.5*1.7>.78,.5*2.0 | | coin_pile*.5 | themselves::y:THEY borrow the money
+In | p8a_vault | w*1.0>w*1.12 | bills | cash_register*.6 | 68.8::yB:#0>87#${} million
+paid | p8e_angry | .5,.8*1.6>.5,.8*1.9 | | stamp_thud*.7 | dollar::yB:DEBT: $0
+slammed | sc10_bankers | w*1.0>w*1.15 | shake,flash | vault_door*.9 | slammed::rB:SLAM!
+== 11
+0 | p8b_rouge | f0*m>w*1.0 | smoke | whoosh | total::yB:Total self-sufficiency
+He | q11a_empire | w*1.0>w*1.1 | | amb_mill*.3 | steel::w:Steel & glass::w:Glass & coal::w:Coal & iron::w:Iron
+So | . | .1,.75*1.8>.12,.75*2.0 | | wood_knocks*.4 | mines::y:His own mines
+10.3 | . | .32,.7*1.8>.35,.7*2.0 | | wood_knocks*.4 | forests::y:His own forests
+11.3 | . | .72,.75*1.8>.76,.75*2.0 | | ship_horn*.4 | ships::y:His own ships
+built | p8b_rouge | w*1.0>w*1.15 | smoke | amb_mill*.4 | rouge::yB:River Rouge
+There | sc01_hook | .55,.8*2.0>.62,.8*2.4 | | | ingredient::w:One thing was missing & rubber::yB:RUBBER
+British | q11b_planters | w*1.0>w*1.12 | | | dutch::w:British and Dutch plantations & controlled::r:They control the market
+Ford's | sc11_fordlandia | f0*m>f0*c | | ding*.4 | solution::y:Ford's solution?
+Buy | SA | .5,.4*1.0>.51,.4*1.6 | | whoosh | 25.1::pin:The Amazon@362,262 & 25.4::y+:Millions of acres
+built | q11c_ship | w*1.0>w*1.12 | | ship_horn*.5 | american::w:An American town, from scratch
+He | sc11_fordlandia | w*1.0>w*1.15 | | amb_birds*.4 | called::yB:FORDLÂNDIA
+He | . | .3,.4*1.7>.5,.4*1.7 | | wood_knocks*.4 | midwestern::w:Midwestern houses
+banned | . | f0*c>f0*c1.1 | | buzzer*.5 | alcohol::r:Alcohol: banned
+installed | q11d_cafeteria | .72,.2*2.0>.72,.2*2.6 | | clock_ticking*.6 | clocks::w:Time clocks
+tried | . | w*1.0>w*1.1 | | | force::w:Jungle workers... & oatmeal::y:Oatmeal & spinach::yB:...and spinach
+self | . | f2*m>f1*c | | gulp*.4 | cafeteria::r:They were not impressed
+He | sc11_fordlandia | .78,.5*1.7>.78,.5*2.0 | | | hire::r:Not one trained botanist
+In | q11e_riot | w*1.0>w*1.1 | | electric_crackle*.4 | 1930::y:December 1930 & snapped::rB:They snapped
+smashed | . | .15,.2*1.7>.15,.2*2.1 | shake | shatter*.6,crowd_boo*.3 | clocks::r:Down with the clocks
+in | . | .4,.5*1.5>.35,.45*1.7 | shake | crowd_boo*.5 | riot::w:"Quebra-Panelas" / the pot-breaking riot
+chased | . | f0*m>f0*c | bump | footsteps*.6 | managers::y:The managers run & jungle::w:Into the jungle!
+Brazilian | SA | .51,.42*1.4>.51,.4*1.7 | | crowd_gasp*.3 | 58.0::pin:Fordlândia@362,262 & army::r+:The army steps in
+Worse | sc11_fordlandia | .8,.4*1.5>.85,.4*1.8 | | | tightly::w:Trees planted too close & corn::y:Like Michigan corn
+triggered | q11f_blight | w*1.0>w*1.15 | | power_down*.5,amb_wind*.4 | leaf::r:Leaf blight & crop::rB:Crop: wiped out
+Ford | PANEL | | bills | coin_pile*.6 | 68.2::rB:#0>20#${} million & 69.5::w+:lost in the jungle
+70.2 | BARS Fordlândia | | | cash_register*.5 | 70.5::bar-r:Spent=$20M=1.0 & 73.8::bar-g:Sold for=$250,000=.0125
+Not | q11f_blight | .2,.9*1.5>.2,.85*1.9 | | bell_toll*.4 | single::rB:Commercial tires: 0
+== 12
+0 | q12a_press | w*1.0>w*1.1 | dust | drone_hit*.5 | darker::w:Something darker
+He | . | .55,.75*1.5>.55,.75*1.7 | | paper_slap*.4 | dearborn::w:The Dearborn Independent
+forced | q10d_dealer | f1*m>f1*c | | | dealers::w:Dealers forced to sell it
+published | q12a_press | f0*m>f0*c | dark | drone_hit*.5 | toxic::r:An antisemitic campaign
+until | q12b_protest | w*1.0>w*1.12 | | amb_crowd*.5 | outrage::y:Public outrage
+major | . | f0*m>f1*m | | gavel*.6 | libel::w:A major libel suit
+forced | q12a_press | .85,.75*1.6>f0*m | | power_down*.4 | apologize::w:He apologizes & 19.2::y:1927: shut down
+Meanwhile | sc06_line | w*1.0>w*1.1 | | amb_mill*.4 | inside::w:Inside his factories
+refused | p7f_obey | f0*m>f0*c | | | unions::r:No unions allowed
+26.0 | q12c_bennett | w*1.0>.5,.35*1.5 | | drone_hit*.5 | hired::w:A new hire & harry::yB:Harry Bennett
+run | . | .5,.32*1.9>.5,.32*2.2 | | | service::w:The "Service Department"
+private | . | f1*m>f0*m | dark | footsteps*.4 | army::r:A private army
+On | q12d_overpass | w*1.0>w*1.12 | | amb_wind*.4 | may::y:May 26, 1937 & battle::w:The Battle of the Overpass
+Bennett's | . | f3*m>f3*c | dark | drone_hit*.7 | brutally::r:Union organizers beaten
+right | . | .35,.8*1.6>.6,.8*1.6 | cameras | copy_click*.6 | photographers::w:In front of the cameras
+Even | p8f_leak | w*1.0>.6,.4*1.3 | | paper_slap*.5 | shocked::w:The nation is shocked
+Ford | q12e_union | f0*m>f0*c | | clock_ticking*.4 | 50.3::yB:1941
+very | . | w*1.1>w*1.0 | | pen_scratch*.6 | last::w:The last automaker in Detroit / to sign with the union
+== 13
+0 | p8i_alone | w*1.15>w*1.0 | | drone_hit*.4 | heaviest::w:The heaviest price
+It | sc12_edsel | w*1.0>f0*m | | | son::y:His own son
+Edsel | . | f0*m>f0*c | | | president::yB:Edsel Ford, president
+He | q13a_showrooms | f0*m>w*1.0 | | | smart::w:Smart
+aging | . | .12,.6*1.7>.12,.6*1.9 | | power_down*.3 | losing::r:Model T: losing ground
+General | . | .72,.6*1.5>.75,.6*1.7 | | shine_chime*.4 | general::y:General Motors: rising
+Yet | q13b_humiliated | f0*m>f0*c | | stamp_thud*.5 | overruled::rB:OVERRULED
+humiliated | . | w*1.0>f1*m | | laugh*.0 | humiliated::r:Humiliated
+let | . | .9,.3*1.7>.9,.3*2.1 | | drone_hit*.4 | sabotage::w:Sabotaged by Bennett
+Dad | sc12_edsel | f0*m>f0*m1.1 | | | dad::s0:Dad, customers want / style and comfort now.
+They'll | . | f1*c>f1*c1.15 | | paper_slap*.4 | they'll::s1:They'll take / what we build.
+In | q13c_empty | w*1.0>w*1.12 | dust | bell_toll*.5 | 1943::w:May 1943
+Edsel | . | .8,.5*1.7>.82,.5*2.1 | dust | | 36.8::w:Edsel Ford, 1893 - 1943
+38.1 | p8i_alone | f0*m>f0*c | | | 38.4::y:80 years old & erratic::r:Increasingly erratic
+insisted | . | w*1.0>w*1.12 | | vault_door*.4 | presidency::w:President again
+even | p8a_vault | w*1.1>w*1.0 | bills | power_down*.5 | bleeding::r:Losing millions
+Finally | q13d_key | w*1.0>w*1.1 | | | 1945::y:1945
+Henry's | . | f1*m>f2*m | | | clara::w:Clara, his wife & widow::w:Eleanor, Edsel's widow
+They | . | f0*m>.62,.5*1.8 | | key_pocket*.6 | keys::yB:Hand over the keys
+Henry | q13e_fired | f0*m>f0*c | | shine_chime*.4 | henry::yB:Henry Ford II
+whose | . | w*1.0>w*1.1 | shake | door_creak*.4,stamp_thud*.6 | firing::rB:Bennett: FIRED
+== 14
+0 | q14a_flood | w*1.0>w*1.1 | rain | amb_sea*.5 | april::y:April 7, 1947
+Rouge | . | .7,.85*1.6>.6,.85*1.7 | rain | amb_sea*.5 | overflow::w:The Rouge River floods
+private | . | .82,.6*1.8>.82,.55*2.2 | rain,flash | electric_crackle*.6 | plant::w:His private power plant
+The | . | .3,.4*1.5>.3,.4*1.8 | rain,dark | power_down*.7 | died::rB:Lights out
+And | sc13_candle | w*1.0>w*1.1 | dust | amb_night*.4 | ironies::w:History's sharpest irony
+man | sc06_line | w*1.0>w*1.12 | | amb_mill*.3 | industrial::w:The man who powered / the modern age...
+died | sc13_candle | f0*m>f0*c | dust | bell_toll*.5 | 83::w:...died at 83
+in | . | w*1.15>w*1.0 | dust | amb_night*.4 | candles::w:By candlelight
+Almost | p8a_vault | w*1.0>w*1.1 | | coin_pile*.4 | fortune::y:His vast fortune & hundreds::y:Hundreds of millions
+Ford | q14b_foundation | w*1.0>w*1.12 | | shine_chime*.5 | foundation::yB:The Ford Foundation
+keeping | q13e_fired | f0*m>f0*c | | | voting::w:The family keeps control
+building | q14b_foundation | f1*m>f2*m | | | largest::y:A giant of philanthropy
+Henry | p2a_watch | w*1.0>f0*m | dust | watch_tick | stubborn::y:One stubborn idea
+democratize | p6f_jam | w*1.3>w*1.0 | | amb_crowd*.3 | civilization::yB:Cars for everyone
+He | p6b_farmer | w*1.0>w*1.12 | bump | whoosh | mobility::y:Mobility
+higher | p7c_press | f0*m>.65,.3*2.0 | | cash_register*.4 | wages::y:Higher wages
+modern | q14c_picnic | w*1.0>w*1.12 | | amb_birds*.4 | weekend::y:The modern weekend
+Yet | p8i_alone | w*1.0>w*1.15 | | drone_hit*.4 | trap::r:The oldest trap
+51.0 | q11a_empire | w*1.0>w*1.1 | | | builds::y:It builds an empire...
+often | p7f_obey | f0*m>f0*c | dark | power_down*.4 | blinds::r:...and it blinds you
+As | sc01_hook | w*1.0>f0*m | | whoosh*.4 | said::w:As Ford himself once said...
+Whether | . | f0*m>f0*m1.1 | | | whether::s0:Whether you think you can,
+or | . | f0*m1.1>f0*c | | | or::s0:or you think you can't,
+you're | . | f0*c>f0*c1.15 | burst | title_boom*.7 | you're::s0:you're right.

@@ -63,3 +63,5 @@ henry-ford-3d/scenes/PROMPTS_ANTIGRAVITY.md
 # Henry Ford narration (Git LFS)
 !henry-ford-3d/audio/vo_*.mp3
 __pycache__/
+!henry-ford-3d/maps/Blank_US_Map_(states_only).png
+!henry-ford-3d/maps/South_America_blank_map.png
