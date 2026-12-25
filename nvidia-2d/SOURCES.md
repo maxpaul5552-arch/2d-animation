@@ -49,3 +49,8 @@
 
 ## Not checked online this time (well-known stories, from memory or the first script's dossier)
 The roommate's tattoos and scars, the logo tattoo, the Xbox and 3dfx deals, the 2008 laptop chips, the 2018 partner program, CUDA and the 2012 picture contest.
+
+## Pictures, map and voice
+
+- maps/World_location_map.png: "World location map", Wikimedia Commons, public domain. Recoloured by cards.py.
+- Characters and scenes: generated for this film. Narration: generated voice.

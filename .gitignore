@@ -88,3 +88,11 @@ buffett-2d/out/
 buffett-2d/all_scenes*.jpg
 nvidia-2d/img_in/
 EPISODE_RULES.md
+
+# Nvidia episode: same rule as Buffett
+!nvidia-2d/chars/*.png
+!nvidia-2d/scenes/*.jpg
+!nvidia-2d/audio/vo_*.mp3
+!nvidia-2d/maps/World_location_map.png
+nvidia-2d/audio/*.log
+nvidia-2d/sfx/

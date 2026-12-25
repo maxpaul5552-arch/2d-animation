@@ -1,0 +1,211 @@
+# part | phrase in the script (the sound starts on its first word) | sound | volume | longest seconds (optional)
+1 | one man left his job | door_slam | .35
+1 | hundred billion dollars had vanished | falling_whistle | .3 | 2
+1 | he walked back into | crowd_cheer | .3 | 3
+1 | same company gained around | coin_pile | .4 | 2.5
+1 | No American stock | title_boom | .3 | 2
+1 | His company is Nvidia | power_hum | .3 | 2.5
+1 | robots self driving cars | glitch | .25 | 1
+1 | thirty days of cash | clock_ticking | .4 | 2
+1 | overheating laptops | fire_crackle | .4 | 1.6
+1 | a raid at dawn | door_slam | .45
+1 | an alleged Chinese spy | riser | .25 | 2
+1 | inside Iranian attack drones | drone_hit | .35 | 2
+1 | who cleaned toilets | splash | .3 | 1.5
+1 | nearly lose it | crack | .4
+2 | Well meet young | amb_birds | .2 | 4
+2 | his parents sent him | train_pass | .15 | 2.5
+2 | a nice boarding school | bell_toll | .2 | 2.5
+2 | Slight mistake | vinyl_stop | .4
+2 | cleaning the toilets | splash | .35 | 1.5
+2 | covered in tattoos | gulp | .35
+2 | I teach you to bench | grille_slam | .2 | 1
+2 | He did push ups | footsteps | .25 | 2
+2 | Dishwasher then busboy | bottle_smash | .2 | 1.5
+2 | the best dishwasher | sparkle | .35
+2 | Remember that restaurant | ding | .3
+3 | San Jose California | amb_night | .2 | 3
+3 | the coffee never stops | splash | .3 | 2
+3 | The front windows | shatter | .35 | 1.5
+3 | beautiful 3D graphics | sparkle | .35
+3 | Are you three | amb_crowd | .1 | 5
+3 | They had forty thousand | cash_register | .35
+3 | Too late | sad_trombone | .25 | 2
+3 | get away from toilets | splash | .3 | 1.5
+3 | found the Latin word | paper_shuffle | .35 | 1.5
+3 | Drop one letter | pop_sparkle | .35
+3 | Why don't you go get a job | wood_knocks | .3 | 1
+3 | Instead he got investors | coin_pile | .3 | 2
+3 | didn't love the pitch | crowd_boo | .15 | 1.5
+3 | gave him the money | cash_register | .35
+3 | If you lose my money | heartbeat_hit | .45 | 2
+4 | It didn't | crack | .45
+4 | came out in 1995 | wood_knocks | .3 | 1
+4 | that standard used triangles | ding | .3
+4 | Nvidia had built the wrong | brick_smash | .3 | 1.6
+4 | signed a contract with Sega | pen_scratch | .35 | 1.5
+4 | hopelessly behind | clock_ticking | .3 | 2
+4 | run out of money | coin_spin | .35 | 1.6
+4 | He told the truth | title_boom | .25 | 2
+4 | I see And what | gulp | .3
+4 | Incredibly it worked | amb_sea | .3 | 5
+4 | Sega put in five million | cash_register | .35
+4 | cut its staff | door_slam | .3
+4 | There was no time | clock_ticking | .35 | 2
+4 | crossed its fingers | cold_wind | .25 | 2.5
+4 | straight to the factory | falling_whistle | .3 | 1.8
+4 | In 1997 the | amb_mill | .25 | 3
+4 | It sold a million | cash_register | .4
+4 | thirty days from going out | heartbeat_hit | .4 | 2
+5 | In 1999 Nvidia went | bell_toll | .3 | 2.5
+5 | it launched the GeForce | sparkle | .35
+5 | a brand new title | crowd_cheer | .2 | 2.5
+5 | Gamers fell in love | keypad_tone | .2 | 1
+5 | the first Xbox | power_hum | .25 | 1.5
+5 | the rival that once | cold_wind | .25 | 3
+5 | collapsed and sold | brick_smash | .4 | 2
+5 | When the stock hit | riser | .25 | 2
+5 | Does it hurt | electric_crackle | .12 | 4
+5 | These are tears | gulp | .3
+5 | he cried like a baby | sad_trombone | .25 | 2
+6 | is like a handful | chalk_scribble | .35 | 2
+6 | it step by step | footsteps | .3 | 1.4
+6 | thousands of schoolchildren | amb_classroom | .3 | 4
+6 | all at the same moment | crowd_cheer | .2 | 2
+6 | for weather | cold_wind | .3 | 1
+6 | for medicine | heartbeat_hit | .35 | 1
+6 | So in 2006 | title_boom | .3 | 2
+6 | teenagers playing shooters | keypad_tone | .2 | 1
+6 | A fortune | coin_pile | .3 | 1
+6 | Nobody Yet | gulp | .3
+6 | Profits sank | falling_whistle | .3 | 2
+6 | Jensen refused to stop | amb_sea | .3 | 5
+6 | a student in Toronto | amb_wind | .2 | 3
+6 | had to recognize pictures | camera_shutter | .4 | 1
+6 | on two Nvidia gaming | power_hum | .3 | 2
+6 | It crushed everyone | crowd_cheer | .35 | 2.5
+7 | he unveiled the DGX | title_boom | .35 | 2.5
+7 | dollars to buy | cash_register | .35
+7 | The audience went silent | room_tone | .3 | 2
+7 | he had zero orders | sad_trombone | .25 | 2
+7 | Elon Musk And | camera_shutter | .4 | 1
+7 | Jensen put the machine | key_pocket | .35 | 1.5
+7 | a small office | door_creak | .3 | 1.5
+7 | it released ChatGPT | message_chime | .4 | 1.5
+7 | the entire world wanted | amb_crowd | .3 | 4
+7 | Microsoft Google Meta | coin_pile | .3 | 2.5
+7 | rivals couldn't just copy | amb_flags | .25 | 3
+7 | the wall around | grille_slam | .4
+8 | Watch the numbers | riser | .3 | 2
+8 | Nvidia passed one trillion | coin_pile | .35 | 2
+8 | became the first to reach | sparkle | .35
+8 | signing autographs | camera_shutter | .4 | 1
+8 | were millionaires | cash_register | .4
+8 | There were warnings | amb_sea | .25 | 4
+8 | Nvidia lost almost | splash | .45 | 2.5
+8 | then it climbed right back | riser | .25 | 2
+8 | if you opened | drawer_close | .45
+9 | Folder one | drawer_close | .45
+9 | start dying | fire_crackle | .4 | 2
+9 | were cracking under | crack | .45
+9 | clean up the mess | coin_pile | .25 | 2
+9 | Folder two | drawer_close | .45
+9 | for Nvidia only | lock_key | .45
+9 | Gamers were furious | crowd_boo | .35 | 2
+9 | Folder three | drawer_close | .45
+9 | Miners had been buying | coin_pile | .35 | 2.5
+9 | Nvidia paid five | cash_register | .35
+9 | Folder four | drawer_close | .45
+9 | French competition officers | door_slam | .45
+9 | The newspapers do | paper_slap | .4
+9 | had sent the company a subpoena | paper_land | .4
+9 | When everyone on Earth | heartbeat_hit | .35 | 2
+10 | Then came a stranger | train_whistle | .25 | 2
+10 | Where was all this money | paper_shuffle | .3 | 2
+10 | it takes its money | coin_clink | .4
+10 | up to a hundred billion | coin_pile | .35 | 2.5
+10 | we called it a bubble | pop | .35
+10 | never a firm contract | paper_shuffle | .3 | 1.5
+10 | the final investment | cash_register | .35
+10 | Critics say that | bulb_pop | .25
+10 | it gets very hard to tell | glass_tap | .3
+10 | started arguing about | paper_slap | .45
+11 | its highest close ever | crowd_cheer | .25 | 2.5
+11 | Then the headlines started | paper_slap | .45
+11 | the New York Times reported on | typing | .3 | 2
+11 | a company in Singapore | ship_horn | .25 | 2.5
+11 | bought billions of dollars | power_hum | .3 | 2
+11 | That is an allegation | gavel | .35
+11 | China called it | radio_static | .15 | 1.5
+11 | told Congress that he did not | camera_shutter | .3 | 1
+11 | are not allowed to go | grille_slam | .4
+11 | Investigators wanted to know | ship_horn | .2 | 2.5
+11 | On Sunday November 8 | amb_night | .2 | 4
+11 | the second bombshell | explosion | .25 | 2
+11 | That's a problem | heartbeat_hit | .35 | 2
+12 | Jensen Huang had resigned | door_slam | .4
+12 | At the worst moment | falling_whistle | .3 | 2
+12 | somebody left flowers | bell_toll | .25 | 3
+12 | did not intend to bring | gavel | .35
+12 | people signed a petition | amb_crowd | .3 | 3
+12 | Behind closed doors | door_creak | .3 | 1.8
+12 | no obvious replacement | room_tone | .25 | 2
+12 | had voted unanimously | gavel | .35
+12 | He's back | amb_trading | .15 | 7
+12 | Employees cheered him | crowd_cheer | .4 | 4
+12 | The stock jumped | cash_register | .4
+12 | the biggest one day gain | applause | .25 | 3
+13 | And then it all went | power_down | .4 | 2
+13 | wiped out | sad_trombone | .2 | 2
+13 | On December 3 | camera_shutter | .4 | 1
+13 | under oath | gavel | .35
+13 | being smuggled into China | ship_horn | .2 | 2
+13 | that was already late | clock_ticking | .35 | 2
+13 | It confirmed that | glass_tap | .3
+13 | prosecutors charged a Chinese | gavel | .3
+13 | a grand jury subpoena | paper_land | .4
+13 | By resigning | coin_spin | .35 | 2
+13 | His new salary | coin_clink | .45
+13 | had been cut in half | falling_whistle | .3 | 2
+13 | prosecutors announced that they | footsteps | .25 | 2
+13 | And then three days before | cold_wind | .3 | 4
+14 | Iranian attack drones had | drone_hit | .35 | 2.5
+14 | Some of them never | body_thud | .4
+14 | opened them up | drawer_close | .3
+14 | according to a New York Times | paper_slap | .4
+14 | You're not going to like | gulp | .3
+14 | So is it true | riser | .25 | 2
+14 | The CIA declined | drawer_close | .4
+14 | Little computers small enough | ding | .25
+14 | made for robots | glitch | .2 | 1
+14 | cost about four hundred | cash_register | .35
+14 | when the signal is jammed | radio_static | .3 | 2
+14 | pick out a target | error_tone | .2 | 1
+14 | Now follow the route | amb_wind | .25 | 4
+14 | almost all trade with Iran | grille_slam | .35
+14 | the chips passed through | paper_shuffle | .3 | 1.5
+14 | ended up in Tehran | stamp_thud | .3
+14 | it's been sold on | coin_clink | .35
+14 | And there was a warning | cold_wind | .3 | 5
+14 | that Russia fires | drone_hit | .25 | 2
+14 | or whether anyone was hurt | heartbeat_hit | .35 | 2
+14 | turning up in a weapon | title_boom | .3 | 2
+15 | Washington had already | cold_wind | .25 | 3
+15 | votes to zero | gavel | .45
+15 | When was the last time | laugh | .12 | 1.5
+15 | keep track of where | lock_key | .35
+15 | On Christmas Eve | shine_chime | .3 | 2.5
+15 | going to sign it | pen_scratch | .4 | 1
+15 | There's just one catch | vinyl_stop | .3
+15 | You can put a guard | grille_slam | .35
+15 | a coat pocket | key_pocket | .4 | 1.5
+16 | So look at the whole | amb_birds | .2 | 5
+16 | A wrong chip | crack | .35
+16 | Software that nobody | amb_sea | .2 | 4
+16 | he was right again | riser | .2 | 2.5
+16 | But maybe that was | heartbeat_hit | .35 | 2
+16 | people stop checking | crack | .4
+16 | Nobody was ready | power_hum | .25 | 3
+16 | move a trillion dollars | switch_off | .4
+16 | inside weapons that | drone_hit | .25 | 2
+16 | That's the real lesson | room_tone | .25 | 4
