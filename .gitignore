@@ -75,3 +75,14 @@ nokia-2d/out/
 nokia-2d/sfx/
 nokia-2d/audio/*.log
 !nokia-2d/audio/vo_*.mp3
+
+# Buffett episode: pictures, voice and mouth cues in; sound library, uploads and renders stay here
+!buffett-2d/chars/*.png
+!buffett-2d/scenes/*.jpg
+!buffett-2d/audio/vo_*.mp3
+buffett-2d/audio/*.log
+buffett-2d/sfx/
+buffett-2d/img_in/
+buffett-2d/check/
+buffett-2d/out/
+buffett-2d/all_scenes*.jpg

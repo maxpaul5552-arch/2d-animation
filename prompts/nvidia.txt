@@ -1,0 +1,122 @@
+# characters
+jensen_boy | light tan | a 9-year-old Taiwanese boy in 1973 with a black bowl haircut, a striped red and white T-shirt and blue shorts, brave worried expression
+jensen_teen | light tan | a 15-year-old Taiwanese-American restaurant worker in 1978 with thick black hair, a white shirt, a red apron and a small paper hat, proud expression
+jensen_founder | light tan | a 30-year-old Taiwanese-American engineer in 1993 with neat black hair, large thin-framed glasses, a pale blue shirt with rolled sleeves and grey trousers, determined expression
+jensen_jacket | light tan | a 63-year-old Taiwanese-American technology boss with silver swept-back hair, thin rectangular glasses, a shiny black leather jacket over a black T-shirt and black trousers, confident expression
+roommate | pale peach | a big 17-year-old boarding school student in 1973 with shaggy brown hair, a sleeveless grey shirt, simple anchor and star tattoos on the body, tough but friendly expression
+waitress | pale peach | a 50-year-old diner waitress in 1993 with a high blonde hairdo, a yellow uniform dress and white apron, a pencil behind the ear, bored expression
+cofounder_tall | pale peach | a 34-year-old chip engineer in 1993 with short light brown hair, a trimmed moustache clear of the mouth, a green checked shirt, easy-going smile
+cofounder_glasses | pale peach | a 34-year-old chip designer in 1993 with curly dark hair, thick round glasses, a brown sweater vest over a white shirt, dreamy expression
+mother | light tan | a 58-year-old Taiwanese mother in 1993 with short permed black hair, a lilac cardigan and a jade necklace, strict worried expression
+old_investor | pale peach | a tough 60-year-old venture capitalist in 1993 with combed grey hair, heavy eyebrows, a navy blazer and a red tie, threatening half smile
+console_boss | light tan | a kind 55-year-old Japanese game company president in 1996 with neat grey hair, a dark grey suit and a sky blue tie, surprised raised eyebrows
+tattooist | pale peach | a tattoo artist in 1999 with a shaved head, a black goatee clear of the mouth, a black sleeveless shirt, colourful simple tattoos on the body, amused expression
+wall_street | pale peach | an angry stock investor in 2008 with thinning blond hair, a grey pinstripe suit and a green tie, a vein drawn on the forehead
+ai_student | pale peach | a quiet 26-year-old computer science student in 2012 with short dark hair, a maple-red hoodie and jeans, tired shy smile
+rocket_man | pale peach | a 45-year-old technology entrepreneur in 2016 with short dark brown hair, a black blazer over a white T-shirt with a tiny rocket on it, smug half smile
+skeptic | dark brown | a 60-year-old economist with short grey hair, a beard clear of the mouth, a brown corduroy jacket, arms at his sides, doubtful expression
+optimist | light tan | a 28-year-old start-up founder with bright dyed blue hair, a white hoodie and big sunglasses pushed up on the head, over-excited expression
+trader_one | light brown | a stock trader with short black hair, a bright yellow trading jacket and a headset, shocked expression
+trader_two | pale peach | a woman stock trader with a red ponytail, a blue trading jacket and a pot of yogurt attached to her belt, sarcastic expression
+finance_chief | pale peach | a 59-year-old woman finance executive with shoulder-length blonde hair, a black blazer and a cream blouse, calm focused expression
+chairman | pale peach | a 70-year-old company chairman with a bald head and white hair on the sides, a black suit and a silver tie, uneasy expression
+senator | dark brown | a 62-year-old woman senator with short grey curly hair, a red suit jacket and a pearl necklace, severe expression
+soldier | light brown | a young soldier in a plain sand-coloured uniform and helmet without any flag or badge, worried expression, carrying no weapon
+technician | pale peach | a military electronics technician with short ginger hair, a green work vest, magnifying goggles pushed up on the forehead, grim expression
+# scenes
+1 | O | the glass entrance doors of a futuristic white triangular-roofed technology headquarters at dawn, a black leather jacket lying forgotten on the steps
+1 | O | an enormous glass boss's office with one empty black chair turned toward the window, city lights below
+1 | O | a big glowing green computer chip standing upright like a monument in a dark city square, tiny buildings around it, cables running to every house
+1 | O | a stone tower made of coins snapped in the middle, its top half hanging in the air above, seen against a stormy sky
+1 | O | a toilet brush, a diner coffee cup, a melted laptop and a small grey computer board lined up in museum glass cases
+2 | O | two small suitcases and a pair of children's shoes at an airport gate in 1973, a big jet outside the window, palm trees on one side and pine hills on the other
+2 | O | a red-brick rural boarding school in the Kentucky hills in 1973, misty forest, a rickety hanging footbridge over a river in front
+2 | B | a long tiled school bathroom with a row of old toilets, a bucket, a mop and a toilet brush
+2 | B | a bare 1970s dormitory room with two iron beds, an old weight bench with a barbell, a pile of school books
+2 | B | the kitchen of a 1970s American roadside diner, a mountain of dirty plates, a big steel sink, soap bubbles
+3 | O | a yellow and red 1990s American diner beside a busy highway at night, small round bullet holes with cracks in the front window
+3 | B | a diner booth with red seats, a table with three coffee cups, paper napkins covered with sketches of circuits
+3 | O | an endless waterfall of coffee pouring into one small cup on a diner table, blueprints floating around it
+3 | O | a giant roll of toilet paper rolling down a hill and blocking the door of a small new office
+3 | O | an old Latin dictionary open on a table, a single green eye drawn on the page glowing with envy, no readable writing
+3 | B | a rich wood-and-glass investor's office in 1993, a long desk, hunting trophies replaced by old computers on the wall
+3 | O | a green 3D castle rising out of a flat beige 1993 computer monitor on a desk
+4 | O | a workbench where a square wooden peg is stuck in a triangular hole, a chip and tools beside it
+4 | O | a giant steamroller made of triangles flattening a small house built of squares
+4 | B | a bright Japanese game company meeting room in 1996, a long low table, a grey console prototype, cherry trees outside
+4 | O | a lifebuoy made of banknotes thrown to a small sinking boat in a dark sea
+4 | B | a half-empty 1996 start-up office, abandoned desks, boxes on the floor, unplugged computers
+4 | O | a chip on a tiny parachute falling toward a huge factory with glowing windows, dark night
+4 | O | a mountain of colourful computer graphics card boxes without writing leaving a factory on a truck
+5 | O | a shining green graphics card on a red velvet cushion with a golden crown above it
+5 | O | a 1999 teenage bedroom at night, a fat computer monitor showing a colourful dragon game, posters without writing, pizza boxes
+5 | O | a fallen stone giant in a desert with moss on it, a green flag planted on its chest
+5 | B | a tattoo parlour in 1999 with a black leather chair, a tattoo machine, ink bottles, drawings on the wall
+6 | O | five wise owls in professor hats around one tiny blackboard, on a big empty stage
+6 | P | a stadium filled with thousands of small schoolchildren seen from behind at tiny desks, each holding up a coloured square that together form a sunset picture
+6 | O | a graphics card opened like a treasure chest, inside it a small storm cloud, a heart, a DNA spiral and a planet
+6 | B | a tense investors' meeting room in 2008, a long glass table, a red falling line on the wall screen, broken pencils
+6 | O | a green ship with holes in it sailing alone into thick fog, all the other ships turning back
+6 | B | a student's messy bedroom in Toronto in 2012, two graphics cards glowing inside an open computer, a fan, snow outside the window
+6 | O | a wall of small framed pictures of cats, dogs, mushrooms and boats, one robot eye looking at all of them with a green light beam
+7 | B | a large dark conference stage in 2016, a golden metal computer box on a pedestal under a spotlight
+7 | P | a silent theatre audience in dark seats seen from behind, one single small arm raised far away
+7 | O | a silver car with a big golden computer box strapped on the passenger seat driving over a red bridge
+7 | B | a small shabby San Francisco office in 2016 with a few desks, beanbags, a whiteboard with scribbles, an old sofa
+7 | O | a stone castle built of computer chips, surrounded by a deep moat of green glowing code lines, rival armies of tiny empty boats stuck outside
+8 | O | a green rocket passing the clouds, the moon and then a ring of planets, leaving a trail of gold coins
+8 | P | a crowd seen from behind holding out notebooks and pens toward a black leather jacket floating in a spotlight
+8 | O | a small blue whale jumping out of the sea and making a huge wave that knocks a green skyscraper sideways
+8 | O | an old grey metal filing cabinet with four drawers standing alone in a dark basement, a thin red light coming from one drawer
+9 | O | a row of black, white and silver laptops on a table with smoke rising from the keyboards, a small fire extinguisher
+9 | O | a very close view inside a computer: tiny solder balls under a chip cracking apart, orange heat glow
+9 | O | a chained row of game computers in a shop, one green padlock closing them all, other shelves empty
+9 | O | a cold warehouse full of humming mining computers with fans, golden round coins pouring out of them
+9 | O | trucks driving away with graphics cards piled high, an empty shop shelf and one sad game controller left behind
+9 | O | black vans with blue lights in front of a glass office building in France at dawn, a long shadow of a briefcase on the door
+9 | O | a large magnifying glass standing over a green chip that sits on a throne made of smaller companies
+10 | O | a circular model railway where toy trains carry banknotes one way and computer chips the other way, round and round
+10 | O | a snake made of green banknotes biting its own tail, lying on a conference table
+10 | B | a colourful start-up office with a big clean whiteboard, sofas, a ping-pong table and a view of the bay
+10 | O | a huge shimmering soap bubble with a whole city inside it, a small needle floating close to it
+10 | O | a long paper contract on a table where most of the paper has faded away like mist, a pen without a cap
+11 | O | a newspaper printing press at night, fresh newspapers without readable writing flying toward the viewer
+11 | B | a busy modern newsroom at night, many screens, coffee cups, one big empty front page on the wall
+11 | O | a modern office tower among palm trees in Singapore at dusk, ships in the harbour behind it
+11 | O | an enormous warehouse full of tall black computer racks with blue lights, a rolling door half open to the night
+11 | O | a sealed folder on a desk lit by a lamp, a question mark shaped shadow falling on the wall behind it
+11 | O | a harbour crane lifting a container toward a ship in fog, a dotted light trail disappearing behind the fog
+11 | B | a quiet living room at night with a wedding photo frame lying face down on a table, a phone glowing beside it
+12 | O | flowers, a candle and a folded black jacket in front of a blank company sign at night
+12 | O | a leather office chair rolling away alone down a long glass corridor
+12 | B | a serious boardroom at night, a long table with twelve chairs, water glasses, one chair at the head empty
+12 | P | a huge crowd seen from behind outside a glass headquarters holding blank green signs and small lights
+12 | O | an orchestra stage full of instruments and one empty conductor's stand with a baton on it
+12 | B | a frantic modern trading floor, green rising lines on every screen, papers in the air
+12 | P | a tall bright office lobby with balconies on many floors, small employees seen from behind cheering, confetti
+13 | O | a party room the morning after, deflated green balloons, confetti on the floor, grey light
+13 | B | a grand Senate hearing room in 2026, a raised curved bench, a witness table with a microphone, photographers' lights
+13 | O | a tall stack of paper reports with a calendar and an alarm clock on top, both showing it is late, no readable writing
+13 | O | three different heavy magnifying glasses on stands all aimed at one tiny green chip
+13 | O | one single silver dollar coin on a huge empty black desk under a spotlight
+13 | O | a green roller coaster track that climbs high and then drops straight down into the dark
+13 | B | a modern courthouse corridor in Singapore with tall windows, tropical plants outside, a wooden bench
+14 | O | a grey triangular propeller drone lying half buried in desert sand, intact and unexploded, tyre tracks around it
+14 | O | a desert military base at night seen from far away, tents and watchtowers, searchlights crossing the sky, nobody visible
+14 | B | an army workshop tent with a long bench, an opened grey drone shell, lamps, screwdrivers, plastic evidence bags
+14 | O | a small palm-sized computer board with a black metal cooler on a workbench beside a coin, bright lamp
+14 | O | a small friendly delivery robot, a farm robot and a student's toy car, each with the same tiny glowing computer board inside
+14 | O | a drone's camera view of hills and roads with simple empty white target frames drawn over buildings, no writing
+14 | O | a grey drone flying through a storm of zigzag radio waves, one small mechanical eye open at its front
+14 | O | cardboard boxes passing between shadowy arms from one market stall to another in a crowded Asian electronics market at night
+14 | O | a small parcel on a camel-coloured mountain road leading toward a large city with a tall white tower under snowy mountains
+14 | O | a second-hand electronics bin full of used little computer boards in a street shop, blank price tags
+14 | O | a snowy Eastern European field with a broken grey drone wing on the ground, apartment blocks far away
+15 | O | the white Capitol building in Washington at night with every window lit, light snow, a Christmas tree in front
+15 | O | a huge black computer rack as big as a small car chained and guarded by two big dogs in a white room
+15 | O | a dark coat on a hook, a tiny glowing computer board peeking out of its pocket
+16 | O | a winding road at sunrise with a toilet brush, a diner booth, a triangle and a golden computer box along it like landmarks
+16 | O | a tall building balanced on one single thin pillar, cracks in the ground below
+16 | O | a control room with many empty chairs and one single big switch in the middle under a spotlight
+16 | O | a green glowing human brain made of circuit lines above a night city, thin light threads reaching a hospital, a car and a robot
+16 | O | a black leather jacket on an empty chair on a dark stage, one small green chip shining on the floor in front of it

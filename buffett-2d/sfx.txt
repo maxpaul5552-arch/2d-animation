@@ -1,0 +1,174 @@
+# part | phrase in the script (the sound starts on its first word) | sound | volume | longest seconds (optional)
+1 | In 1958 | amb_birds | .22 | 4
+1 | bought a house | cash_register | .35
+1 | Not even when he was the richest | coin_pile | .35 | 2.5
+1 | When Warren Buffett died | bell_toll | .3 | 4
+1 | and he still lived | amb_night | .2 | 4
+1 | Wall Street | vinyl_stop | .4
+1 | a bottle of Coke | clink | .5
+1 | a locked door | lock_key | .5
+1 | an argument over | coin_spin | .4 | 2
+2 | Well, meet young Warren | amb_birds | .2 | 4
+2 | from the trash | bottle_smash | .2 | 1.5
+2 | he was buying six-packs | door_creak | .2 | 1.5
+2 | He was hooked | sparkle | .35
+2 | In the public library | amb_library | .3 | 5
+2 | At eleven | shatter | .25 | 1.5
+2 | The price promptly fell | falling_whistle | .3 | 2
+2 | She reminded him every single day | counter_tick | .3 | 2
+2 | made a couple of dollars | coin_clink | .4
+2 | Then he watched it go | riser | .25 | 2.5
+3 | Washington | train_pass | .2 | 3
+3 | Warren hated it | sad_trombone | .25 | 2
+3 | He delivered newspapers | paper_slap | .45
+3 | several routes at once | whoosh | .3
+3 | bought a used pinball machine | ding | .4
+3 | put it in a barbershop | coin_pile | .3 | 2
+3 | It belongs to a large company | gulp | .3
+3 | twelve hundred dollars | cash_register | .4
+3 | a piece of Nebraska farmland | amb_wind | .2 | 4
+4 | he took a train | train_whistle | .3 | 2.5
+4 | It took ten minutes | clock_ticking | .4 | 1.6
+4 | Harvard said no | gavel | .5
+4 | He was crushed | sad_trombone | .2 | 2
+4 | Benjamin Graham was teaching | chalk_scribble | .35 | 2
+4 | So one Saturday | cold_wind | .2 | 3
+4 | found it locked | grille_slam | .35
+4 | Warren pounded on the door | wood_knocks | .6 | 2
+4 | until a janitor opened | door_creak | .4 | 2
+4 | It's Saturday, son | cold_wind | .12 | 4
+5 | He expected to give | clock_ticking | .35 | 2.4
+5 | They talked for about four hours | fall_whoosh | .3
+5 | It's called float | splash | .3 | 2
+5 | You pay your car insurance | coin_clink | .4
+5 | if you have an accident | crack | .4 | 1.5
+5 | the insurance company is holding | coin_pile | .3 | 2.5
+5 | a mountain of money | coin_pile | .3 | 2
+5 | would you like a chair | boing | .3
+5 | for a profit of about fifty percent | cash_register | .35
+5 | Very clever | crack | .2 | 1
+5 | more than a million dollars | shine_chime | .3
+6 | Graham turned him down | buzzer | .25 | 1
+6 | So he went back to Omaha | train_whistle | .2 | 2
+6 | He was terrified | heartbeat_hit | .5 | 2.5
+6 | physically sick | gulp | .45
+6 | forced himself to stand up | step | .4 | 1.5
+6 | propose to his wife | shine_chime | .3 | 2
+6 | He started a partnership | paper_shuffle | .35 | 2
+6 | was a hundred dollars | coin_clink | .45
+6 | I'd rather not say | boing | .22
+6 | he had three children | fire_crackle | .25 | 4
+7 | And now, the most expensive | title_boom | .4 | 3
+7 | It was called Berkshire Hathaway | amb_mill | .25 | 2.5
+7 | He called this kind of stock | amb_wind | .15 | 4
+7 | one free puff | fire_hose | .12 | 1.2
+7 | The company kept closing mills | grille_slam | .4 | 2
+7 | a man named Seabury Stanton | big_step | .35 | 1.5
+7 | Stanton agreed | ding_ok | .3
+7 | Then the official letter arrived | paper_slap | .5
+7 | It said eleven dollars | explosion | .18 | 2
+7 | I fire him | drone_hit | .3 | 2.5
+7 | and Stanton was out | door_slam | .5
+7 | It felt wonderful | crowd_cheer | .22 | 2.5
+7 | Then he realized | splash | .35 | 2
+7 | He spent twenty years | amb_mill | .25 | 2.5
+7 | he shut down the last looms | power_down | .4 | 2.5
+7 | about two hundred billion dollars | falling_whistle | .3 | 2
+8 | a dinner in Omaha | clink | .35
+8 | laughing at each other's jokes | laugh | .3 | 2
+8 | Charlie thought cigar butts | land | .3 | 1
+8 | In 1972 | door_creak | .2 | 1
+8 | It's a box of chocolates | boing | .22
+8 | I see your point | cookie_crunch | .3 | 1
+8 | two billion dollars before tax | coin_pile | .4 | 3
+8 | He said it taught him | sparkle | .3 | 1.5
+9 | look at the machine | amb_mill | .28 | 3
+9 | And the cash buys more | cash_register | .3
+9 | Round and round it goes | amb_mill | .28 | 3
+9 | In 1988 | bottle_smash | .12 | 1
+9 | About one point three billion | pop_sparkle | .35 | 2
+9 | he finally bought all of GEICO | vault_door | .35 | 2.5
+9 | for a shoe company | big_step | .4 | 1.5
+9 | and he paid in Berkshire shares | body_thud | .4
+9 | soon became worthless | power_down | .3 | 2
+9 | He missed Amazon | whoosh | .4
+9 | He missed Google | whoosh | .4
+10 | was put to the test | drone_hit | .35 | 3
+10 | a big piece of Salomon | electric_crackle | .3 | 2
+10 | putting in false bids | gavel | .4 | 2
+10 | And the bosses had known | gasp | .35 | 1.5
+10 | On Sunday, August 18 | bell_toll | .3 | 2.5
+10 | He believed the ban | clock_ticking | .3 | 3
+10 | it could take a piece | dominoes | .45 | 3
+10 | So he picked up the phone | phone_ringing | .35 | 1.8
+10 | Salomon was still alive | heartbeat_hit | .4 | 1.5
+10 | he sat down in front of Congress | camera_shutter | .4 | 2
+10 | I will be ruthless | title_boom | .45 | 3
+10 | was one dollar | coin_spin | .4 | 2
+11 | September 2008 | title_boom | .4 | 3
+11 | Lehman Brothers collapses | shatter | .4 | 2
+11 | Banks stop trusting | amb_crowd | .2 | 3
+11 | Money simply stops moving | power_down | .4 | 2
+11 | And who do they call | phone_ring | .35 | 2
+11 | remembered how relaxed | vinyl_stop | .35
+11 | had to wait for an ice cream | ding | .4
+11 | We need five billion dollars | phone_ringing | .15 | 3
+11 | So is panic | gulp | .4
+11 | maybe it isn't the end | land | .4 | 1.5
+11 | this time in the bathtub | splash | .4 | 2
+11 | ended up making around twelve | cash_register | .3
+11 | He'd been repeating | horses | .3 | 3
+12 | Every morning | amb_birds | .2 | 4
+12 | the exact change | coin_clink | .45
+12 | If the stock market was down | falling_whistle | .25 | 1.5
+12 | the one with bacon | cookie_crunch | .4 | 1
+12 | his license plate said | train_pass | .1 | 1.5
+12 | He drank Coke at breakfast | clink | .4
+12 | he spent most of his day reading | paper_shuffle | .35 | 2
+12 | Usually not | boing | .22
+12 | Susan moved to San Francisco | ship_horn | .2 | 2.5
+12 | She even introduced him | fire_crackle | .25 | 5
+12 | Warren married Astrid | bell_toll | .22 | 3
+13 | what was the real secret | riser | .25 | 2
+13 | And then the line goes straight up | riser | .4 | 2.5
+13 | Your money earns money | coin_clink | .4
+13 | It's a snowball | cold_wind | .22 | 4
+13 | he was still rolling | tumble | .4 | 2.5
+13 | he offered to prove | crowd_cheer | .15 | 2.5
+13 | It wasn't even close | buzzer | .25 | 1
+13 | The boring fund won | fire_crackle | .35 | 2.5
+13 | went to a charity | amb_birds | .25 | 3
+13 | he refused to buy technology | glitch | .3 | 1.5
+13 | Berkshire started buying Apple | message_chime | .4 | 2
+13 | It was chocolate | sparkle | .35 | 2
+14 | In November 2023 | bell_toll | .3 | 4
+14 | So he sold | amb_sea | .25 | 4
+14 | The pile of cash passed | coin_pile | .35 | 3
+14 | People kept asking | amb_night | .15 | 4
+14 | Tens of thousands of people | amb_crowd | .3 | 4
+14 | he announced that it was time | gasp | .4 | 2
+14 | nobody had told him | drone_hit | .25 | 2
+14 | The whole arena stood up | applause | .4 | 4
+14 | he handed over the keys | key_pocket | .5
+14 | And on the first of December | bell_toll | .35 | 4
+14 | close to seven hundred million | shine_chime | .4 | 2
+15 | he had promised to give away | amb_birds | .2 | 4
+15 | when he stopped | grille_slam | .2 | 1
+15 | Then, on December 11 | bell_toll | .25 | 3
+15 | go to charity | shine_chime | .3 | 2
+15 | All of you | crowd_gasp | .35 | 2
+15 | was left three million dollars | cash_register | .4
+15 | was left a hundred thousand | pop_sparkle | .4 | 2
+15 | Greg Abel, the man who got | sad_trombone | .18 | 2
+15 | Not everybody was impressed | crowd_boo | .2 | 2
+15 | added one word | message_chime | .35 | 1.5
+15 | But Warren had explained | glass_tap | .4
+16 | A boy with a crate | clink | .4
+16 | A locked door on a Saturday | lock_key | .4
+16 | the two hundred billion dollars | coin_pile | .3 | 2
+16 | a phone that rang | phone_ring | .3 | 1.5
+16 | But he wrote his mistakes | pen_scratch | .4 | 2.5
+16 | he gave his good ideas time | amb_birds | .28 | 5
+16 | nobody wants to get rich slowly | title_boom | .3 | 3
+16 | The house is still there | cold_wind | .16 | 5
+16 | and went back to his reading | paper_shuffle | .4 | 2
