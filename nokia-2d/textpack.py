@@ -1,6 +1,6 @@
 """Captions as pictures. The caption font belongs to Windows and is not on GitHub's machines, so the PC draws every caption once.
-python textpack.py  ->  textpack.npz (drawn captions and text widths; no font inside)"""
-import io, json, os
+python textpack.py [part]  ->  textpack.npz (drawn captions and text widths; no font inside)"""
+import io, json, os, sys
 import cv2
 import numpy as np
 FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textpack.npz')
@@ -72,21 +72,25 @@ def record(part):
     film.base = lambda p, s, t: base(p, s, t) if s['img'] in film.SPECIAL else (blank.copy(), (0, 0, 1))
     e.particles = lambda im, *a: im
     film.meteor = lambda im, *a: im
+    _, t0, f0, f1 = film.spans()[part - 1]           # the film's own frame times, so a running counter shows the same numbers
     for s in P[part]:
-        a, b = round(s['t'] * 30), round(s['end'] * 30)
+        a, b = [min(f1, max(f0, int(np.ceil((t0 + x) * 30)))) for x in (s['t'], s['end'])]
         fr = range(a, b)
         if s['img'] not in ('NAME', 'FIN', 'BARS') and not any(c[2][0] == '#' for c in s['caps']):
-            fr = sorted({n for c in s['caps'] for n in range(round(c[0] * 30) - 3, round(c[0] * 30) + 9) if a <= n < b} | {b - 1})
+            fr = sorted({n for c in s['caps'] for n in range(round((t0 + c[0]) * 30) - 3, round((t0 + c[0]) * 30) + 9) if a <= n < b} | {b - 1})
         for n in fr:
-            film.frame(part, P[part], n / 30)
+            film.frame(part, P[part], n / 30 - t0)
     return wide, big
 
 
 if __name__ == '__main__':
     from concurrent.futures import ProcessPoolExecutor
-    wide, big = {}, {}
+    wide, big, parts = {}, {}, range(1, 17)
+    if sys.argv[1:]:                                 # redo one part, keep the rest
+        z, parts = np.load(FILE), [int(sys.argv[1])]
+        wide, big = json.loads(str(z['wide'])), {k: (s, z[f'p{i}']) for k, (i, s) in json.loads(str(z['names'])).items()}
     with ProcessPoolExecutor(6) as ex:
-        for w, b in ex.map(record, range(1, 17)):
+        for w, b in ex.map(record, parts):
             wide.update(w)
             for k, v in b.items():
                 if v[0] > big.get(k, (0,))[0]:
