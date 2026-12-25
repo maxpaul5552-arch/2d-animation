@@ -1,0 +1,42 @@
+# start (word or second) | picture | camera from > to (one value = still) | actors name@x*size~feet, < = mirrored | effects | captions  word::style:text
+# styles: w y r colour, B big, k red stamp, ^ v < > place, + under the one before, s0 s1 = spoken by actor 0 / 1.  An actor's shot always has a still camera.
+== 1
+0 | s01_crater | w*1.0>w*1.1 | | burst,dust | 0.56::yB^:NOKIA 3310 & tough::wv:A legendary survivor
+4.0 | s01_crater | .5,.35*1.6>.5,.35*1.75 | | dust | internet::w^:The internet's favorite joke
+5.38 | s01_crater | w*1.1 | | meteor | strike.::yBv:NOT A SCRATCH
+At | s05_giant | w*1.0>.47,.35*1.35 | | | peak::w>:At its peak...
+8.72 | TEN | | | | 4::yB^:4 OUT OF 10 & planet::wv:mobile phones on planet Earth
+It | s05_stock | w*1.0>.6,.3*1.45 | | bills | 13.82::yB^:#0>200#${} BILLION & 14.1::wv:what Nokia was worth
+and | s01_carry | w*1.12>w*1.0 | | | whole::wv:A whole country's economy & back::yB^:ON ITS BACK
+Then | s07_stage | w*1.0 | presenter@.17*640~1010 | | 19.55::yv:Then Apple...
+20.2 | s07_glass | w*1.0>.72,.5*1.4 | | | sheet::yB^:A SHEET OF GLASS
+22.66 | s05_lobby | w*1.0 | kallasvuo@.3*850~1062 ollila@.63*850~1062< | | saw::w^:Nokia saw it coming
+wrote | s08_report | w*1.0>.56,.6*1.5 | | | wrote::w^:They wrote it down & secret::k:TOP SECRET
+25.94 | s06_meeting | w*1.0 | manager@.18*760~1066 topboss@.5*820~1070 kallasvuo@.82*760~1066< | shake | refused::rB^:REFUSED & change::wv:to change fast enough
+Less | s09_mountain | w*1.15>w*1.0 | | | 7::y>:Less than 7 years later...
+30.2 | s14_signing | w*1.0>w*1.18 | | | sold::k:SOLD OFF
+And | s15_quote | w*1.0>.5,.35*1.3 | | | famous::w^:A very famous quote
+34.9 | s15_quote | .5,.35*1.3 | | shake | fake::k:FAKE
+So | s02_mill | w*1.0>w*1.15 | | | paper::wv:How did a paper mill...
+37.94 | EARTH | | | | conquer::yB^:CONQUER THE WORLD
+lose | s13_podium | w*1.3>w*1.0 | | confetti | lose::yv:...lose it to a touchscreen
+41.06 | s16_moon | w*1.0 | astronaut@.87*760~1000< | | 41.96::w^:...and end up on & 42.3::yBv:THE MOON?
+== 2
+0 | s05_covers | w*1.25>w*1.0 | | burst | meet::yB^:MEET NOKIA & phone::wv:The phone giant...
+started | s02_shelf | .13,.42*2.0>.13,.42*2.5 | | | 2.8::w^:...that started out making & 3.65::yBv<:PAPER
+Southwestern | FIN | | | | 5.4::y<:Southwestern\nFinland & 1865::yB<+:1865
+7.9 | s02_river | w*1.0 | idestam@.24*930~1060 | | mining::w>:A mining engineer & Frederick::y>+:Fredrik Idestam
+built | s02_mill | w*1.0>.66,.45*1.5 | | dust | 10.65::yBv:A WOOD-PULP MILL
+11.9 | s02_river | w*1.0>.6,.45*1.35 | | | few::w^:A few years later & second::yv:Mill number 2
+14.2 | s02_river | .28,.5*1.6>.45,.62*1.8 | | | river::w^:Near a river called...
+15.55 | NAME | | | | comes::wv:That's where the name comes from
+Over | s02_mill | w*1.3>w*1.0 | | dust | 19.6::wv:The next century & 19.9::yB^:#1868>1967#{}
+20.8 | s02_shelf | w*1.0>w*1.06 | | | paper::w^:One paper mill & 22.2::y^+:+ two more factories
+24.1 | s02_shelf | .3,.42*1.8>.3,.42*2.0 | | | 24.1::y^:Finnish Rubber Works
+25.6 | s02_shelf | .64,.42*2.0>.64,.42*2.3 | | | tires::yBv:TIRES
+26.25 | s02_shelf | .27,.42*2.0>.27,.42*2.3 | | | rubber::yBv:RUBBER BOOTS
+27.2 | s02_shelf | .455,.47*1.7>.455,.47*2.3 | | | 27.6::y^:Finnish Cable Works & telegraph::wv:Telegraph and power cables
+In | MERGE | | | | 1967::yB^:1967 & bizarre::w^+:One bizarre conglomerate & 36.8::yBv:NOKIA CORPORATION
+38.3 | s02_shop80 | w*1.0 | customer@.22*930~1060 boss@.76*930~1060< | | 38.6::s0:So what does\nNokia make?
+40.45 | s02_shop80 | .8,.45*1.7 | boss@.68*1500~1420< | | 40.5::s0:Toilet paper, & 41.68::s0:rubber boots, & 42.7::s0:power cables, & 43.7::s0:and soon...\ntelevisions.
+45.6 | s02_shop80 | .22,.45*1.7 | customer@.32*1500~1420 | | 45.65::s0:Makes\ntotal sense.
