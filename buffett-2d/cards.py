@@ -707,4 +707,7 @@ KINDS = {f.__name__: f for f in (LINE, MAP, DOC, CARD, LIST, TAG, FLOW, PIE, CAL
 
 
 def draw(kind, spec, t, a, b):
-    return KINDS[kind](spec[0], spec[1], t, a, b)
+    im = KINDS[kind](spec[0], spec[1], t, a, b)
+    if kind in ('NEWS', 'SPLIT'):       # these would stand quite still: a slow push-in
+        im = cv2.warpAffine(im, cv2.getRotationMatrix2D((W / 2, H / 2), 0, 1 + .045 * (t - a) / max(.1, b - a)), (W, H), flags=cv2.INTER_CUBIC)
+    return im

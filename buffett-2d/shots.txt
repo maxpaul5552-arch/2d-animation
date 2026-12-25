@@ -272,7 +272,7 @@ hear | CLOCK | Questions and answers*5; hours~FOR HOURS; year~EVERY YEAR | | |
 61.78 | B108 | w*1.0>.55,.7*1.4 | | dust | 60::w^:After 60 years in charge & keys::yBv:THE KEYS
 66.74 | TIME | The handover; 66.9~End of 2025~Greg: chief executive; Howard~September 2026~Howard: chairman | | |
 72.56 | CAL | Peacefully, at ninety-six; 72.6~DECEMBER~1~2026 | | |
-77.54 | LINE | $10,000 in Berkshire; 10~1964: $10,000~0~.02; nothing~Do nothing...~.5~.05~0~-40; 82.4~~.7~.14; 83.1~~.83~.32; 83.8~~.92~.58; 84.6~$700 MILLION~1~.9 | | |
+77.54 | LINE | $10,000 in Berkshire; 10~1964: $10,000~0~.02; nothing~Do nothing...~.5~.05~40~-150; 82.4~~.7~.14; 83.1~~.83~.32; 83.8~~.92~.58; 84.6~$700 MILLION~1~.9 | | |
 == 15
 0 | B111 | w*1.0>w*1.1 | | | promised::w^:He had made a promise & everything::yBv:GIVE IT ALL AWAY
 4.44 | DOC | THE GIVING PLEDGE; 4.6~Warren Buffett; billionaires~+ other billionaires; promise~!PROMISED | | |
