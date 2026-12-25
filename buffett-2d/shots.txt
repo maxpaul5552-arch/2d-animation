@@ -361,7 +361,11 @@
 0 | B096 | w*1.15>w*1.0 | | snow | 0.9::yB^:THE REAL SECRET?
 2.3 | B117 | .5,.6*1.4>.45,.65*1.9 | | dust | 2.4::rBv:NOT A FORMULA
 3.6 | B076 | .85,.15*1.8>.86,.13*2.8 | | | 3.8::rBv:NO CRYSTAL BALL
-5.2 | LINE | Warren's fortune over his life; 5.3~~0~.01; 30~Age 30:\na millionaire~.31~.03; 50~Age 50: rich,\nbut unknown~.54~.07~-40~-190; 15.5~~.68~.13; 16.0~~.8~.27; 16.5~~.9~.52; 17.0~Age 95~1~.95 | | |
+5.2 | LINE | Warren's fortune over his life; 5.21~~0~.01; 7.2~~.31~.03; 9.0~~.54~.07 | | |
+9.3 | B053 | w*1.0 | warren_young@.5*850~1060 | bills | 9.6::yB^:AGE 30 & 10.5::wv:Already a millionaire
+11.2 | B025 | w*1.0 | warren_mid@.5*850~1060 | | 11.5::yB^:AGE 50 & 12.5::wv:Rich...
+13.1 | B025 | .5,.4*1.6 | warren_mid@.5*1450~1400 | | 13.4::wv:...but unknown
+15.0 | LINE | Warren's fortune over his life; 15.0~~0~.01; 15.02~Age 30~.31~.03; 15.04~Age 50~.54~.07; 15.7~~.68~.13; 16.1~~.8~.27; 16.5~~.9~.52; 17.0~Age 95~1~.95 | | |
 17.62 | B097 | .5,.4*1.3>w*1.0 | | bills | 17.8::yB^:99% & 19.7::wv:after his 50th birthday
 21.7 | B097 | .5,.4*1.2>.5,.4*1.8 | | shake,snow | 22.2::yBv:COMPOUNDING
 23.4 | B111 | .3,.35*1.5>.4,.35*1.2 | | bills | 23.7::w^:Your money earns money...
