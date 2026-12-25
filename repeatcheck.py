@@ -1,4 +1,4 @@
-"""python repeatcheck.py nokia-2d  ->  refuses an episode that repeats pictures or has too few maps, charts and text cards. Rules: EPISODE_RULES.md"""
+"""python repeatcheck.py nokia-2d  ->  refuses an episode that leaves the approved Nokia / Henry Ford editing: scenes and characters carry it, few charts, quick cuts, no picture shown too often. Rules: EPISODE_RULES.md"""
 import collections, glob, os, sys
 import cv2
 import numpy as np
@@ -15,11 +15,9 @@ for i, (a, b, k) in enumerate(shots):
     if k not in film.SPECIAL:
         use[k].append(i)
 for k, v in use.items():
-    if len(v) > 3:
-        bad.append(f'{k}: {len(v)} shots (3 at most)')
-    back = [mmss(shots[j][0]) for i, j in zip(v, v[1:]) if shots[j][0] - shots[i][1] > 12]
-    if back:
-        bad.append(f'{k}: comes back at ' + ', '.join(back))
+    groups = 1 + sum(shots[j][0] - shots[i][1] > 12 for i, j in zip(v, v[1:]))
+    if groups > 3:
+        bad.append(f'{k}: shown at {groups} separate moments (3 at most, each time framed differently)')
 
 
 def look(f):
@@ -38,17 +36,17 @@ for i, (k, h) in enumerate(new.items()):
             bad.append(f'{k}: nearly the same as {q}')
 g = [i for i, s in enumerate(shots) if s[2] in film.SPECIAL]
 kinds = collections.Counter(shots[i][2] for i in g)
-if len(g) < len(shots) / 4:
-    bad.append(f'{len(g)} drawn shots (maps, charts, text cards) in {len(shots)}: at least {len(shots) // 4 + 1} needed')
-if len(kinds) < 6:
-    bad.append(f'only {len(kinds)} kinds of drawn shots (6 needed)')
-if any(j - i == 1 and shots[i][2] == shots[j][2] for i, j in zip(g, g[1:])):
-    bad.append('the same kind of drawn shot twice in a row')
-ends = [0] + [shots[i][1] for i in g]
-starts = [shots[i][0] for i in g] + [shots[-1][1]]
-gap = max(zip((b - a for a, b in zip(ends, starts)), ends))
-if gap[0] > 30:
-    bad.append(f'{gap[0]:.0f} s without a map, chart or text card, from {mmss(gap[1])}')
+if len(g) > len(shots) * .06:
+    bad.append(f'{len(g)} drawn shots (maps, charts, text cards) in {len(shots)}: {int(len(shots) * .06)} at most')
+if any(j - i == 1 for i, j in zip(g, g[1:])):
+    bad.append('two drawn shots in a row')
+act = sum(bool(s['act']) for n in P for s in P[n])
+if act < len(shots) * .2:
+    bad.append(f'only {act} shots with characters: {int(len(shots) * .2)} needed')
+avg = shots[-1][1] / len(shots)
+if avg > 3.1:
+    bad.append(f'{avg:.1f} s per shot on average (3.1 at most)')
+print(f'{len(g)} drawn shots, {act} with characters, {avg:.2f} s per shot, ' + 'pictures that return: ' + str(sum(any(shots[j][0] - shots[i][1] > 12 for i, j in zip(v, v[1:])) for v in use.values())))
 print(f'{len(shots)} shots, {len(use)} pictures, {len(shots) / max(1, len(use)):.1f} shots per picture, {len(old)} older pictures compared')
 print('\n'.join(bad) if bad else 'OK')
 sys.exit(bool(bad))

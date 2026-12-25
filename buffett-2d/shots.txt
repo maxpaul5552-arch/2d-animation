@@ -1,313 +1,482 @@
 # start (word or second) | picture B025..B120 or a drawn kind (cards.py) | camera from > to, or  title; time~field~field; ... | actors name@x*size~feet, < = mirrored | effects | captions  word::style:text
-# styles: w y r colour, B big, k red stamp, ^ v < > place, + under the one before, s0 s1 = spoken by actor 0 / 1.  A picture lives in one block, 3 shots at most.
+# styles: w y r colour, B big, k red stamp, ^ v < > place, + under the one before, s0 s1 = spoken by actor 0 / 1.  Nokia / Henry Ford editing: scenes and characters carry the story, about 3 s per shot, few charts.
 == 1
-0 | B025 | w*1.0>w*1.1 | | | 0.3::yB^:1958 & Omaha::wv:Omaha, Nebraska
-bought | TAG | One house, please; 31~$31,500~Sold | | |
-and | B025 | .6,.45*1.25>.6,.5*1.7 | | | never::yBv:HE NEVER MOVED OUT
-9.08 | CASH | He got richer...; millionaire~MILLIONS~2~same house; billionaire~BILLIONS~8~same house | | |
-even | B027 | w*1.0>.5,.2*1.7 | | | richest::yBv:RICHEST PERSON ON EARTH
-15.9 | CAL | Aged ninety-six; 16.0~DECEMBER~1~2026 | | |
-21.64 | B026 | w*1.0>w*1.15 | | | 150::yB^:$150+ BILLION & still::wv:...and still in that house
-27.5 | DOC | THE WILL; filed~Filed in court, in Omaha; surprise~A surprise for the office staff | | |
-33.78 | CARD | ; story~This story doesn't begin; Wall~on Wall Street~y | | |
-36.36 | B028 | .27,.5*1.4>.27,.5*1.6 | | | bottle::yBv:A BOTTLE OF COKE
-locked | B028 | .51,.6*1.5>.51,.6*1.8 | | | locked::yBv:A LOCKED DOOR
-argument | B028 | .78,.6*1.4>.78,.6*1.65 | | | 12::yB^:12 AND A HALF CENTS
-42.32 | MAP | usa; boy~pin~Omaha~A boy in Nebraska~l; smartest~pin~New_York~Wall Street~l | | |
-mostly | CARD | ; mostly~He won mostly; sitting~by sitting still~y | | |
+0 | B025 | w*1.0>w*1.12 | | burst | 0.3::yB^:1958 & 2.5::wv:Omaha, Nebraska
+3.8 | B025 | .6,.45*1.25>.62,.45*1.6 | | | 4.6::yBv:$31,500
+7.0 | B025 | .62,.7*1.5>.62,.72*2.1 | | | 7.6::wv:He never moved out
+9.1 | B025 | w*1.0 | warren_young@.3*780~1050 | | 9.7::yB>:MILLIONAIRE
+10.8 | B026 | w*1.0 | warren_mid@.3*800~1050 | bills | 11.6::yB>:BILLIONAIRE
+12.8 | B027 | w*1.0>.5,.2*1.8 | | bills | 13.8::yBv:RICHEST PERSON ON EARTH
+15.9 | B026 | w*1.15>w*1.0 | | | 17.1::w^:December 1, 2026 & 19.7::yBv:AGED 96
+21.6 | B027 | .5,.75*1.7>.5,.4*1.2 | | bills | 22.6::yB^:$150+ BILLION
+24.6 | B026 | .62,.4*1.2>.6,.3*2.2 | | | 25.2::wv:...and still in that house
+27.5 | B109 | w*1.0>w*1.15 | | snow | 27.7::w^:Ten days later & 28.8::yBv:HIS WILL
+30.5 | B112 | w*1.0 | office_assistant@.55*840~1060 | | 30.9::y<:A SURPRISE & 32.0::w<+:for the office staff
+33.8 | B083 | w*1.0>.5,.4*1.25 | | | 34.0::w^:This story doesn't begin & 35.2::yBv:ON WALL STREET
+36.4 | B028 | .27,.5*1.4>.27,.5*1.8 | | | 37.0::yBv:A BOTTLE OF COKE
+38.3 | B028 | .51,.6*1.5>.51,.6*2.0 | | | 38.4::yBv:A LOCKED DOOR
+39.4 | B028 | .78,.6*1.4>.78,.65*2.0 | | | 40.2::yBv:12 AND A HALF CENTS
+42.3 | B033 | w*1.0 | warren_boy@.6*800~1050 | | 42.9::w^:How did a boy from Nebraska...
+44.2 | B084 | w*1.0>.5,.5*1.3 | | | 44.6::w^:...beat the smartest people in finance
+46.2 | B120 | w*1.0>.5,.6*1.5 | | dust | 46.4::yBv:BY SITTING STILL?
 == 2
-0 | B029 | w*1.0 | warren_boy@.62*800~1060 | | young::y^:YOUNG WARREN & 1930s::w^+:Omaha, the 1930s
-4.76 | SPLIT | Other children/Warren; collected~L~Stamps~bond; caps~R~Bottle caps~coin | | |
-trash | B029 | .5,.6*1.3>.47,.75*1.8 | | | trash::w^:Straight from the trash
-so | B030 | w*1.0>.35,.55*1.3 | | | drink::w^:Which drink sells best? & selling::yBv:THAT ONE
-13.88 | B031 | w*1.0 | warren_boy@.38*760~1050 | | six::y^:AT SIX & grandfather's::w^+:Grandfather's store
-for | BARS | One six-pack of Coke; 20.0~He pays~25¢~.75~2; nickel~He sells 6~30¢~.9~0; profit~Profit~5¢~.15~1 | | |
-25.52 | B031 | .2,.6*1.5>.2,.6*2.1 | | burst | hooked::yBv:HOOKED
-27.02 | B032 | w*1.0>w*1.12 | | dust | 1::w^:One Thousand Ways to Make $1,000
-until | B032 | .42,.75*1.4>.42,.8*1.9 | | dust | heart::yB^:BY HEART
-35.78 | LIST | One idea for life; Start~Start small~y; use~Use the money to make more~y; now~Start now~y | | |
-42.62 | B034 | w*1.0>.6,.75*1.4 | | | 11::yB^:AGE 11 & first::wv:His first stock
-45.18 | DOC | CITIES SERVICE; 45.3~3 shares for Warren; more~3 shares for Doris | | |
-sister | B033 | w*1.0 | doris@.6*820~1050 | | Doris::y^:DORIS, HIS BIG SISTER
-50.84 | LINE | Cities Service, one share; 50.9~~0~.7; 38~$38~.3~.72; 27~$27~.95~.2 | | |
-56.04 | B033 | w*1.0 | warren_boy@.28*820~1060 doris@.72*820~1060< | | 56.1::s1:Warren, how's\nour stock today? & Resting::s0:Resting. & 58.4::s1:It was resting\nyesterday.
-60.46 | B033 | .7,.5*1.6 | doris@.5*1500~1420 | | every::wv:Every. Single. Day.
-63.34 | TAG | Cities Service; 63.5~$27; 40~$40~Sold! | | |
-68.16 | LINE | After he sold...; 68.2~$40~0~.15; 202~$202~1~.95 | | |
-71.32 | CARD | ; never~He never forgot that; right~Right company...; couldn't~...but he couldn't sit still~y | | |
+0 | B029 | w*1.15>w*1.0 | | burst | 0.7::yB^:MEET YOUNG WARREN
+2.2 | B029 | w*1.0 | warren_boy@.62*820~1060 | | 2.3::w^:Omaha, the 1930s
+4.8 | B030 | .25,.2*1.5>.6,.2*1.5 | | | 5.2::w^:Other children: stamps
+6.9 | B029 | .4,.85*1.5>.55,.85*1.9 | | | 7.4::yBv:BOTTLE CAPS
+8.4 | B029 | .48,.7*2.0>.2,.55*1.5 | | | 8.7::w^:Straight from the trash
+11.0 | B030 | w*1.0>.4,.5*1.3 | | | 11.6::w^:Which drink sells best?
+12.7 | B030 | .3,.42*1.7>.55,.42*2.0 | | | 12.8::yBv:THAT ONE
+13.9 | B031 | w*1.0 | warren_boy@.4*760~1050 | | 14.0::yB^:AGE 6
+15.6 | B031 | .25,.55*1.6>.25,.55*2.2 | | | 16.0::w^:A six-pack of Coke & 18.4::yBv:25¢
+19.5 | B071 | w*1.0 | warren_boy@.5*800~1060 | | 20.0::w>:Door to door: & 21.4::yBv:5¢ EACH
+22.7 | B031 | .68,.4*1.3>.7,.4*2.0 | | burst | 22.9::yBv:5¢ PROFIT
+25.5 | B031 | .5,.5*1.4 | warren_boy@.5*1350~1330 | burst | 25.6::yBv:HOOKED
+27.0 | B032 | w*1.0>w*1.15 | | dust | 27.4::w^:The public library
+29.1 | B032 | .4,.75*1.3>.42,.82*1.9 | | dust | 29.8::w^:One Thousand Ways to Make $1,000
+32.7 | B032 | w*1.0 | warren_boy@.2*820~1060 | dust | 34.4::yB^:BY HEART
+35.8 | B032 | .15,.5*1.7>.4,.75*1.5 | | dust | 36.1::w^:One idea for life
+38.0 | B034 | .4,.4*1.5>.4,.4*1.8 | | | 38.1::yBv:START SMALL
+39.2 | B034 | .4,.55*1.8>.65,.7*1.8 | | bills | 40.0::yBv:MAKE MORE WITH IT
+41.4 | B034 | .8,.25*1.5>.8,.25*2.0 | | | 41.5::yBv:START NOW
+42.6 | B034 | w*1.0>.6,.6*1.2 | | burst | 42.8::yB^:AGE 11 & 43.6::wv:His first stock
+45.2 | B034 | .6,.75*1.4>.62,.75*2.0 | | | 45.4::yBv:3 SHARES
+48.1 | B033 | w*1.0 | doris@.6*820~1050 | | 48.3::w^:+ 3 for his big sister & 49.9::yv:DORIS
+50.8 | LINE | Cities Service, one share; 50.9~~0~.7; 38~$38~.3~.72; 27~$27~.95~.2 | | |
+56.0 | B033 | w*1.0 | warren_boy@.28*820~1060 doris@.72*820~1060< | | 56.1::s1:Warren, how's\nour stock today?
+57.7 | B033 | .3,.5*1.5 | warren_boy@.5*1400~1360 | | 57.8::s0:Resting.
+58.3 | B033 | .7,.5*1.5 | doris@.5*1450~1400< | | 58.4::s0:It was resting\nyesterday.
+60.5 | B033 | w*1.0 | warren_boy@.28*820~1060 doris@.6*980~1080< | | 61.2::w^:Every. Single. Day.
+63.3 | B033 | .3,.55*1.4>.2,.6*1.8 | | | 64.2::yBv:BACK TO $40
+65.5 | B034 | .4,.6*1.5>.65,.75*1.7 | | shake | 65.7::k:SOLD
+68.2 | LINE | After he sold...; 68.2~$40~0~.15; 202~$202~1~.95 | | |
+71.3 | B033 | w*1.0 | warren_boy@.5*800~1050 | dark | 71.5::w^:He never forgot that
+73.2 | B034 | .65,.75*2.0>.65,.7*1.4 | | | 73.6::w^:Right about the company
+75.0 | B033 | .5,.5*1.5 | warren_boy@.5*1400~1360 | | 75.3::yBv:COULDN'T SIT STILL
 == 3
 0 | MAP | east; 0.3~pin~Omaha~Omaha; moved~route~Omaha~Washington~1.1; Washington~pin~Washington~Washington~l | | |
-4.4 | B035 | w*1.0>w*1.1 | | | hated::rBv:HE HATED IT
-6.12 | B035 | .35,.7*1.25>.35,.7*1.6 | | | unhappy::w^:One unhappy teenager... & built::yBv:ONE BUSINESS EMPIRE
-11.08 | B036 | w*1.0>w*1.12 | | | before::w^:Before dawn & several::yv:Several routes at once
-14 | B036 | w*1.0 | warren_teen@.56*860~1060 | | 14::yB^:AGE 14
-filed | DOC | TAX RETURN, 1944; first~His very first one; bicycle~Business expense: 1 bicycle | | |
-21.54 | B038 | w*1.0>w*1.15 | | | 25::yB^:$25
-put | B038 | .7,.6*1.4>.8,.8*1.9 | | | barbershop::w^:In a barbershop
-27.04 | B037 | w*1.0 | barber@.3*880~1060 warren_teen@.7*820~1060< | | 27.1::s0:Whose machine\nis this? & 28.6::s1:It belongs to a\nlarge company, sir. & 30.8::s1:I only work\nfor them.
+4.4 | B035 | w*1.0 | warren_teen@.72*840~1060< | | 4.6::rB^:HE HATED IT
+6.1 | B035 | .35,.7*1.25>.35,.7*1.6 | | | 6.9::w^:So, like any unhappy teenager...
+9.1 | B035 | w*1.0>.68,.3*1.5 | | burst | 9.5::yBv:HE BUILT AN EMPIRE
+11.1 | B036 | w*1.0>w*1.12 | | | 11.4::w^:Newspapers, before dawn
+13.2 | B036 | .5,.4*1.4>.75,.4*1.7 | | speed | 13.4::yBv:SEVERAL ROUTES
+15.2 | B036 | w*1.0 | warren_teen@.56*860~1060 | | 15.4::yB^:AGE 14 & 17.0::wv:His first tax return
+18.7 | B036 | .15,.6*1.5>.15,.7*2.2 | | | 19.3::w^:His bicycle:\na business expense
+21.5 | B038 | w*1.15>w*1.0 | | | 22.6::w^:A used pinball machine & 23.8::yBv:$25
+24.7 | B038 | .3,.4*1.6>.55,.3*1.6 | | flash | 25.4::wv:Installed in a barbershop
+27.0 | B037 | w*1.0 | barber@.3*880~1060 warren_teen@.7*820~1060< | | 27.1::s0:Whose machine\nis this?
+28.6 | B037 | .75,.45*1.6 | warren_teen@.5*1450~1400< | | 28.6::s0:It belongs to a\nlarge company, sir. & 30.8::s0:I only work\nfor them.
 32.2 | B037 | .25,.45*1.7 | barber@.45*1500~1420 | | 32.3::s0:And who runs\nthe company?
-34.0 | B037 | .85,.45*1.7 | warren_teen@.55*1500~1420< | | 34.1::s0:A very\ndifficult man.
-35.94 | FLOW | The empire grows*row; 36.0~Barbershop 1~house; 36.8~Barbershop 2~house; 37.6~Barbershop 3~house | | |
-38.82 | TAG | The pinball business; 39.0~$25; 1~$1,200~Sold! | | |
-42.26 | B039 | w*1.0>w*1.12 | | | Nebraska::w^:Nebraska farmland & rented::yBv:RENTED OUT
-46.74 | B039 | w*1.0 | warren_teen@.72*850~1060< | | landlord::yB^:A TEENAGE LANDLORD
-51.4 | CARD | ; wanted~What he wanted now:; best~the best business school; America~in America~y | | |
+34.0 | B037 | w*1.0 | barber@.3*880~1060 warren_teen@.7*820~1060< | | 34.1::s1:A very\ndifficult man.
+35.9 | B037 | .9,.4*1.6>.9,.4*2.2 | | flash | 36.6::w^:Machines in several barbershops
+38.8 | B038 | .8,.8*2.0>.78,.8*1.5 | | | 39.0::w^:A year later & 40.7::yBv:SOLD: $1,200
+42.3 | B039 | w*1.0>w*1.15 | | | 43.6::w^:Nebraska farmland
+45.0 | B039 | .2,.75*1.4>.2,.75*2.0 | | | 45.4::yBv:RENTED OUT
+46.7 | B039 | w*1.0 | warren_teen@.72*850~1060< | | 47.2::w^:Still in high school...
+48.7 | B039 | .85,.5*1.3>.85,.5*1.9 | | dust | 49.6::yBv:A LANDLORD
+51.4 | B040 | w*1.0>w*1.2 | | dust | 51.7::w^:Next, he wants the best & 53.4::yBv:BUSINESS SCHOOL
 == 4
-0 | B041 | w*1.0>w*1.1 | | | 1950::yB^:SUMMER 1950
-took | MAP | usa; train~pin~Omaha~Omaha~l; train~route~Omaha~Chicago~1.0; Chicago~pin~Chicago~Chicago | | | Harvard::yv:Harvard interview
-5.08 | B040 | w*1.0 | warren_student@.5*800~1040 | | 19::w<:He is 19... & 16::y>:...and looks 16
-8.3 | CLOCK | The interview*.1667; 10~10 MINUTES | | |
-9.94 | B040 | .5,.4*1.2>.5,.4*1.5 | | shake | no::k:NO
-11.64 | B040 | w*1.0 | warren_student@.5*800~1040 | | crushed::w<:Crushed... & luckiest::y>:...but lucky
-16.0 | B042 | w*1.0 | professor@.76*860~1060< | | Benjamin::y<:BENJAMIN GRAHAM & Columbia::w<+:Columbia, New York
-22.86 | B042 | .75,.35*1.2>.75,.35*1.6 | | | favorite::w^:He wrote Warren's favorite book
-26.98 | B043 | .4,.4*1.1>.24,.33*1.6 | | | lottery::rBv:NOT A LOTTERY TICKET
-29.06 | B043 | .5,.5*1.1>.76,.6*1.6 | | | real::yBv:A REAL BUSINESS
-32.12 | BARS | Graham's idea, for example:; worth~What it's worth~$100~.95~0; less~What you pay~$60~.57~1 | | |
-37.26 | DOC | GEICO; chairman~Chairman: Benjamin Graham; little~A little insurance company; heard~Warren: never heard of it | | |
-44.16 | CAL | ; 44.3~JANUARY~SAT~1951 | | |
-got | MAP | east; 47.6~pin~New_York~New York~l; train~route~New_York~Washington~1.0; Washington~pin~Washington~Washington~l | | |
-walked | B044 | w*1.0>.5,.6*1.3 | | snow | locked::rBv:LOCKED
-52.34 | B044 | w*1.0 | warren_student@.44*600~1040 | snow | gone::w^:Most people go home & pounded::y^+:Warren knocks
-57.46 | B044 | .5,.65*1.5 | warren_student@.27*1200~1220 janitor@.73*1200~1220< | snow | 57.5::s1:It's Saturday, son. & 59.6::s0:Is there anybody\nhere I can talk to? & 61.8::s1:There's one man, on\nthe sixth floor. & 64.4::s0:One is enough.
+0 | B041 | w*1.0>w*1.1 | | | 0.4::yB^:SUMMER 1950
+2.0 | B041 | .3,.4*1.4>.45,.4*1.4 | | speed | 2.4::wv:A train to Chicago
+3.9 | B040 | w*1.15>w*1.0 | | dust | 4.1::yv:Harvard
+5.1 | B040 | w*1.0 | warren_student@.5*800~1040 | | 5.3::w<:He is 19... & 6.5::y>:...and looks 16
+8.3 | B040 | .5,.12*1.7>.5,.12*2.6 | | | 8.6::yBv:10 MINUTES
+9.9 | B040 | .5,.4*1.2>.5,.4*1.5 | | shake | 10.4::k:NO
+11.6 | B040 | .5,.5*1.4 | warren_student@.5*1350~1330 | dark | 11.8::rBv:CRUSHED
+13.2 | B041 | .25,.45*1.7>w*1.0 | | burst | 13.4::w^:The luckiest thing & 14.6::yv:that ever happened to him
+16.0 | B042 | w*1.0>w*1.15 | | dust | 17.2::w^:Looking for another school...
+18.4 | B042 | w*1.0 | professor@.74*860~1060< | | 19.2::y<:BENJAMIN GRAHAM & 20.9::w<+:Columbia, New York
+22.9 | B042 | .75,.35*1.2>.75,.35*1.7 | | | 23.4::w^:He wrote Warren's favorite book
+25.3 | B042 | .7,.5*1.5 | professor@.5*1450~1400 | | 25.7::yBv:ONE BIG IDEA
+27.0 | B043 | .4,.4*1.1>.24,.33*1.8 | | | 27.6::rBv:NOT A LOTTERY TICKET
+29.1 | B043 | .5,.5*1.1>.76,.6*1.8 | | | 30.0::yBv:A REAL BUSINESS
+32.1 | B043 | w*1.2>w*1.0 | | | 32.4::w^:Work out what it's worth
+34.0 | B043 | .76,.6*1.8>.5,.4*1.2 | | | 34.2::w^:Wait... & 35.6::yBv:THEN PAY LESS
+37.3 | B042 | w*1.0 | warren_student@.27*840~1060 professor@.74*860~1060< | | 38.4::w^:His teacher is also chairman of...
+39.9 | B046 | w*1.0>w*1.15 | | | 40.1::w^:a little insurance company & 41.4::yBv:GEICO
+42.6 | B042 | .3,.5*1.5 | warren_student@.5*1450~1400 | | 42.8::wv:Never heard of it
+44.2 | B044 | w*1.0>w*1.1 | | snow | 44.4::yB^:A SATURDAY & 45.5::wv:January 1951
+47.5 | MAP | east; 47.6~pin~New_York~New York~l; train~route~New_York~Washington~1.0; Washington~pin~Washington~Washington~l | | |
+49.2 | B044 | w*1.0>.5,.6*1.4 | | snow | 49.7::w^:The head office
+51.0 | B044 | .5,.62*1.7>.5,.64*2.4 | | snow,shake | 51.2::rBv:LOCKED
+52.3 | B044 | w*1.0 | warren_student@.44*600~1040 | snow | 52.6::w^:Most people go home
+54.3 | B044 | .5,.62*2.0>.5,.62*1.6 | | snow,shake | 54.5::yB^:KNOCK! KNOCK!
+57.5 | B044 | .5,.65*1.5 | warren_student@.27*1200~1220 janitor@.73*1200~1220< | snow | 57.5::s1:It's Saturday, son.
+59.5 | B044 | .4,.6*1.8 | warren_student@.5*1450~1400 | snow | 59.6::s0:Is there anybody\nhere I can talk to?
+61.7 | B044 | .6,.6*1.8 | janitor@.5*1450~1400< | snow | 61.8::s0:There's one man, on\nthe sixth floor.
+64.3 | B044 | .5,.65*1.5 | warren_student@.27*1200~1220 janitor@.73*1200~1220< | snow | 64.4::s0:One is enough.
 == 5
-0 | DOC | THE SIXTH FLOOR; 0.4~One lamp still on; Lorimer~Lorimer Davidson, of GEICO | | |
-3.24 | CLOCK | Time for this student*.0833; five~5 MINUTES | | |
-5.92 | B050 | w*1.0>.25,.2*1.5 | | | four::yBv:4 HOURS
-8.42 | B050 | .6,.6*1.2>.6,.7*1.6 | | | everything::w^:It would build everything
-12.46 | B047 | w*1.0>w*1.15 | | | float::yB^:FLOAT
-15.36 | B046 | w*1.0>.3,.6*1.3 | | | pay::w^:You pay today
-17.44 | B048 | w*1.0>w*1.15 | | | next::w^:Next year? In ten years? & never::yBv:NEVER?
-22.58 | B046 | .6,.6*1.2>.85,.7*1.5 | | | holding::w^:They hold your money
-26.0 | B046 | .85,.7*1.7>.85,.65*1.4 | | | invest::w^:They can invest it & earns::yBv:AND KEEP THE PROFIT
-30.0 | FLOW | Now imagine...*row; millions~Millions of\ncustomers~people; advance~All paying\nin advance~umbrella; mountain~A mountain\nof money~bills | | |
-36.62 | TAG | The cost of all that money; nothing~$0~if you run it well | | |
-39.76 | B045 | w*1.0 | warren_student@.27*850~1060 insurance_man@.73*850~1060< | | 39.8::s0:So people pay you now,\nand you pay them later? & 43.25::s1:That's the\nbusiness.
-44.54 | B045 | .2,.5*1.7 | warren_student@.42*1500~1420 | | 44.6::s0:And in between,\nyou keep\nthe money?
-46.92 | B045 | .8,.5*1.7 | insurance_man@.58*1500~1420< | | 47.0::s0:Son, would you\nlike a chair?
-48.76 | PIE | Everything Warren had; Geico~GEICO shares~.6~0; everything~The rest~.4~1 | | |
+0 | B044 | .5,.12*1.5>.5,.08*2.6 | | snow | 0.4::wv:The man on the sixth floor
+1.7 | B045 | w*1.0 | insurance_man@.7*860~1060< | | 1.8::yv:LORIMER DAVIDSON
+3.2 | B050 | .25,.2*1.8>.25,.2*2.4 | | | 4.2::yBv:5 MINUTES?
+5.9 | B050 | w*1.0>.25,.2*1.6 | | | 6.8::yBv:4 HOURS
+8.4 | B050 | .6,.6*1.2>.6,.7*1.7 | | dust | 9.4::w^:It would build & 10.8::yv:everything that came later
+12.5 | B047 | w*1.0>w*1.2 | | | 12.9::yB^:FLOAT & 14.1::wv:How does it work?
+15.4 | B046 | .2,.5*1.5>.35,.4*1.5 | | | 15.7::w^:You pay today
+17.4 | B048 | w*1.0>.25,.5*1.3 | | shake | 18.0::rBv:AN ACCIDENT?
+19.2 | B048 | .3,.55*1.4>.85,.4*1.6 | | dust | 19.4::w^:Next year? In ten years? & 21.5::yBv:NEVER?
+22.6 | B046 | .7,.5*1.2>.85,.7*1.7 | | | 23.6::w^:Meanwhile, they hold your money
+26.0 | B046 | .85,.7*1.8>.85,.68*2.4 | | | 26.1::w^:It isn't theirs... 
+27.4 | B047 | .5,.6*1.3>.5,.55*2.0 | | bills | 27.7::w^:...but they invest it & 28.8::yBv:AND KEEP THE PROFIT
+30.0 | B046 | .5,.3*1.4>.75,.12*2.4 | | | 30.8::w^:Millions of customers & 32.2::yv:all paying in advance
+34.3 | B027 | w*1.0>.5,.5*1.4 | | bills | 35.1::yBv:A MOUNTAIN OF MONEY
+36.6 | B045 | w*1.0 | insurance_man@.7*860~1060< | | 36.9::w<:Run it well... & 38.3::yB<+:COST: $0
+39.8 | B045 | .2,.5*1.6 | warren_student@.42*1450~1400 | | 39.8::s0:So people pay you now,\nand you pay them later?
+43.2 | B045 | .8,.5*1.7 | insurance_man@.58*1500~1420< | | 43.25::s0:That's the\nbusiness.
+44.5 | B045 | w*1.0 | warren_student@.27*850~1060 insurance_man@.73*850~1060< | | 44.6::s0:And in between,\nyou keep\nthe money?
+46.9 | B045 | .8,.5*1.7 | insurance_man@.58*1500~1420< | | 47.0::s0:Son, would you\nlike a chair?
+48.8 | B049 | w*1.0>.35,.5*1.3 | | | 49.0::w^:On Monday... & 50.6::yBv:HE BUYS GEICO
+51.8 | B049 | .33,.4*1.7>.33,.45*2.2 | | | 52.2::wv:With more than half his money
 54.6 | LINE | GEICO, one year; 54.7~Bought~.05~.25; 50~+50%~1~.8 | | |
-58.14 | B049 | w*1.0>.3,.5*1.3 | | | clever::wv:Very clever...
-60.0 | B049 | .6,.45*1.2>.72,.4*1.5 | | | 20::w^:If he'd waited 20 years & million::yBv:$1 MILLION+
-66.5 | CARD | ; second~The second time; still~he couldn't sit still~y | | |
+58.1 | B049 | w*1.0>.12,.55*1.7 | | | 58.3::wv:Very clever...
+60.0 | B049 | .6,.45*1.2>.72,.4*1.5 | | | 60.8::w^:If he'd waited 20 years...
+63.6 | B049 | .7,.4*1.7>.65,.4*1.2 | | bills,burst | 64.2::yBv:$1 MILLION+
+66.5 | B045 | w*1.0 | warren_student@.5*840~1060 | | 66.8::w^:The second time...
+68.4 | B045 | .5,.5*1.5 | warren_student@.5*1400~1360 | | 68.6::yBv:COULDN'T SIT STILL
 == 6
-0 | DOC | JOB APPLICATION; Warren~Boss: Benjamin Graham; free~Salary: $0; turned~!NO | | |
-6.48 | MAP | usa; 6.6~pin~New_York~New York~l; back~route~New_York~Omaha~1.0; Omaha~pin~Omaha~Omaha~l | | |
-9.7 | B052 | w*1.1>w*1.0 | | | terrified::rBv:TERRIFIED
-12.36 | B052 | .4,.6*1.4>.4,.6*1.8 | | shake | sick::w^:Physically sick
-14.98 | B051 | w*1.0>w*1.15 | | | 100::w^:A $100 Dale Carnegie course
-forced | B051 | w*1.0 | warren_young@.5*680~1010 | | stand::y^:Stand up and talk
-20.86 | PANEL | wine; propose~heart~.5~.5~230 | | | helped::w^:It helped him propose & Susan::yBv:SUSAN
-24.08 | DOC | DALE CARNEGIE COURSE; diplomas~Warren Buffett; wall~!ON THE WALL | | |
-28.16 | TIME | Working for Graham; hire~1954~Hired at last; retired~1956~Graham retires | | |
-32.64 | B053 | w*1.0>w*1.1 | | | 1956::yB^:1956 & home::wv:Home for good, at 25
-37.84 | B054 | w*1.0>w*1.1 | | | 105::yB^:$105,000 & family::wv:From family and friends
-42.74 | B054 | .75,.65*1.5>.9,.75*2.2 | | | 100::yB^:WARREN: $100
-45.2 | B053 | w*1.1>.85,.5*1.6 | | | bedroom::wv:Next to his bedroom
-47.6 | B053 | w*1.0 | aunt@.27*840~1060 warren_young@.7*850~1060< | | 47.7::s0:What will you\nbe buying? & 49.2::s1:I'd rather\nnot say. & 50.7::s0:And how is\nit going? & 52.2::s1:I'll tell you\nonce a year.
-53.82 | CASH | The partnership; 54.0~$105,000~1~1956; millionaire~MILLIONS~8~early 1960s | | |
-58.32 | B055 | w*1.0>w*1.12 | | | three::w^:Three children
-61.24 | B055 | .45,.6*1.4>.6,.55*1.2 | | | Folly::yB^:"BUFFETT'S FOLLY" & lot::wv:Such a lot of money!
+0 | B042 | w*1.0 | warren_student@.27*840~1060 professor@.74*860~1060< | | 1.4::w^:I'll work for you... & 3.2::yBv:FOR FREE
+4.6 | B042 | .7,.5*1.5 | professor@.5*1450~1400 | | 5.0::rBv:NO
+6.5 | MAP | usa; 6.6~pin~New_York~New York~l; back~route~New_York~Omaha~1.0; Omaha~pin~Omaha~Omaha~l | | |
+9.7 | B052 | w*1.1>w*1.0 | | | 10.1::rBv:TERRIFIED
+12.4 | B052 | .4,.6*1.4>.4,.6*1.9 | | shake | 13.2::w^:Physically sick
+15.0 | B051 | w*1.0>w*1.15 | | dust | 15.4::yB^:$100 & 16.4::wv:for a Dale Carnegie course
+17.8 | B051 | w*1.0 | warren_young@.5*680~1010 | | 18.2::w^:Stand up... and talk
+19.8 | B051 | .5,.4*1.7 | warren_young@.5*1350~1330 | burst | 20.0::yBv:HE DID IT
+20.9 | B055 | w*1.0 | warren_young@.3*850~1060 susan@.66*850~1060< | confetti | 22.0::w^:It helped him propose & 23.0::yBv:SUSAN
+24.1 | B053 | .35,.2*1.3>.35,.2*1.6 | | dust | 24.4::w^:Of all his diplomas...
+25.7 | B053 | .15,.35*1.5>.4,.2*2.0 | | | 26.6::yBv:THIS ONE ON THE WALL
+28.2 | B042 | w*1.0 | warren_young@.27*840~1060 professor@.74*860~1060< | confetti | 29.1::yBv:HIRED
+30.4 | B042 | .75,.6*1.7>w*1.0 | | dark | 30.8::w^:Two years later, Graham retires
+32.6 | B053 | w*1.0>w*1.1 | | dust | 33.2::yB^:1956
+34.8 | B053 | w*1.0 | warren_young@.5*850~1060 | | 35.0::w^:Home for good, at 25
+37.8 | B054 | w*1.0>w*1.15 | | | 38.3::w^:His own partnership
+39.8 | B054 | .3,.65*1.6>.65,.65*1.6 | | | 40.0::yB^:$105,000 & 40.9::wv:from family and friends
+42.7 | B054 | .75,.65*1.5>.9,.75*2.4 | | | 43.6::yB^:WARREN: $100
+45.2 | B053 | w*1.1>.85,.5*1.8 | | | 45.8::wv:Next to his bedroom
+47.6 | B053 | w*1.0 | aunt@.27*840~1060 warren_young@.7*850~1060< | | 47.7::s0:What will you\nbe buying?
+49.1 | B053 | .7,.5*1.5 | warren_young@.5*1450~1400< | | 49.2::s0:I'd rather\nnot say.
+50.6 | B053 | .27,.5*1.5 | aunt@.5*1450~1400 | | 50.7::s0:And how is\nit going?
+52.1 | B053 | w*1.0 | aunt@.27*840~1060 warren_young@.7*850~1060< | | 52.2::s1:I'll tell you\nonce a year.
+53.8 | B054 | .5,.6*1.5>w*1.0 | | bills | 53.9::w^:It went very well
+55.4 | B055 | w*1.0 | warren_young@.5*850~1060 | bills,burst | 56.6::yB^:MILLIONAIRE
+58.3 | B055 | w*1.1>.78,.85*1.7 | | | 58.5::w^:Three children
+59.9 | B025 | w*1.1>.62,.4*1.4 | | | 60.1::w^:...and that house & 62.2::yBv:"BUFFETT'S FOLLY"
+63.6 | B025 | w*1.0 | warren_young@.3*780~1050 | | 63.8::w>:Such a lot\nof money!
 == 7
-0 | CARD | ; expensive~The most expensive; temper~temper tantrum~r; business~in business history | | |
+0 | B060 | w*1.0>.5,.25*1.4 | | | 0.9::w^:The most expensive
+1.9 | B060 | .5,.2*1.6>.5,.2*2.3 | | shake,flash | 2.0::rBv:TEMPER TANTRUM & 3.3::w^:in business history
 5.0 | MAP | east; England~pin~New_Bedford~New England~l | | | 1962::yB^:1962
-10.76 | B056 | w*1.0>w*1.12 | | | Berkshire::yBv:BERKSHIRE HATHAWAY
-13.06 | B057 | w*1.0>.45,.7*1.4 | | rain | cigar::yB^:A CIGAR BUTT
-17.52 | B057 | .48,.65*1.6>.52,.5*2.0 | | rain | disgusting::w^:Soggy and disgusting & free::yBv:ONE FREE PUFF
-21.82 | B058 | w*1.0>w*1.15 | | | closing::rB^:MILLS CLOSING
-using | B058 | .5,.6*1.4>.48,.62*1.8 | | | shares::w^:To buy back its own shares
-26.46 | FLOW | Warren's plan*row; cheap~Buy cheap~bond; sell~Sell to the boss~factory; 30.9~Profit~coins | | |
-man | B059 | w*1.0 | mill_boss@.5*900~1060 | | Seabury::y^:SEABURY STANTON
-33.66 | B059 | w*1.0 | mill_boss@.25*900~1060 warren_young@.75*880~1060< | | asked::s0:What price\ndo you want? & 37.7::s1:$11.50 & 40.8::s0:Agreed.
-42.28 | B060 | w*1.0>w*1.15 | | | letter::w^:The official letter
-44.24 | DOC | OFFICIAL OFFER; 44.4~-$11.50 per share; 45.4~$11.375 per share | | |
-47.16 | B060 | w*1.0 | warren_young@.2*1200~1290 partner@.82*1200~1290< | | 47.2::s0:He cheated me out of\nan eighth of a dollar. & 50.4::s1:That's twelve\nand a half cents. & 51.95::s0:I know\nwhat it is.
-53.72 | B060 | .5,.45*1.4 | warren_young@.25*1450~1420 partner@.76*1450~1420< | | 53.8::s1:So we sell, and\nforget about it? & 56.3::s0:No. & 57.1::s0:We buy the\nwhole company, and\nI fire him.
-59.9 | NEWS | THE MILL TOWN NEWS; 60.0~BUFFETT\nTAKES OVER~May 1965~factory | | |
-Stanton | PANEL | wine; Stanton~person~.5~.5~230 | | | out::k:OUT
-67.14 | B062 | w*1.0 | warren_young@.5*850~1060 | confetti | wonderful::yB^:WONDERFUL!
-70.26 | B061 | w*1.0>w*1.2 | | | owned::w^:He now owned a dying company
-73.96 | B062 | .4,.5*1.2>.2,.6*1.6 | | dust | 20::yB^:20 YEARS & trying::wv:trying to save it
-76.38 | B063 | w*1.0>.3,.6*1.4 | | dust | 1985::yB^:1985 & last::wv:The last looms stop
-79.82 | CARD | ; dumbest~The dumbest stock; ever~he ever bought~r | | |
-83.82 | SPLIT | What he bought/The other choice; price~L~A dying mill~factory; insurance~R~Insurance~umbrella | | |
-ended | CASH | The price of losing his temper; 200~$200 BILLION~8 | | |
-93.62 | PANEL | wine; 93.7~coins~.5~.45~210 | | | 12::yBv:12 AND A HALF CENTS
+10.3 | B056 | w*1.0>.45,.45*1.4 | | dust | 11.0::yBv:BERKSHIRE HATHAWAY
+13.1 | B057 | w*1.0>.45,.7*1.4 | | rain | 14.6::yB^:A CIGAR BUTT
+15.9 | B057 | .15,.4*1.4>.45,.65*1.6 | | rain | 16.2::w^:Found on the sidewalk
+17.5 | B057 | .48,.65*1.7>.48,.68*2.3 | | rain | 18.0::rBv:DISGUSTING
+19.4 | B057 | .55,.4*1.4>.53,.35*2.0 | | rain | 20.0::yBv:ONE FREE PUFF
+21.8 | B058 | w*1.0>w*1.15 | | | 22.6::rB^:MILLS CLOSING
+24.0 | B058 | .5,.6*1.4>.48,.62*2.0 | | | 24.4::w^:The cash buys back its own shares
+26.5 | B059 | w*1.0 | warren_young@.7*860~1060< | | 26.7::w<:A simple plan: & 28.2::yB<+:BUY CHEAP
+29.3 | B059 | .5,.5*1.2>.5,.5*1.6 | | | 29.5::yBv:SELL TO THE BOSS
+31.2 | B059 | w*1.0 | mill_boss@.5*900~1060 | | 32.0::y^:SEABURY STANTON
+33.7 | B059 | w*1.0 | mill_boss@.25*900~1060 warren_young@.75*880~1060< | | 34.0::yBv:1964 & 35.4::s0:What price\ndo you want?
+37.6 | B059 | .75,.5*1.5 | warren_young@.5*1450~1400< | | 37.7::s0:$11.50
+40.3 | B059 | .3,.5*1.5 | mill_boss@.5*1450~1400 | | 40.7::s0:Agreed.
+42.3 | B060 | w*1.0>.5,.5*1.3 | | | 42.8::w^:The official letter
+44.2 | B060 | .5,.4*1.5>.5,.42*2.4 | | shake | 45.0::rBv:$11.375
+47.2 | B060 | .3,.45*1.3 | warren_young@.45*1450~1420 | | 47.2::s0:He cheated me out of\nan eighth of a dollar.
+50.4 | B060 | .7,.45*1.3 | partner@.55*1450~1420< | | 50.4::s0:That's twelve\nand a half cents.
+51.9 | B060 | .5,.45*1.4 | warren_young@.25*1450~1420 partner@.76*1450~1420< | | 51.95::s0:I know\nwhat it is.
+53.7 | B060 | .7,.45*1.3 | partner@.55*1450~1420< | | 53.8::s0:So we sell, and\nforget about it?
+56.2 | B060 | .3,.45*1.6 | warren_young@.5*1550~1470 | | 56.3::s0:No. & 57.1::s0:We buy the\nwhole company, and\nI fire him.
+59.9 | B056 | .45,.45*1.6>w*1.0 | | shake | 60.0::yBv:AND HE DID
+61.4 | B062 | w*1.0 | warren_young@.5*850~1060 | | 61.8::yB^:MAY 1965 & 63.4::wv:In control of Berkshire
+65.1 | B059 | w*1.0 | mill_boss@.5*900~1060 | dark | 65.9::rBv:OUT
+67.1 | B062 | .5,.5*1.4 | warren_young@.5*1300~1300 | confetti | 67.6::yBv:WONDERFUL!
+69.0 | B062 | w*1.0>.2,.6*1.4 | | | 69.1::wv:...for about a day
+70.3 | B061 | w*1.0>.45,.45*1.6 | | | 71.4::w^:He now owns a dying company
+74.0 | B062 | .4,.5*1.2>.75,.6*1.6 | | dust | 74.6::yB^:20 YEARS & 75.4::wv:trying to save it
+76.4 | B063 | w*1.0>w*1.15 | | dust | 76.8::yB^:1985
+77.9 | B063 | .3,.6*1.4>.3,.6*2.0 | | dust | 78.4::wv:The last looms stop
+79.8 | B061 | .3,.2*1.4>.55,.6*1.8 | | | 81.4::rBv:HIS DUMBEST STOCK
+83.8 | B059 | w*1.0 | warren_young@.5*860~1060 | | 84.4::w^:The price of losing his temper?
+86.6 | B047 | .5,.55*1.2>.5,.55*1.7 | | | 87.4::w^:The same money in insurance...
+89.7 | B027 | w*1.0>.5,.35*1.5 | | bills | 90.8::yBv:#0>200#${} BILLION
+92.4 | B027 | .5,.4*1.6>w*1.0 | | bills,shake | 92.5::k:LOST
+93.6 | B028 | .78,.6*1.3>.78,.65*2.2 | | | 93.7::yBv:12 AND A HALF CENTS
 == 8
-0 | B064 | w*1.0 | charlie@.66*860~1070< | | lawyer::w<:A lawyer named & Charlie::y<+:CHARLIE MUNGER
-4.48 | B065 | w*1.0>w*1.15 | | | worked::w^:A boy in the Buffett store
-8.42 | B064 | w*1.0 | warren_young@.2*860~1060 charlie@.8*860~1060< | | 1959::yB^:1959
-within | B064 | .5,.5*1.5 | warren_young@.26*1250~1250 charlie@.74*1250~1250< | | laughing::yBv:HA HA HA
-16.06 | TIME | Partners; 16.2~1959~Dinner in Omaha; 60~60 years later~Still partners | | |
-19.06 | B066 | .2,.6*1.5>.2,.6*1.9 | | | silly::w^:Cheap... but silly
-22.46 | B066 | .3,.5*1.2>.7,.65*1.5 | | | bad::wv:Why buy a bad company?
-25.58 | B067 | w*1.0>w*1.12 | | | 1972::yB^:1972 & candies::wv:See's Candies
-maker | MAP | usa; Californians~pin~California~California | | |
-33.6 | BARS | How much for See's?; 30~The owners~$30 million~.95~2; 25~Warren~$25 million~.79~0 | | |
-38.22 | B067 | w*1.0 | charlie@.27*880~1060 warren_young@.73*880~1060< | | 38.3::s0:It's worth it. & 39.4::s1:It's a box\nof chocolates!
-41.34 | B067 | .4,.45*1.5 | charlie@.25*1250~1250 warren_young@.76*1250~1250< | | 41.4::s0:Have you ever tried\ngiving your wife\nthe cheaper box? & 44.2::s1:I see\nyour point.
-45.72 | DOC | SEE'S CANDIES; 45.8~Price: $25 million; 46.9~!SOLD | | |
-47.84 | TAG | One box of chocolates; 48.0~$; raised~$$; paid~$$$~and people paid | | |
-53.2 | B069 | w*1.0>w*1.15 | | | 2::yB^:$2 BILLION & tax::wv:before tax
-59.52 | FLOW | Chocolate money*row; 59.6~See's~candy; used~Cash~coins; more~More companies~office | | |
-62.1 | B068 | w*1.0>.5,.6*1.3 | | | lesson::w^:The most important lesson
-65.76 | SPLIT | Good idea/Bad idea; wonderful~L~Wonderful company,\nfair price~candy; than~R~Fair company,\nwonderful price~shoe | | |
+0 | B064 | w*1.0 | charlie@.66*860~1070< | | 0.9::w<:The man who\nchanged his mind: & 3.3::y<+:CHARLIE MUNGER
+4.5 | B065 | w*1.0>.35,.5*1.3 | | | 5.4::w^:As a boy, he worked...
+6.4 | B031 | w*1.0>.6,.5*1.4 | | dust | 6.6::yv:in the Buffett grocery store
+8.4 | B064 | w*1.0 | warren_young@.2*860~1060 charlie@.8*860~1060< | | 9.6::yB^:1959
+10.7 | B064 | w*1.0>.5,.6*1.4 | | | 11.0::w^:A dinner in Omaha
+12.6 | B064 | .5,.5*1.5 | warren_young@.26*1250~1250 charlie@.74*1250~1250< | | 13.6::yBv:HA HA HA
+16.0 | B064 | w*1.0 | warren_young@.2*860~1060 charlie@.8*860~1060< | confetti | 16.8::w^:Partners for & 17.4::yBv:60 YEARS
+19.1 | B066 | .2,.6*1.4>.2,.6*2.0 | | | 20.0::w^:Cigar butts? Silly.
+22.5 | B066 | .2,.6*1.5>.7,.65*1.5 | | | 22.9::w^:Why buy bad companies
+24.4 | B066 | w*1.0>.7,.6*1.3 | | | 24.6::yv:just because they're cheap?
+25.6 | B067 | w*1.0>w*1.12 | | | 26.2::yB^:1972
+28.3 | B067 | .75,.4*1.4>.78,.4*2.0 | | | 29.0::yBv:SEE'S CANDIES
+30.4 | MAP | usa; Californians~pin~California~California | | |
+33.6 | B067 | .2,.6*1.4>.12,.6*1.8 | | | 34.2::w^:The owners want & 34.6::yBv:$30 MILLION
+35.9 | B067 | w*1.0 | warren_young@.5*880~1060 | | 36.2::w<:Warren's limit: & 37.1::yBv:$25 MILLION
+38.2 | B067 | .27,.5*1.5 | charlie@.5*1450~1400 | | 38.3::s0:It's worth it.
+39.4 | B067 | .73,.5*1.5 | warren_young@.5*1450~1400< | | 39.4::s0:It's a box\nof chocolates!
+41.3 | B067 | w*1.0 | charlie@.27*880~1060 warren_young@.73*880~1060< | | 41.4::s0:Have you ever tried\ngiving your wife\nthe cheaper box?
+44.2 | B067 | .73,.5*1.5 | warren_young@.5*1450~1400< | | 44.2::s0:I see\nyour point.
+45.7 | B067 | .6,.6*1.6>w*1.1 | | shake | 46.5::k:SOLD
+47.8 | B068 | w*1.0>.5,.55*1.4 | | | 48.6::w^:Every year, a little more expensive
+51.0 | B068 | .5,.6*1.8>.55,.45*1.3 | | bills | 52.0::yBv:PEOPLE PAID
+53.2 | B069 | .38,.2*1.8>w*1.0 | | | 54.6::w^:One little candy company
+56.4 | B069 | w*1.0>.65,.8*1.6 | | bills | 56.8::yB^:$2 BILLION & 58.0::wv:before tax
+59.5 | B070 | w*1.0>.82,.7*1.6 | | | 60.4::w^:Cash to buy more companies
+62.1 | B068 | .15,.55*1.5>.5,.5*1.5 | | dust | 63.0::w^:The most important lesson
+65.8 | B069 | .37,.25*1.8>.37,.25*1.4 | | burst | 66.7::yBv:WONDERFUL COMPANY & 68.0::w^:at a fair price
+69.2 | B066 | .2,.6*2.0>.2,.6*1.5 | | | 69.4::w^:Not a fair company & 70.3::yv:at a wonderful price
 == 9
-0 | B070 | w*1.0>w*1.1 | | | machine::yB^:THE MACHINE
-2.8 | FLOW | The machine*loop; customers~Customers pay~people; float~Float~umbrella; good~Good companies~office; cash~Cash~coins | | |
-10.26 | B070 | .3,.5*1.3>.8,.75*1.6 | | | more::w^:More companies, more insurance
-13.66 | B070 | .35,.6*1.7>w*1.0 | | | half::yBv:FOR HALF A CENTURY
-17.02 | PANEL | ; 1967~umbrella~.5~.5~220 | | | 1967::yB^:1967 & first::wv:Their first insurance companies
-20.92 | B071 | w*1.0>w*1.12 | | | 1988::yB^:1988 & sold::wv:The drink he sold as a child
-27.5 | B072 | w*1.0>w*1.12 | | | 1::yB^:$1.3 BILLION & never::yv:He never sold it
-31.92 | CASH | Coca-Cola pays Berkshire; 800~$800 MILLION~8~every year | | |
-38.0 | B073 | w*1.0>.5,.5*1.4 | | | 1996::yB^:1996 & Geico::yBv:ALL OF GEICO
-45 | TIME | One door; 45~1951~Locked; opened~1996~Wide open | | |
-44.8 | CARD | ; not~He was not; right~always right~r | | |
-46.78 | B074 | w*1.0>w*1.15 | | dust | 433::yB^:$433 MILLION & shoe::wv:Dexter, a shoe company
-53.5 | B075 | w*1.0>w*1.15 | | rain | paid::w^:Paid in Berkshire shares
-55.64 | BARS | A few years later; worthless~Dexter~$0~.02~2; billions~The shares he gave~BILLIONS~.95~3 | | |
-61.34 | DOC | ANNUAL LETTER; everyone~To all shareholders; writing~My mistake: Dexter Shoe | | |
-66.18 | B076 | w*1.0>.68,.3*1.4 | | | Amazon::w^:Missed Amazon & Google::w^+:Missed Google & said::yBv:HE SAID SO
-70.12 | LIST | Who is ever wrong?; people~Everybody else: never~n; suspicious~Warren: often~y | | |
+0 | B070 | w*1.15>w*1.0 | | burst | 0.6::yB^:THE MACHINE
+2.8 | B070 | .3,.15*1.8>.3,.35*1.6 | | | 3.2::w^:Insurance customers pay & 5.1::yBv:THE FLOAT
+6.3 | B070 | .3,.6*1.5>.7,.7*1.5 | | | 6.6::w^:The float buys good companies
+8.4 | B070 | .8,.7*1.5>.8,.7*2.0 | | bills | 9.3::yBv:CASH
+10.3 | B070 | .7,.7*1.6>w*1.0 | | | 10.7::w^:More companies, more insurance
+13.7 | B070 | .3,.6*1.8>w*1.0 | | bills | 14.2::yBv:HALF A CENTURY
+17.0 | B053 | w*1.0 | warren_young@.27*860~1060 charlie@.73*860~1060< | | 17.3::yB^:1967 & 18.8::wv:Their first insurance companies
+20.9 | B071 | w*1.0>.2,.65*1.6 | | | 21.1::yB^:1988 & 22.6::yBv:COCA-COLA
+24.3 | B071 | .15,.65*1.9>w*1.0 | | dust | 24.6::w^:The drink he sold as a child
+27.5 | B072 | w*1.0>.5,.45*1.4 | | bills | 28.0::yBv:$1.3 BILLION
+30.3 | B072 | w*1.0 | warren_mid@.2*840~1060 | | 30.5::yB^:NEVER SOLD
+31.9 | B072 | .5,.4*1.6>w*1.0 | | bills | 33.4::yB^:$800 MILLION & 34.6::wv:every year
+36.0 | B072 | .5,.6*1.4>.5,.35*2.0 | | burst | 36.3::w^:...just for holding on
+38.0 | B073 | w*1.0>w*1.12 | | | 38.3::yB^:1996
+39.4 | B073 | .5,.5*1.3>.5,.5*1.9 | | confetti | 40.0::yBv:ALL OF GEICO
+41.7 | B073 | w*1.0 | janitor@.3*840~1060 warren_mid@.7*840~1060< | | 41.9::w^:45 years after this door opened
+44.8 | B074 | w*1.0 | warren_mid@.5*840~1060 | | 45.0::w^:Not always right...
+46.8 | B074 | w*1.0>w*1.15 | | dust | 47.1::yB^:1993 & 48.9::yBv:$433 MILLION
+51.1 | B074 | .3,.85*1.6>.3,.87*2.6 | | dust | 51.9::rBv:DEXTER SHOE
+53.5 | B075 | w*1.0>w*1.15 | | rain | 54.1::w^:Paid in Berkshire shares
+55.6 | B075 | .55,.2*1.5>.55,.2*2.0 | | rain,shake | 56.7::rBv:WORTHLESS
+58.2 | B075 | .5,.6*1.4>.5,.75*2.0 | | rain | 58.5::w^:And the shares he gave away? & 60.0::yBv:BILLIONS
+61.3 | B093 | w*1.0 | warren_mid@.6*840~1060< | | 61.6::w^:He told everyone, in writing
+64.1 | B117 | w*1.0>.5,.65*1.5 | | | 64.5::yBv:HIS OWN LETTER
+66.2 | B076 | w*1.0>.68,.3*1.3 | | | 66.5::w^:Missed Amazon
+67.5 | B076 | .68,.3*1.5>.72,.25*2.0 | | speed | 67.7::w^:Missed Google
+68.8 | B076 | w*1.0 | warren_mid@.33*840~1060 | | 68.9::yBv:HE SAID SO
+70.1 | B078 | w*1.0>w*1.15 | | dust | 70.5::w^:Everyone else is never wrong...
+72.7 | B078 | .5,.5*1.4 | warren_mid@.5*1300~1300 | | 72.8::yBv:SUSPICIOUS
 == 10
-0 | CARD | ; 1991~1991~y; good~His good name; test~is put to the test~r | | |
-4.22 | B077 | w*1.0>w*1.15 | | | Solomon::yB^:SALOMON BROTHERS & powerful::wv:A giant of Wall Street
-9.82 | B079 | w*1.0>.85,.4*1.5 | | | false::rB^:FALSE BIDS
-auctions | B079 | .4,.75*1.4>.5,.8*1.8 | | | government::w^:For U.S. government bonds
-16.64 | LIST | The bosses...; known~Knew for months~y; reported~Reported it~n | | |
-20.66 | CAL | ; Sunday~AUGUST~18~SUNDAY | | |
-Treasury | DOC | U.S. TREASURY; banned~Salomon Brothers; auctions~!BANNED | | |
-26.04 | B078 | w*1.0 | warren_mid@.5*860~1060 | | 26.2::y^:THE NEW CHAIRMAN
-28.04 | B081 | w*1.0>.35,.5*1.3 | | | hours::rB^:DEAD WITHIN HOURS?
-when | B081 | .5,.5*1.3>.85,.6*1.5 | | shake | financial::w^:Then the others could fall
-36.04 | B080 | w*1.0 | warren_mid@.3*880~1060 | | pleaded::w>:He pleads with\nNicholas Brady & 39.9::y>+:the Treasury Secretary
-41.04 | TIME | Sunday, August 18; 41.1~Morning~Banned; softened~Afternoon~Ban softened | | |
-44.12 | B080 | .67,.55*1.4>.67,.5*1.9 | | | alive::yBv:STILL ALIVE
-45.94 | B082 | w*1.0 | warren_mid@.42*800~1060 | | Congress::w^:In front of Congress
-49.14 | B082 | .6,.4*1.5 | warren_mid@.5*1350~1420 | | make::w^:No excuses & apologized::yBv:HE APOLOGIZED
-52.64 | B082 | w*1.1>.75,.6*1.6 | | | explained::w^:What he told his staff
-lose | DOC | TO EVERYONE AT SALOMON; money~Lose money:; understanding~I will be understanding | | |
-58.6 | CARD | ; shred~Lose a shred of reputation:; ruthless~I will be ruthless~r | | |
-63.16 | TAG | Salomon pays; 290~$290 million~and survives | | |
-67.96 | GROW | Ten months of misery; 68.1~1 | | | salary::yBv:SALARY: $1
+0 | B078 | w*1.15>w*1.0 | | dust | 0.3::yB^:1991
+2.0 | B078 | w*1.0 | warren_mid@.5*860~1060 | | 2.2::w^:His good name... & 3.1::rBv:ON TRIAL
+4.2 | B077 | w*1.0>w*1.12 | | flash | 5.8::yB^:SALOMON BROTHERS
+7.0 | B077 | .5,.8*1.6>.5,.25*1.5 | | | 7.6::wv:A giant of Wall Street
+10.0 | B079 | w*1.0>w*1.15 | | dust | 10.4::w^:Then it came out...
+12.4 | B079 | .8,.45*1.4>.88,.42*2.2 | | shake | 12.7::rBv:FALSE BIDS
+14.2 | B079 | .5,.75*1.4>.55,.8*2.0 | | | 14.4::w^:U.S. government bonds
+16.6 | B080 | w*1.0>w*1.15 | | | 17.0::w^:The bosses knew, for months
+18.7 | B080 | .67,.55*1.6>.67,.55*2.2 | | | 18.9::rBv:AND SAID NOTHING
+20.5 | B081 | .85,.4*1.6>w*1.0 | | flash | 20.8::yB^:SUNDAY, AUGUST 18
+22.8 | B079 | .2,.6*1.4>.2,.65*1.9 | | shake | 23.6::k:BANNED
+25.9 | B078 | w*1.0 | warren_mid@.5*860~1060 | | 26.9::y^:THE NEW CHAIRMAN
+28.6 | B081 | w*1.0>.3,.5*1.3 | | | 29.6::rB^:DEAD WITHIN HOURS?
+32.0 | B081 | .3,.5*1.5>.85,.6*1.6 | | shake | 33.0::wv:Then the others could fall too
+36.1 | B080 | .67,.5*2.4>.67,.5*1.6 | | shake | 36.4::yBv:ONE PHONE CALL
+38.0 | B080 | w*1.0 | warren_mid@.3*880~1060 | | 38.2::w>:He pleads with\nNicholas Brady & 39.9::y>+:Treasury Secretary
+41.2 | B080 | w*1.15>w*1.0 | | | 42.6::w^:By that afternoon, the ban is softened
+44.1 | B077 | .5,.4*1.5>w*1.0 | | burst | 44.7::yBv:STILL ALIVE
+45.9 | B082 | w*1.0>w*1.15 | | cameras | 47.4::w^:In front of Congress
+49.1 | B082 | w*1.0 | warren_mid@.42*800~1060 | cameras | 49.3::w^:No excuses
+51.0 | B082 | .6,.4*1.5 | warren_mid@.5*1350~1420 | | 51.1::yBv:HE APOLOGIZED
+52.6 | B082 | .15,.45*1.4>.75,.6*1.5 | | cameras | 53.2::w^:What he told his staff:
+54.6 | B078 | w*1.0 | warren_mid@.3*860~1060 | | 54.8::w>:Lose money: & 57.2::y>+:I will be\nunderstanding
+58.7 | B078 | w*1.2>w*1.0 | | dark | 59.0::w^:Lose a shred of reputation...
+60.9 | B078 | .5,.4*1.6 | warren_mid@.5*1500~1450 | | 61.7::rBv:RUTHLESS
+63.3 | B077 | w*1.0>.5,.5*1.4 | | bills | 64.0::yBv:$290 MILLION
+65.6 | B077 | .5,.8*1.7>w*1.0 | | | 65.8::w^:...and Salomon survives
+68.1 | B078 | w*1.0 | warren_mid@.5*860~1060 | dust | 69.0::w^:Ten months of misery & 70.4::yBv:SALARY: $1
 == 11
-0 | TIME | Seventeen years later; 0.4~1991~Reputation saved; worth~2008~Worth billions | | |
-5.0 | B083 | w*1.0>w*1.12 | | | 2008::yB^:SEPTEMBER 2008 & collapses::rBv:LEHMAN COLLAPSES
-8.82 | B084 | w*1.0>w*1.12 | | | trusting::w^:Nobody trusts anybody & stops::rBv:MONEY STOPS MOVING
-13.08 | NEWS | THE DAILY PANIC; 13.2~EVEN GOLDMAN\nWOBBLES~~bank | | |
-17.46 | MAP | usa; 17.5~pin~New_York~Wall Street~l; call~route~New_York~Omaha~.9; Nebraska~pin~Omaha~A man in Nebraska~l | | |
-20.48 | B086 | w*1.0 | warren_old@.62*860~1060< | | relaxed::w^:Very, very relaxed
-25.24 | B086 | .65,.5*1.5 | warren_old@.5*1450~1400 | | 25.3::s0:Lloyd, I'm about\nto take my grandson\nto Dairy Queen. & 29.6::s0:You worry enough\nfor the both of us.
-31.66 | B086 | .1,.4*1.5>.1,.3*2.0 | | | wait::yBv:FIRST, ICE CREAM
-34.5 | B085 | w*1.0 | banker@.27*880~1060 warren_old@.73*880~1060< | | 34.6::s0:We need five\nbillion dollars. & 36.8::s0:And we need\nyour name.
-38.68 | B085 | .8,.45*1.6 | warren_old@.55*1450~1400< | | 38.7::s0:Ten percent\na year. & 40.6::s0:Plus the right to buy\nyour shares cheap.
-42.96 | B085 | .5,.45*1.5 | banker@.25*1250~1250 warren_old@.75*1250~1250< | | 43.0::s0:That's expensive. & 44.75::s1:So is panic.
-46.14 | DOC | THE DEAL; 46.2~$5 billion for Goldman Sachs; 47.0~!YES | | |
-47.84 | NEWS | EVENING EDITION; 47.9~BUFFETT\nIS BUYING~~coins | | |
-50.96 | B087 | w*1.0>w*1.15 | | | maybe::yBv:MAYBE IT ISN'T THE END
-55.18 | CASH | It wasn't charity; three~$3 BILLION+~7~profit from Goldman | | |
-60.44 | B088 | w*1.0>.5,.4*1.3 | | | idea::w^:Another idea... & bathtub::yBv:IN THE BATHTUB
-64.82 | BARS | Bank of America; five~Invested~$5 billion~.4~0; twelve~Made~$12 billion~.96~3 | | |
-70.8 | B089 | w*1.0>w*1.1 | | | rule::w^:The same old rule
-73.72 | DIAL | FEAR/GREED; 73.9~.06~Others greedy? Be fearful.; and~.94~Others fearful? Be greedy. | | |
-77.98 | B089 | .5,.6*1.2>.5,.5*1.7 | | | Everybody::w^:Everybody knows it & nobody::yBv:ALMOST NOBODY DOES IT
+0 | B080 | w*1.0>.67,.55*1.4 | | dust | 0.3::yB^:17 YEARS LATER
+2.3 | B080 | .67,.55*1.5>.67,.52*2.2 | | | 2.5::w^:That reputation is worth & 4.0::yBv:BILLIONS
+5.2 | B083 | w*1.15>w*1.0 | | flash | 5.4::yB^:SEPTEMBER 2008
+7.0 | B083 | .5,.4*1.4>.5,.5*1.8 | | shake | 7.4::rBv:LEHMAN COLLAPSES
+9.0 | B084 | w*1.0>w*1.12 | | | 9.3::w^:Banks stop trusting each other
+11.0 | B084 | .5,.5*1.3>.5,.4*1.9 | | dark | 11.8::rBv:MONEY STOPS MOVING
+13.5 | B085 | w*1.0>w*1.1 | | dust | 13.9::yB^:GOLDMAN SACHS
+15.2 | B085 | w*1.0 | banker@.5*860~1060 | | 16.3::rBv:WOBBLING
+17.6 | B085 | .33,.45*1.6>.62,.45*2.0 | | shake | 17.8::w^:Who do they call?
+18.9 | MAP | usa; 18.95~route~New_York~Omaha~.7; 19.5~pin~Omaha~A man in Nebraska~l | | |
+20.9 | B086 | w*1.0 | warren_old@.7*860~1060< | | 21.5::w<:Goldman's boss\nremembers: & 24.2::y<+:very relaxed
+25.4 | B086 | .65,.5*1.5 | warren_old@.5*1450~1400 | | 25.5::s0:Lloyd, I'm about\nto take my grandson\nto Dairy Queen.
+29.8 | B086 | w*1.0 | warren_old@.62*860~1060< | | 29.8::s0:You worry enough\nfor the both of us.
+32.0 | B086 | .1,.4*1.4>.1,.3*2.2 | | | 32.3::w^:So the financial system waited & 33.9::yBv:FOR ICE CREAM
+34.9 | B085 | .27,.5*1.5 | banker@.5*1450~1400 | | 35.0::s0:We need five\nbillion dollars.
+37.1 | B085 | w*1.0 | banker@.27*880~1060 warren_old@.73*880~1060< | | 37.2::s0:And we need\nyour name.
+39.1 | B085 | .8,.45*1.6 | warren_old@.55*1450~1400< | | 39.1::s0:Ten percent\na year. & 41.0::s0:Plus the right to buy\nyour shares cheap.
+43.4 | B085 | .27,.5*1.5 | banker@.5*1450~1400 | | 43.4::s0:That's expensive.
+45.0 | B085 | w*1.0 | banker@.27*880~1060 warren_old@.73*880~1060< | | 45.1::s1:So is panic.
+46.6 | B085 | .5,.5*1.6>w*1.0 | | shake | 47.0::k:YES
+48.3 | B084 | w*1.2>w*1.0 | | cameras | 48.5::w^:The evening news & 49.8::yBv:BUFFETT IS BUYING
+51.4 | B087 | w*1.0>w*1.15 | | | 51.7::w^:If Buffett is buying...
+53.8 | B087 | .5,.5*1.7>.5,.5*1.2 | | burst | 54.0::yBv:MAYBE IT ISN'T THE END
+55.6 | B087 | .5,.75*1.4>.5,.5*1.6 | | | 55.8::w^:It wasn't charity
+57.3 | B087 | w*1.0>.5,.5*1.4 | | bills | 58.6::yBv:$3 BILLION+ PROFIT
+60.9 | B088 | w*1.0>w*1.1 | | | 61.0::w^:Three years later
+62.4 | B088 | .5,.25*1.4>.5,.22*2.2 | | burst | 62.6::yBv:ANOTHER IDEA
+63.9 | B088 | .55,.6*1.7>w*1.0 | | | 64.1::yBv:IN THE BATHTUB
+65.2 | B088 | .5,.5*1.2>.72,.4*2.0 | | bills | 65.4::yB^:$5 BILLION & 66.8::wv:to Bank of America
+68.1 | B111 | .3,.4*1.6>w*1.0 | | bills | 68.6::w^:It ends up making & 69.8::yBv:$12 BILLION
+71.3 | B089 | w*1.0>w*1.12 | | dust | 71.6::w^:The same rule, for years
+74.1 | DIAL | FEAR/GREED; 74.3~.06~Others greedy? Be fearful.; 76.3~.94~Others fearful? Be greedy. | | |
+78.4 | B089 | .5,.5*1.2>.12,.55*1.6 | | | 78.6::w^:Everybody knows it
+79.8 | B089 | .8,.45*1.4>.93,.42*2.2 | | | 80.2::yBv:ALMOST NOBODY DOES IT
 == 12
-0 | SPLIT | His money/His life; richest~L~Richest people alive~bills; math~R~Retired math teacher~book | | |
-5.74 | B090 | w*1.0>w*1.15 | | | drive::w^:A five-minute drive & McDonald's::yv:Breakfast at McDonald's
-10.12 | B091 | .8,.6*1.6>.83,.7*2.2 | | | exact::w^:The exact change
-13.26 | LINE | The stock market; 13.4~~0~.8; down~DOWN~.8~.25 | | |
-took | B091 | .25,.6*1.5>.25,.6*1.9 | | | sausage::w^:Two sausage patties
-17.94 | B091 | .58,.6*1.4>.6,.6*1.8 | | | bacon::w^:Feeling rich? Bacon! & 3::yBv:$3.17
-23.7 | B092 | w*1.0>.57,.75*1.7 | | | thrifty::yB^:"THRIFTY"
-27.44 | PANEL | teal; Coke~cola~.5~.52~270 | | | breakfast::w^:Coke, at breakfast
-28.92 | B093 | w*1.0>w*1.12 | | | computer::w^:No computer & reading::yBv:JUST READING
-33.54 | B093 | w*1.0 | visitor@.27*860~1060 warren_old@.73*860~1060< | | 33.6::s0:So what do you\nactually do all day? & 36.1::s1:I read. & 36.9::s0:And then? & think::s1:I think about\nwhat I read.
-39.72 | B093 | .5,.45*1.5 | visitor@.25*1250~1250 warren_old@.75*1250~1250< | | 39.8::s0:And then you\nbuy something? & 41.55::s1:Usually not.
-42.74 | CARD | ; private~His private life; less~was less ordinary~y | | |
-45.46 | B094 | w*1.0 | susan@.5*860~1060 | | 1977::yB^:1977
-San | MAP | usa; San~pin~Omaha~Omaha; San~route~Omaha~San_Francisco~.9; Francisco~pin~San_Francisco~San Francisco | | |
-50.32 | B094 | .4,.5*1.1>.22,.7*1.6 | | | divorced::w^:They never divorced
-53.06 | B095 | w*1.0 | susan@.25*850~1060 astrid@.72*850~1060< | | Astrid::y^:ASTRID
-58.3 | B095 | w*1.0 | susan@.2*820~1060 warren_old@.5*820~1060 astrid@.8*820~1060< | | Christmas::w^:Christmas cards from all three
-62.9 | CAL | On his birthday; 63.0~AUGUST~30~2006 | | |
-short | PANEL | wine; short~heart~.5~.5~230 | | | ceremony::w^:A short ceremony
+0 | B026 | w*1.0 | warren_old@.3*820~1050 | | 0.9::w^:One of the richest people alive
+3.2 | B092 | w*1.0>w*1.12 | | | 4.1::wv:...lives like a retired math teacher
+5.7 | B092 | .5,.5*1.4>.75,.3*1.5 | | speed | 5.9::w^:Every morning & 7.2::yv:Five minutes to work
+8.4 | B090 | w*1.0>.85,.45*1.4 | | | 8.9::yBv:McDONALD'S
+10.1 | B091 | w*1.0>.82,.65*1.4 | | | 10.4::w^:His wife leaves money in the car
+11.9 | B091 | .8,.6*1.8>.83,.7*2.6 | | | 12.0::yBv:EXACT CHANGE
+13.3 | B091 | .25,.5*1.3>.28,.55*1.7 | | dark | 13.5::w^:Bad day on the market?
+15.0 | B091 | .28,.57*1.9>.28,.57*2.5 | | | 16.0::yBv:TWO SAUSAGE PATTIES
+17.9 | B091 | .55,.6*1.4>.57,.6*1.8 | | | 18.2::w^:Feeling rich?
+19.5 | B091 | .57,.6*2.0>.57,.62*2.6 | | burst | 20.0::yBv:WITH BACON!
+21.1 | B091 | w*1.2>w*1.0 | | | 21.7::yB^:$3.17
+23.7 | B092 | w*1.0>.57,.75*1.4 | | | 23.9::w^:His license plate?
+25.4 | B092 | .57,.75*2.0>.57,.75*3.0 | | | 25.9::yB^:"THRIFTY"
+27.4 | B091 | .7,.35*1.5>.7,.3*2.1 | | | 27.7::w^:Coke, at breakfast
+28.9 | B093 | w*1.0>.45,.4*1.4 | | dust | 29.3::w^:No computer
+31.4 | B093 | .05,.6*1.5>.4,.38*2.0 | | dust | 31.8::yBv:JUST READING
+33.5 | B093 | w*1.0 | visitor@.27*860~1060 warren_old@.73*860~1060< | | 33.6::s0:So what do you\nactually do all day?
+36.0 | B093 | .73,.5*1.5 | warren_old@.5*1450~1400< | | 36.1::s0:I read.
+36.95 | B093 | w*1.0 | visitor@.27*860~1060 warren_old@.73*860~1060< | | 36.95::s0:And then? & 37.6::s1:I think about\nwhat I read.
+39.7 | B093 | .27,.5*1.5 | visitor@.5*1450~1400 | | 39.8::s0:And then you\nbuy something?
+41.45 | B093 | .73,.5*1.5 | warren_old@.5*1450~1400< | | 41.55::s0:Usually not.
+42.7 | B094 | w*1.15>w*1.0 | | | 42.9::w^:His private life & 44.1::yv:was less ordinary
+45.5 | B094 | w*1.0 | susan@.5*860~1060 | | 45.9::yB^:1977
+47.1 | B094 | .75,.2*1.6>w*1.0 | | | 47.6::w^:San Francisco... & 49.0::yv:to become a singer
+50.3 | B094 | .4,.5*1.1>.22,.7*1.8 | | | 50.5::w^:They never divorced & 51.5::wv:They stayed close
+53.1 | B095 | w*1.0 | susan@.25*850~1060 astrid@.72*850~1060< | | 53.3::w^:Susan introduces a friend
+55.2 | B095 | .5,.5*1.5 | astrid@.5*1400~1360 | | 55.4::yBv:ASTRID
+58.3 | B095 | w*1.0 | susan@.2*820~1060 warren_old@.5*820~1060 astrid@.8*820~1060< | | 58.8::w^:The three of them
+60.9 | B095 | .85,.75*1.5>.85,.82*2.3 | | | 61.2::yBv:ONE CHRISTMAS CARD
+62.9 | B095 | w*1.0>.5,.5*1.3 | | dust | 63.1::w^:Two years after Susan died
+65.0 | B055 | w*1.0 | warren_old@.35*860~1060 astrid@.65*860~1060< | confetti | 65.6::yBv:MARRIED & 66.9::w^:on his birthday
+68.2 | B055 | .8,.4*1.3>.85,.6*1.7 | | confetti | 68.4::w^:A short ceremony
 == 13
-0 | LIST | So what was the secret?; formula~A formula~n; crystal~A crystal ball~n | | |
-5.16 | LINE | Warren's fortune over his life; 5.3~~0~.01; 30~Age 30:\na millionaire~.31~.03; 50~Age 50: rich,\nbut unknown~.54~.07~-40~-190; 15.5~~.68~.13; 16.0~~.8~.27; 16.5~~.9~.52; 17.0~Age 95~1~.95 | | |
-17.62 | PIE | His whole fortune; 99~After age 50: 99%~.99~0; birthday~Before: 1%~.01~2 | | |
-21.74 | GROW | Compounding; 21.9~1; 23.5~3; 25.2~12; 26.3~40 | | |
-27.24 | B096 | w*1.0>w*1.1 | | | snowball::yB^:A SNOWBALL
-29.9 | B096 | .2,.25*1.6>.1,.15*2.4 | | | tiny::wv:Tiny and boring
-32.72 | B096 | .2,.3*1.4>.7,.6*1.3 | | | very::yB^:A VERY LONG HILL
-36.88 | B097 | w*1.0>w*1.15 | | snow | 11::w^:Started at 11 & 95::yBv:STILL ROLLING AT 95
-40.76 | B098 | w*1.0>.7,.65*1.3 | | | 2007::yB^:2007 & beats::wv:Patience beats cleverness
-45.4 | SPLIT | Simple fund/Hedge funds; 500~L~500 companies~office; would~R~Expensive experts~person | | |
-over | TIME | The bet: ten years; over~2008~Start; 10~2017~Finish | | |
-54.74 | DOC | WHO ACCEPTS THE BET?; accepted~One single firm; 57.2~!NOT EVEN CLOSE | | |
-58.22 | B099 | w*1.0>.88,.6*1.6 | | | won::yB^:BORING WINS
-more | B100 | w*1.0>w*1.12 | | | 2::yB^:$2 MILLION+ & girls::wv:For a girls' charity
-63.76 | B102 | w*1.0>w*1.1 | | | mind::w^:He could change his mind
-65.9 | B102 | .3,.55*1.4>.27,.55*1.8 | | | technology::w^:Technology? No, thanks & understand::wv:He didn't understand it
-71.64 | PANEL | ; Berkshire~phone~.5~.5~230 | | | 2016::yB^:2016 & Apple::yBv:APPLE
-75.44 | B102 | .7,.55*1.4>.72,.5*1.8 | | | gadget::w^:Not a gadget & give::yv:Something nobody gives up
-80.9 | B101 | w*1.0>w*1.2 | | | chocolate::w^:Chocolate all over again
-83.14 | CASH | Berkshire's most profitable stock; 100~$100 BILLION+~9 | | |
+0 | B096 | w*1.15>w*1.0 | | snow | 0.9::yB^:THE REAL SECRET?
+2.3 | B117 | .5,.6*1.4>.45,.65*1.9 | | dust | 2.4::rBv:NOT A FORMULA
+3.6 | B076 | .85,.15*1.8>.86,.13*2.8 | | | 3.8::rBv:NO CRYSTAL BALL
+5.2 | LINE | Warren's fortune over his life; 5.3~~0~.01; 30~Age 30:\na millionaire~.31~.03; 50~Age 50: rich,\nbut unknown~.54~.07~-40~-190; 15.5~~.68~.13; 16.0~~.8~.27; 16.5~~.9~.52; 17.0~Age 95~1~.95 | | |
+17.62 | B097 | .5,.4*1.3>w*1.0 | | bills | 17.8::yB^:99% & 19.7::wv:after his 50th birthday
+21.7 | B097 | .5,.4*1.2>.5,.4*1.8 | | shake,snow | 22.2::yBv:COMPOUNDING
+23.4 | B111 | .3,.35*1.5>.4,.35*1.2 | | bills | 23.7::w^:Your money earns money...
+25.0 | B111 | .55,.3*1.3>w*1.0 | | bills | 25.6::yv:...and that money earns money
+27.2 | B096 | w*1.0>w*1.1 | | snow | 27.5::yB^:A SNOWBALL
+29.9 | B096 | .2,.25*1.6>.1,.15*2.6 | | snow | 30.7::wv:Tiny and boring
+32.7 | B096 | .1,.2*1.8>.35,.4*1.6 | | snow | 32.9::w^:The trick isn't the snow
+34.5 | B096 | .25,.35*1.7>w*1.0 | | speed | 35.2::yBv:A VERY LONG HILL
+36.9 | B097 | w*1.0 | warren_boy@.2*760~1050 | snow | 37.6::yB^:STARTED AT 11
+38.4 | B097 | w*1.0>w*1.2 | | snow,shake | 39.2::yBv:STILL ROLLING AT 95
+40.8 | B098 | w*1.0>w*1.1 | | dust | 41.0::yB^:2007
+42.6 | B098 | .7,.7*1.4>.72,.68*1.9 | | | 43.2::yBv:PATIENCE WINS?
+45.4 | B099 | .85,.6*1.5>.88,.62*2.2 | | | 46.6::w^:One simple fund...
+48.2 | B099 | .88,.62*2.0>.8,.5*1.3 | | dust | 48.6::yBv:500 COMPANIES
+50.9 | B099 | .4,.5*1.2>.25,.5*1.7 | | | 51.2::w^:...against expensive hedge funds & 53.3::yBv:10 YEARS
+54.7 | B098 | .3,.5*1.3>.5,.45*1.6 | | speed | 54.9::w^:One firm accepts the bet
+56.4 | B098 | .72,.68*1.8>w*1.0 | | confetti | 56.6::yBv:NOT EVEN CLOSE
+58.2 | B099 | w*1.0>.88,.6*1.6 | | burst | 58.5::yB^:BORING WINS
+59.9 | B100 | w*1.0>w*1.12 | | confetti | 60.6::yB^:$2 MILLION+ & 62.0::wv:for girls in Omaha
+63.8 | B102 | w*1.0>w*1.1 | | dust | 64.3::w^:Even he could change his mind
+65.9 | B102 | .3,.55*1.4>.27,.55*1.9 | | | 67.2::rBv:NO TECHNOLOGY
+69.4 | B093 | w*1.0 | warren_old@.5*860~1060 | | 69.6::w^:I don't understand it
+71.6 | B101 | .55,.45*1.5>.55,.4*2.2 | | | 71.8::yB^:2016 & 74.1::yBv:APPLE
+75.4 | B102 | .3,.55*1.6>.7,.55*1.6 | | | 75.7::w^:He didn't see a gadget
+77.1 | B102 | .7,.55*1.4>.72,.52*2.0 | | burst | 77.5::w^:He saw something & 78.9::yv:people never give up
+80.9 | B101 | w*1.0>w*1.15 | | dust | 81.2::yBv:CHOCOLATE, AGAIN
+83.1 | B101 | .4,.5*1.4>.55,.42*1.7 | | | 83.6::w^:Berkshire's most profitable stock
+86.2 | B101 | .55,.4*1.8>w*1.0 | | bills,burst | 87.2::yB^:$100 BILLION+
 == 14
-0 | B103 | w*1.0>.25,.5*1.25 | | | November::w^:November 2023 & 100th::wv:Charlie Munger, 99
-6.2 | B103 | .7,.5*1.2>.79,.5*1.5 | | | changed::w^:Something had changed
-9.78 | TAG | Everything on sale; 9.9~$$; high~$$$$$~too high | | |
-12.4 | B105 | w*1.0>w*1.1 | | | sold::w^:He sold... & waited::yv:...and he waited
-14.9 | PIE | The Apple shares; sold~Sold: most of them~.7~2; shares~Kept~.3~0 | | |
-17.2 | CASH | Berkshire's pile of cash; 100~$100B~3; 200~$200B~6; 300~$300B~9 | | |
-22.18 | B104 | w*1.0>w*1.2 | | | biggest::yB^:ONE OF THE BIGGEST EVER
-26.6 | B104 | .47,.7*1.5>.47,.7*2.2 | | | spend::w^:When will you spend it? & 31.3::yBv:WHEN THE PRICE IS RIGHT
-then | CAL | Omaha, Nebraska; May~MAY~3~2025 | | |
-36.44 | B106 | w*1.0>w*1.15 | | cameras | thousands::wv:Tens of thousands of people
-hear | CLOCK | Questions and answers*5; hours~FOR HOURS; year~EVERY YEAR | | |
-42.88 | B106 | w*1.0 | warren_old@.33*820~1050 successor@.67*820~1050< | | Greg::y^:GREG ABEL TAKES OVER
-47.54 | B106 | .6,.5*1.5 | successor@.5*1450~1400< | | nobody::yBv:NOBODY TOLD HIM
-51.58 | B107 | .5,.4*1.2 | shareholder_woman@.28*1200~1220 shareholder_man@.73*1200~1240< | | 51.6::s0:Did he just quit? & 52.5::s1:He's ninety-four. & 54.4::s1:I think it's\ncalled retiring. & 56.5::s0:I thought he'd at\nleast finish his Coke.
-58.74 | B107 | .5,.3*1.6>.5,.3*2.0 | | confetti,cameras | stood::yBv:EVERYBODY STANDS
-61.78 | B108 | w*1.0>.55,.7*1.4 | | dust | 60::w^:After 60 years in charge & keys::yBv:THE KEYS
-66.74 | TIME | The handover; 66.9~End of 2025~Greg: chief executive; Howard~September 2026~Howard: chairman | | |
-72.56 | CAL | Peacefully, at ninety-six; 72.6~DECEMBER~1~2026 | | |
-77.54 | LINE | $10,000 in Berkshire; 10~1964: $10,000~0~.02; nothing~Do nothing...~.5~.05~40~-150; 82.4~~.7~.14; 83.1~~.83~.32; 83.8~~.92~.58; 84.6~$700 MILLION~1~.9 | | |
+0 | B103 | w*1.0>w*1.1 | | dust | 0.4::w^:November 2023
+2.0 | B103 | .25,.5*1.2>.25,.55*1.8 | | dust | 2.4::yBv:CHARLIE MUNGER
+6.2 | B103 | w*1.0 | warren_old@.74*760~1010< | | 6.4::w^:Warren keeps working
+8.1 | B103 | .75,.5*1.6>.25,.5*1.4 | | dust | 8.6::wv:But something had changed
+9.8 | B090 | .85,.45*1.6>w*1.0 | | | 10.3::rBv:PRICES TOO HIGH
+12.4 | B105 | w*1.0>w*1.12 | | | 12.7::w^:So he sold... & 13.7::yBv:AND WAITED
+14.9 | B101 | .55,.42*1.3>.55,.4*2.0 | | shake | 15.8::k:SOLD
+17.2 | B104 | w*1.15>w*1.0 | | bills | 18.5::yB^:$100 BILLION
+19.8 | B104 | .15,.5*1.4>.85,.5*1.4 | | bills | 19.9::yB^:$200 BILLION
+20.9 | B104 | .5,.4*1.3>.5,.35*1.8 | | bills,shake | 21.0::yB^:$300 BILLION
+22.2 | B104 | w*1.0>w*1.2 | | dust | 23.0::w^:One of the biggest piles of cash & 24.4::yv:any company ever held
+26.6 | B104 | w*1.0 | visitor@.3*820~1060 warren_old@.7*820~1060< | | 26.9::w^:When will you spend it?
+29.0 | B105 | .85,.4*1.4>.88,.7*1.8 | | | 30.0::w^:Always the same answer: & 31.3::yBv:WHEN THE PRICE IS RIGHT
+33.2 | B106 | w*1.15>w*1.0 | | flash | 33.5::yB^:MAY 3, 2025 & 35.3::wv:Omaha
+36.4 | B107 | w*1.0>.5,.6*1.3 | | cameras | 37.0::w^:Tens of thousands of people
+39.4 | B106 | w*1.0 | warren_old@.4*820~1050 | cameras | 39.8::w^:Questions, for hours & 41.1::yv:every single year
+42.9 | B106 | .5,.45*1.5 | warren_old@.5*1350~1330 | | 43.3::wv:In the last few minutes...
+45.0 | B106 | w*1.0 | warren_old@.33*820~1050 successor@.67*820~1050< | cameras | 45.6::yB^:GREG ABEL TAKES OVER
+47.5 | B106 | .65,.45*1.5 | successor@.7*1450~1400< | | 48.0::w<:Right next\nto him... & 50.3::rBv:NOBODY TOLD HIM
+51.6 | B107 | .5,.4*1.2 | shareholder_woman@.28*1200~1220 shareholder_man@.73*1200~1240< | | 51.6::s0:Did he just quit?
+52.4 | B107 | .7,.4*1.5 | shareholder_man@.5*1500~1450< | | 52.5::s0:He's ninety-four. & 54.4::s0:I think it's\ncalled retiring.
+56.4 | B107 | .5,.4*1.2 | shareholder_woman@.28*1200~1220 shareholder_man@.73*1200~1240< | | 56.5::s0:I thought he'd at\nleast finish his Coke.
+58.7 | B107 | .5,.3*1.7>w*1.0 | | confetti,cameras | 59.0::yBv:EVERYBODY STANDS
+61.8 | B108 | w*1.0>w*1.12 | | dust | 63.2::w^:After 60 years in charge
+65.0 | B108 | .55,.7*1.4>.55,.72*2.2 | | dust | 65.3::yBv:THE KEYS
+66.7 | B108 | .7,.3*1.3>.7,.3*1.7 | | | 67.1::w^:September 2026 & 69.0::yv:The chairman's seat goes to
+70.3 | B108 | .2,.4*1.8>w*1.0 | | dust | 70.6::yBv:HIS SON, HOWARD
+72.6 | B026 | w*1.0>.6,.35*1.3 | | dust | 72.9::w^:December 1, 2026
+74.8 | B120 | w*1.15>w*1.0 | | dust | 75.1::w^:He dies peacefully, at 96
+77.5 | LINE | $10,000 in Berkshire; 77.6~1964: $10,000~0~.02; nothing~Do nothing...~.5~.05~40~-150; 82.4~~.7~.14; 83.1~~.83~.32; 83.8~~.92~.58; 84.6~$700 MILLION~1~.9 | | |
 == 15
-0 | B111 | w*1.0>w*1.1 | | | promised::w^:He had made a promise & everything::yBv:GIVE IT ALL AWAY
-4.44 | DOC | THE GIVING PLEDGE; 4.6~Warren Buffett; billionaires~+ other billionaires; promise~!PROMISED | | |
-9.58 | FLOW | Tens of billions*row; Tens~Berkshire shares~bond; Gates~Gates Foundation~heart | | |
-until | B111 | .3,.4*1.3>.7,.3*1.5 | | | stopped::w^:Then he stopped & children::wv:Next: his children's foundations
-18.82 | B109 | w*1.0>w*1.15 | | snow | 11th::yB^:DECEMBER 11 & Omaha::wv:The will is filed
-22.84 | B110 | w*1.0>.3,.7*1.5 | | | 150::yB^:$150+ BILLION & charity::yBv:TO CHARITY
-28.71 | LIST | His three children must...; give~Give it all away~y; eight~Within about 8 years~y; keep~Keep it~n | | |
-34.46 | BARS | What the family gets; 20~Each child~$20 million~.2~0; 100~Astrid + house~$100 million~.95~4 | | |
-39.48 | B110 | w*1.0 | lawyer@.28*860~1060 office_assistant@.72*860~1060< | | 39.5::s0:And this next part\nconcerns the office staff. & 42.35::s1:The office staff? & 43.4::s0:All of you.
-44.42 | B112 | w*1.0 | office_assistant@.58*860~1060 | | Debbie::w<:Debbie Bosanek & 3::y<+:$3 MILLION
-48.88 | B112 | w*1.1>.8,.7*1.6 | | | finance::w^:The finance chief & 2::yBv:$2 MILLION
-51.56 | B113 | w*1.0>w*1.15 | | | six::w^:Six months at headquarters? & 100::yBv:$100,000 OR MORE
-58.4 | PANEL | ; fund~people~.3~.52~190; emergency~heart~.7~.52~170 | | | 20::w^:20+ relatives and old friends & medical::wv:For medical emergencies
-65.28 | LIST | Greg Abel; job~The biggest job~y; nothing~Money in the will~n | | |
-70.32 | B114 | w*1.0>w*1.1 | | | impressed::w^:Not everybody was impressed
-72.56 | B114 | .5,.4*1.2>.5,.4*1.5 | | | David::w^:David Sacks, on his podcast: & enough::rv:$20 million isn't enough
-80.02 | POST | Elon Musk; Yeah~Yeah. | | |
-84.52 | B115 | w*1.0>w*1.1 | | | 40::w^:Warren's answer, 40 years earlier
-88.1 | SPLIT | Enough money to.../Not so much to...; anything~L~Do anything~hill; nothing~R~Do nothing~cola | | |
+0 | B111 | w*1.0>w*1.1 | | | 0.2::w^:Twenty years earlier, a promise: & 2.7::yBv:GIVE IT ALL AWAY
+4.4 | B064 | w*1.0 | warren_old@.5*860~1060 | | 5.3::yB^:THE GIVING PLEDGE & 6.8::wv:He talks other billionaires into it
+9.6 | B111 | .35,.35*1.5>.65,.3*1.5 | | bills | 9.9::yB^:TENS OF BILLIONS & 11.3::wv:to the Gates Foundation
+12.6 | B111 | .65,.3*1.7>w*1.0 | | dark | 14.6::rBv:THEN HE STOPS
+15.7 | B111 | .5,.65*1.4>.75,.6*1.8 | | bills | 16.2::w^:Now: his children's foundations
+18.8 | B109 | w*1.0>w*1.12 | | snow | 19.4::yB^:DECEMBER 11 & 21.0::wv:The will is filed in Omaha
+22.8 | B110 | w*1.0>.3,.7*1.5 | | dust | 24.7::yB^:$150+ BILLION
+26.6 | B110 | .3,.7*1.7>.3,.72*2.6 | | burst | 26.8::yBv:TO CHARITY
+28.7 | B110 | w*1.0 | lawyer@.7*860~1060< | | 29.0::w<:His children must\ngive it all away & 31.2::y<+:in about 8 years
+32.8 | B110 | .3,.7*1.6>.3,.72*2.2 | | shake | 32.9::rBv:THEY CAN'T KEEP IT
+34.5 | B115 | w*1.0>.25,.75*1.7 | | | 35.0::yB^:$20 MILLION & 35.4::wv:for each child
+36.7 | B095 | w*1.0 | astrid@.53*860~1060 | | 36.9::w<:Astrid: & 37.6::yB<+:$100M & 38.6::w>:...and the\nhouse
+39.5 | B110 | w*1.0 | lawyer@.28*860~1060 office_assistant@.72*860~1060< | | 39.5::s0:And this next part\nconcerns the office staff.
+42.3 | B110 | .72,.5*1.5 | office_assistant@.5*1450~1400< | | 42.35::s0:The office staff?
+43.35 | B110 | .28,.5*1.5 | lawyer@.5*1450~1400 | | 43.4::s0:All of you.
+44.4 | B112 | w*1.0 | office_assistant@.46*860~1060 | confetti | 44.8::w<:Debbie\nBosanek & 47.4::yB>:$3 MILLION
+48.9 | B112 | w*1.0>.8,.65*1.7 | | confetti | 49.2::w^:The finance chief & 50.4::yBv:$2 MILLION
+51.6 | B113 | w*1.0>w*1.15 | | | 52.3::w^:Everyone with six months at headquarters
+55.0 | B113 | .2,.7*1.5>.22,.75*2.2 | | burst | 56.1::yBv:$100,000+
+58.4 | B095 | w*1.1>w*1.0 | | dust | 58.7::w^:A fund for 20+ relatives & 60.8::wv:and old friends
+62.1 | B095 | .5,.6*1.3>.5,.65*1.8 | | | 62.5::yv:for medical emergencies
+65.3 | B106 | w*1.0 | successor@.5*840~1050 | | 65.6::w^:Greg Abel got the biggest job...
+68.5 | B106 | .5,.45*1.5 | successor@.5*1400~1360 | dark | 68.7::rBv:AND NOTHING ELSE
+70.3 | B114 | w*1.0>w*1.1 | | | 70.6::w^:Not everybody is impressed
+72.6 | B114 | .5,.4*1.2>.4,.4*1.6 | | | 73.2::w^:David Sacks, on his podcast:
+75.6 | B114 | .62,.35*1.7>w*1.0 | | shake | 75.9::yB^:$20 MILLION & 77.6::rBv:NOT ENOUGH?
+80.0 | POST | Elon Musk; Yeah~Yeah. | | |
+84.5 | B115 | w*1.0>w*1.1 | | dust | 85.2::w^:He had explained it 40 years before
+88.1 | B115 | .5,.4*1.2>.3,.3*1.6 | | | 88.6::w^:Leave them enough to & 90.8::yBv:DO ANYTHING
+92.0 | B115 | .25,.7*1.6>.27,.72*2.2 | | | 92.2::w^:...but not enough to & 93.6::rBv:DO NOTHING
 == 16
-0 | B116 | w*1.0>w*1.08 | | | whole::yB^:THE WHOLE JOURNEY
-boy | B116 | .16,.7*1.6>.14,.72*2.1 | | | crate::wv:A crate of Coke
-locked | B116 | .33,.45*1.7>.34,.45*2.2 | | | locked::wv:A locked door
-12 | PANEL | wine; 12~coins~.28~.5~170; 200~bills~.72~.5~190 | | | 12::w^:Twelve and a half cents & 200::yBv:$200 BILLION
-11.12 | FLOW | What changed him*row; chocolates~Chocolates~candy; better~A better investor~book; phone~The phone~phone; fire~Wall Street\non fire~bank | | |
-17.52 | CARD | ; saint~Not a saint; wizard~Not a wizard | | |
-20.28 | LIST | He...; early~Sold too early~n; temper~Lost his temper~n; shoe~Bought a shoe company~n | | |
-24.74 | B117 | w*1.0>.45,.65*1.4 | | | mistakes::w^:He wrote his mistakes down & kept::wv:He kept his word
-gave | B118 | .33,.6*1.5>w*1.0 | | | time::yB^:TIME
-30.34 | B118 | w*1.1>.7,.35*1.4 | | | tomorrow::w^:We could copy that tomorrow
-33.06 | B118 | w*1.0 | warren_old@.6*820~1050 | | investment::w<:The best investment? & yourself::y<+:YOURSELF
-37.18 | LIST | The whole method; trading~Trading account~n; secret~Secret tip~n; read~Read more~y; speak~Speak better~y; choose~Choose good people, and stay~y | | |
-44.8 | CARD | ; Hardly~Hardly anybody does it; simple~It's simple; slow~It's slow; nobody~Nobody wants to get rich slowly~y | | |
-51.14 | B119 | w*1.0>w*1.08 | | snow | still::w^:Still there
-54.58 | B119 | .6,.5*1.2>.6,.55*1.5 | | snow | 31::yB^:$31,500
-57.6 | B119 | .6,.6*1.5>w*1.0 | | snow | city::w^:He could have bought the city
-60.54 | B120 | w*1.2>w*1.0 | | dust | enough::yB^:ENOUGH
+0 | B116 | w*1.0>w*1.08 | | | 0.8::yB^:THE WHOLE JOURNEY
+2.2 | B116 | .16,.7*1.6>.14,.72*2.2 | | | 2.9::wv:A crate of Coke
+4.4 | B116 | .33,.45*1.7>.34,.45*2.4 | | | 4.6::wv:A locked door
+6.4 | B028 | .78,.6*1.4>.78,.65*2.0 | | | 6.6::w^:Twelve and a half cents
+8.2 | B104 | .15,.5*1.5>w*1.0 | | bills | 8.7::yBv:$200 BILLION
+11.1 | B116 | .55,.45*1.6>.55,.42*2.4 | | | 11.4::w^:A box of chocolates
+14.3 | B116 | .68,.35*1.8>.68,.32*2.6 | | shake | 15.1::w^:A phone that rang
+17.5 | B073 | w*1.0 | warren_old@.5*840~1060 | dust | 17.7::w^:Not a saint. & 18.7::wv:Not a wizard.
+20.3 | B034 | .65,.75*1.8>.65,.7*1.3 | | | 20.4::rBv:SOLD TOO EARLY
+21.6 | B060 | .5,.25*1.4>.5,.2*2.0 | | shake | 21.7::rBv:LOST HIS TEMPER
+23.0 | B074 | .3,.85*1.7>.3,.87*2.3 | | dust | 23.2::rBv:BOUGHT A SHOE COMPANY
+24.7 | B117 | w*1.0>.45,.65*1.5 | | | 25.3::w^:He wrote his mistakes down
+26.7 | B117 | .5,.5*1.4>w*1.0 | | dust | 26.9::yBv:HE KEPT HIS WORD
+28.1 | B118 | .33,.6*1.6>w*1.0 | | | 28.9::yB^:TIME
+30.3 | B118 | w*1.1>.7,.35*1.4 | | dust | 31.1::w^:We could copy that tomorrow
+33.1 | B118 | w*1.0 | warren_old@.6*820~1050 | | 33.9::w<:The best\ninvestment? & 35.6::yBv:YOURSELF
+37.2 | B102 | w*1.1>w*1.0 | | | 37.4::w^:No trading account & 38.5::wv:No secret tip
+39.8 | B032 | .4,.75*1.6>w*1.0 | | dust | 39.9::yBv:READ MORE
+40.9 | B051 | .5,.4*1.3>.5,.4*1.8 | | dust | 41.0::yBv:SPEAK BETTER
+42.2 | B064 | w*1.0 | warren_old@.27*860~1060 charlie@.73*860~1060< | | 42.3::w^:Choose good people & 43.3::yv:and stay with them
+44.8 | B098 | .72,.68*2.0>.7,.65*1.4 | | dust | 44.9::w^:Hardly anybody does it
+46.5 | B098 | .7,.65*1.3>w*1.0 | | | 46.7::w^:It's simple. It's slow. & 48.9::yBv:NOBODY WANTS SLOW
+51.1 | B119 | w*1.0>w*1.1 | | snow | 51.4::w^:Still there
+54.6 | B119 | .6,.5*1.2>.6,.55*1.6 | | snow | 55.4::yB^:$31,500
+57.6 | B119 | .6,.6*1.6>w*1.0 | | snow | 58.4::w^:He could have bought the whole city
+60.5 | B120 | w*1.0 | warren_old@.3*840~1060 | dust | 61.2::w^:He looked around... & 62.6::yBv:ENOUGH
+64.0 | B120 | w*1.0>.5,.6*1.35 | | dust | 64.2::w^:...and went back to his reading

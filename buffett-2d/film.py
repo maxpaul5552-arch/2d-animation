@@ -13,7 +13,7 @@ import cards
 cards.install()
 import textpack
 textpack.use(e)                             # drawn captions instead of the Windows font, when the font is missing
-VO = dict(enumerate((47.882449, 76.878367, 54.961633, 65.750204, 70.269388, 65.253878, 95.399184, 71.836735, 74.710204, 71.340408, 81.606531, 70.217143, 89.286531, 85.96898, 94.667755, 65.07102), 1))
+VO = dict(enumerate((47.882449, 76.878367, 54.961633, 65.750204, 70.269388, 65.253878, 95.399184, 71.836735, 74.710204, 71.601633, 82.02449, 70.217143, 89.286531, 85.96898, 94.667755, 65.07102), 1))
 DUR = {**VO, 16: VO[16] + 2.5}          # the last picture holds a little, then fades
 nrm = lambda s: re.sub(r"[^a-z0-9]", '', s.lower())
 SPECIAL = tuple(cards.KINDS)
