@@ -2,17 +2,19 @@
 import json, math, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, '..', 'henry-ford-3d'))
+sys.path.append(os.path.join(HERE, '..', 'henry-ford-3d'))      # last: that folder has a film.py too
 import cv2
 import numpy as np
 import engine as e
 from engine import W, H, SW, SH, FPS, YEL, CREAM, RED, INK
 os.chdir(HERE)
 from puppet import Puppet, over
-DUR = {1: 42.9975, 2: 48.6}          # the test stops after "Makes total sense."
-VOICE = {2: 47.25}
+import textpack
+textpack.use(e)                             # drawn captions instead of the Windows font, when the font is missing
+VO = dict(enumerate((42.9975, 81.632625, 55.562438, 61.309375, 80.848938, 60.760813, 96.130563, 75.807313, 76.2775, 83.800813, 112.195875, 59.088938, 44.930563, 100.519125, 51.800813, 72.124063), 1))
+DUR = {**VO, 16: VO[16] + 2.5}          # the last picture holds a little, then fades
 nrm = lambda s: re.sub(r"[^a-z0-9]", '', s.lower())
-SPECIAL = ('TEN', 'EARTH', 'FIN', 'NAME', 'MERGE')
+SPECIAL = ('TEN', 'EARTH', 'FIN', 'NAME', 'MERGE', 'PANEL', 'BARS')
 _pic, _pup = {}, {}
 
 
@@ -49,7 +51,9 @@ def load():
         t = when(f[0], last + .2)
         if t <= last:
             bad.append(f'line {ln}: starts before the shot above')
-        a, _, b = f[2].partition('>')
+        a, _, b = f[2].partition('>') if f[1] != 'BARS' else ('', '', '')
+        bars = [x.strip() for x in f[2].split(';')] if f[1] == 'BARS' else []
+        bars = bars and (bars[0], [(float(q[0]), q[1], q[2], float(q[3])) for q in (x.split(',') for x in bars[1:])])
         act = [(m[1], float(m[2]) * W, float(m[3]), float(m[4]), bool(m[5])) for m in re.finditer(r'(\w+)@([\d.]+)\*(\d+)~(\d+)(<?)', f[3])]
         if act and b:
             bad.append(f'line {ln}: the camera moves while characters move')
@@ -60,7 +64,7 @@ def load():
             w, _, r = c.partition('::')
             st, _, tx = r.partition(':')
             caps.append((when(w, t - .05), st, tx.replace('\\n', '\n')))
-        P[part].append(dict(t=t, img=f[1], a=a or 'w*1', b=b or a or 'w*1', act=act, fx=set(filter(None, (x.strip() for x in f[4].split(',')))), caps=caps, ln=ln))
+        P[part].append(dict(t=t, img=f[1], a=a or 'w*1', b=b or a or 'w*1', act=act, fx=set(filter(None, (x.strip() for x in f[4].split(',')))), caps=caps, ln=ln, bars=bars))
         last = t
     i = 0
     for n, S in P.items():
@@ -234,6 +238,16 @@ def merge(t, s):
     return im
 
 
+def panel(t, s):
+    return e.motes(e.panel(), t)
+
+
+def bars(t, s):
+    title, q = s['bars']
+    col = ((190, 196, 60), (80, 170, 250), (90, 90, 230))
+    return e.bars([(*x, col[i]) for i, x in enumerate(q)], t, title, s['t'], s['end'] - s['t'])
+
+
 def meteor(im, t, s, tr):
     hit = 6.06
     x1, y1 = (1040 - tr[0]) * tr[2], (180 - tr[1]) * tr[2]
@@ -293,7 +307,7 @@ def base(part, s, t):
     """Picture and characters, before captions."""
     u, dur = t - s['t'], s['end'] - s['t']
     if s['img'] in SPECIAL:
-        return dict(TEN=ten, EARTH=earth, FIN=finland, NAME=name, MERGE=merge)[s['img']](t, s), (0, 0, 1)
+        return dict(TEN=ten, EARTH=earth, FIN=finland, NAME=name, MERGE=merge, PANEL=panel, BARS=bars)[s['img']](t, s), (0, 0, 1)
     a, b = e.view(s['a'], ''), e.view(s['b'], '')
     k = u / dur
     k += .5 * (k * k * (3 - 2 * k) - k)
@@ -332,8 +346,10 @@ def frame(part, S, t):
                 p, mw = [480 if '<' in st else 1470, 1080 - 50 - size * .62 * n if 'v' in st else 330], 860
             else:
                 p = [960, 1080 - 50 - size * .62 * n if 'v' in st else 50 + size * .62 * n]
+            if 'm' in st:
+                p = [960, 340]
             if '+' in st and pos:
-                p = [pos[0], pos[1] + (pos[2] + size) * .68 * (-1 if 'v' in st else 1)]
+                p = [pos[0], pos[1] + (pos[2] + size * n) * (.68 if pos[2] + n < 180 else .75) * (-1 if 'v' in st else 1)]
             pos = (*p, size * n)
         if t0 - .05 <= t:
             if sp:
@@ -354,8 +370,8 @@ def frame(part, S, t):
                 e.put(im, e.sprite(e.count(int(m[1]), int(m[2]), m[3], v, .9 if m[2] == '200' else .7), size, col), *p)
             else:
                 e.pop(im, tx, *p, size, col, v, mw)
-    if part == 2 and t > DUR[2] - .6:
-        im = np.uint8(im * max(0, (DUR[2] - t) / .6))
+    if part == 16 and t > DUR[16] - .8:
+        im = np.uint8(im * max(0, (DUR[16] - t) / .8))
     return im
 
 
@@ -380,13 +396,13 @@ def seg(job):
     return out
 
 
-def render(t0_=0, t1_=1e9, workers=6):
+def render(t0_=0, t1_=1e9, workers=6, only=0):
     jobs = []
     for part, t0, a, b in spans():
         for x in range(a, b, 150):
             jobs.append((part, t0, x, min(b, x + 150), len(jobs)))
     with ProcessPoolExecutor(workers) as ex:
-        list(ex.map(seg, [j for j in jobs if j[3] / FPS > t0_ and j[2] / FPS < t1_]))       # only the pieces that changed
+        list(ex.map(seg, [j for j in jobs if j[3] / FPS > t0_ and j[2] / FPS < t1_ and only in (0, j[0])]))       # only the pieces that changed
     fs = [f'out/seg_{j[4]:03d}.mp4' for j in jobs]
     open('out/list.txt', 'w').write(''.join(f"file '{os.path.basename(f)}'\n" for f in fs))
     print(len(fs), 'pieces', spans()[-1][3], 'frames')
@@ -414,7 +430,7 @@ def sound():
         fx[i:i + len(x)] += x * vol
 
     for n in DUR:
-        v = sfx.decode(f'audio/vo_{n:02d}.mp3')[:round(VOICE.get(n, DUR[n]) * SR)]
+        v = sfx.decode(f'audio/vo_{n:02d}.mp3')[:round(VO[n] * SR)]
         i = round(st[n] * SR)
         v = v[:N - i]
         voice[i:i + len(v)] += v
@@ -474,6 +490,8 @@ if __name__ == '__main__':
         print(len(J), 'stills')
     elif c == 'render':
         render(*map(float, sys.argv[2:4]))
+    elif c == 'part':                       # used by the GitHub workflow: one part per machine
+        render(workers=os.cpu_count(), only=int(sys.argv[2]))
     elif c == 'sound':
         sound()
     elif c == 'join':

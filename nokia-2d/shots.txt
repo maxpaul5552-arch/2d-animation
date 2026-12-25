@@ -40,3 +40,379 @@ In | MERGE | | | | 1967::yB^:1967 & bizarre::w^+:One bizarre conglomerate & 36.8
 38.3 | s02_shop80 | w*1.0 | customer@.22*930~1060 boss@.76*930~1060< | | 38.6::s0:So what does\nNokia make?
 40.45 | s02_shop80 | .8,.45*1.7 | boss@.68*1500~1420< | | 40.5::s0:Toilet paper, & 41.68::s0:rubber boots, & 42.7::s0:power cables, & 43.7::s0:and soon...\ntelevisions.
 45.6 | s02_shop80 | .22,.45*1.7 | customer@.32*1500~1420 | | 45.65::s0:Makes\ntotal sense.
+47.4 | s02_shelf | w*1.0>w*1.1 | | | 47.7::yB^:THE 1980s
+48.7 | s04_office92 | w*1.0 | kairamo@.72*850~1060< | | 49.1::w<:Nokia's CEO & 49.5::y<+:Kari Kairamo
+51.2 | s02_shop80 | w*1.0>w*1.15 | | | 52.4::w^:A European electronics powerhouse
+54.8 | s02_shop80 | .2,.5*1.7>.2,.5*2.0 | | | 55.2::yBv:TV FACTORIES
+56.1 | s04_office92 | .38,.4*1.9>.38,.4*2.4 | | | 56.4::yBv:COMPUTER MAKERS
+58.8 | s02_shelf | w*1.3>w*1.0 | | | 59.0::w^:And tucked away in one corner...
+60.7 | s02_shop80 | .47,.4*1.3>.47,.35*2.0 | | dust | 60.8::w^:A small business making & 62.0::yBv:MOBILE PHONES
+63.4 | s02_shop80 | .47,.35*2.3>.47,.35*1.9 | | | 63.5::wv:"Mobile" is a generous word
+65.5 | s02_shop80 | .47,.35*1.6>.47,.35*1.3 | | | 65.7::yB^:1987 & 68.9::wv:The Mobira Cityman
+70.1 | s02_shop80 | w*1.0 | customer@.2*850~1060 | | 70.5::w>:Almost as heavy as\na bag of sugar
+72.4 | s02_shop80 | .47,.35*1.5>.47,.35*1.9 | | bills | 73.1::yBv:A SMALL FORTUNE
+75.0 | s02_helsinki | w*1.0>w*1.1 | | cameras | 75.6::wv:Mikhail Gorbachev makes a call
+79.1 | s02_shop80 | .47,.35*1.5>.47,.3*2.2 | | burst | 79.6::w^:Finns had a nickname for it & 80.8::yBv:THE "GORBA"
+== 3
+0 | s03_recession | w*1.0>w*1.15 | | shake | 0.3::rB^:DISASTER
+3.2 | s08_pile | w*1.0>.2,.5*1.3 | | dust | 4.3::rB>:DEBT
+6.0 | s04_office92 | w*1.0>w*1.15 | | dark | 6.4::w^:1988 & 8.0::wv:Kari Kairamo dies suddenly
+10.0 | s03_recession | .3,.6*1.3>.6,.5*1.3 | | | 11.8::rBv:A BRUTAL RECESSION
+13.4 | s03_wall | w*1.0>w*1.15 | | shake,dust | 13.7::yB^:THE SOVIET UNION & 14.4::rBv:COLLAPSES
+15.6 | s03_wall | .3,.75*1.6>.75,.75*1.6 | | | 16.4::w^:A huge export market, gone
+18.4 | s03_recession | w*1.25>w*1.0 | | | 18.6::yB^:1991 & 20.8::wv:Nokia is in deep trouble
+22.3 | s03_boardroom | .68,.55*1.45 | banker@.26*850~1060 | | 23.8::w>:Nokia's Finnish\nbank shareholders
+25.2 | s03_door | w*1.0 | banker@.25*850~1060 ericsson@.75*850~1060 | | 25.5::w^:Quietly approach a rival & 27.7::yv:Ericsson
+28.5 | s05_giant | w*1.0>w*1.1 | | | 28.9::k:FOR SALE
+30.0 | s05_covers | w*1.0>w*1.2 | | | 30.8::w^:How different would history be...
+32.1 | s05_covers | w*1.2>w*1.0 | | | 32.4::w^:...if Ericsson had said & 33.1::yBv:YES
+34.2 | s08_report | .35,.6*1.2>.35,.6*1.6 | | | 35.2::w^:Ericsson opens Nokia's books
+36.9 | s08_pile | .2,.4*1.6>w*1.0 | | shake | 37.5::rBv:A NIGHTMARE
+38.6 | s03_door | w*1.0 | banker@.22*930~1060 ericsson@.76*930~1060 | | 38.8::s1:We'll take your\nmobile phones.
+40.3 | s03_door | .2,.45*1.7 | banker@.32*1500~1420 | | 40.4::s0:Great! & 41.3::s0:And our giant,\nmoney-losing\nTV division?
+43.9 | s03_door | .8,.45*1.7 | ericsson@.68*1500~1420 | | 44.0::s0:Absolutely not. & 45.8::s0:Shut it down\nyourselves first.
+47.4 | s03_door | .2,.45*1.7 | banker@.32*1500~1420 | | 47.5::s0:We're bankers,\nnot industrialists!
+49.3 | s03_door | w*1.0 | banker@.22*930~1060 ericsson@.76*930~1060 | | 49.4::s1:Then no deal.
+51.5 | s03_door | .8,.5*1.2>.8,.5*1.6 | | | 51.9::w^:Ericsson walks away
+53.0 | s05_giant | w*1.0>w*1.15 | | | 53.4::w^:Its greatest future rival is still & 54.5::yBv:ALIVE
+== 4
+0 | s04_office92 | w*1.3>w*1.0 | | dust | 0.1::yB^:1992
+1.6 | s04_office92 | w*1.0 | ollila@.72*850~1060< | | 3.0::w<:A former banker & 4.2::y<+:Jorma Ollila
+5.7 | s02_shop80 | .47,.35*1.4>.47,.35*1.9 | | | 6.5::w^:He ran the little phone division
+7.9 | s04_office92 | .6,.45*1.5 | ollila@.27*1250~1280 | | 8.7::yB>:A BOLD\nGAMBLE
+11.4 | s04_sale | w*1.0>w*1.1 | | | 11.8::w^:Over the next few years...
+13.1 | s04_sale | .1,.45*1.8>.1,.45*2.0 | | | 13.2::yBv:PAPER: SOLD
+14.4 | s04_sale | .16,.5*2.3>.16,.5*2.6 | | | 14.5::yBv:RUBBER BOOTS: SOLD
+15.9 | s04_sale | .42,.45*2.0>.42,.45*2.4 | | | 16.0::yBv:TIRES: SOLD
+16.8 | s04_sale | .83,.45*1.8>.83,.45*2.0 | | | 17.0::yBv:COMPUTERS: SOLD
+17.8 | s04_sale | .83,.45*2.4>.83,.45*2.7 | | | 18.0::yBv:TVs: SOLD
+19.3 | s04_sale | .58,.55*1.2>.58,.55*2.0 | | | 19.5::w^:Almost everything goes, except & 21.3::yBv:TELECOMS + PHONES
+23.7 | s16_towers | w*1.0>w*1.1 | | | 24.2::yB^:PERFECT TIMING
+25.7 | s04_call | .8,.45*1.7>.8,.45*2.2 | | | 26.2::w^:Europe agrees on one digital standard & 28.3::yBv:GSM
+29.5 | s04_call | .8,.5*1.6>.75,.5*1.7 | | | 29.9::yB^:JULY 1, 1991 & 32.6::wv:Ex-Prime Minister Harri Holkeri
+34.6 | s16_towers | w*1.0>w*1.2 | | burst | 35.4::w^:The world's first commercial & 36.4::yBv:GSM CALL
+38.2 | s16_towers | .2,.4*1.6>.8,.4*1.6 | | | 38.7::wv:On a network built by Nokia
+40.2 | s04_sale | .58,.55*1.9>.58,.55*2.5 | | | 40.5::yB^:1994 & 42.6::wv:The Nokia 2110
+44.3 | s04_guitar | w*1.0>w*1.1 | | dust | 45.1::w^:With it, a tiny melody
+46.1 | s04_guitar | .4,.6*1.4>.45,.6*1.8 | | | 46.6::w^:From a 1902 Spanish guitar piece & 49.1::yBv:GRAN VALS
+50.4 | s05_covers | w*1.0>w*1.15 | | burst | 51.4::yBv:THE NOKIA TUNE
+52.6 | EARTH | | | | 55.6::yB^:1.8 BILLION & 57.0::wv:times a day (2009 estimate)
+57.8 | s04_guitar | .68,.25*1.7>.6,.25*2.1 | | | 58.8::yBv:20,000 TIMES A SECOND
+== 5
+0 | s07_oldphones | w*1.0>w*1.15 | | | 1.3::w^:Rivals built boring office tools
+3.1 | s05_covers | .2,.5*1.6>.4,.5*1.6 | | | 4.2::yBv:FASHION
+5.0 | s05_covers | .5,.5*1.8>.6,.5*1.8 | | | 5.1::yBv:JEWELRY
+5.8 | s05_covers | .7,.5*1.6>.9,.5*1.6 | | | 6.0::yBv:TOYS
+7.1 | s05_covers | w*1.2>w*1.0 | | burst | 7.2::yB^:SWAPPABLE COVERS
+8.5 | s05_snake | w*1.0>w*1.2 | | | 8.8::yBv:SNAKE
+9.8 | s05_giant | w*1.0>w*1.15 | | | 9.9::w^:Batteries that lasted & 11.1::yBv:FOR DAYS
+12.4 | s01_crater | w*1.0>w*1.2 | | burst,dust | 12.6::yB^:2000 & 14.5::yBv:NOKIA 3310
+15.9 | s09_mountain | w*1.3>w*1.0 | | | 18.3::yB>:126 MILLION & 19.6::w>+:sold, with its sibling
+21.0 | s05_market | w*1.0>w*1.1 | | | 21.4::wv:Three years later & 23.1::yB^:NOKIA 1100
+24.7 | s05_market | .35,.5*1.4>.4,.5*1.7 | | dust | 25.4::w^:Made for dust and heat...
+27.2 | s05_market | .7,.3*1.7>.85,.3*1.7 | | | 27.4::wv:...and patchy electricity
+28.9 | s05_market | .3,.55*1.6>.3,.55*2.0 | | | 29.2::wv:A grip that didn't slip
+30.4 | s08_report | .35,.35*1.3>.35,.45*1.6 | | | 30.8::yBv:BUILT-IN FLASHLIGHT
+32.3 | s09_mountain | w*1.0>w*1.2 | | | 33.1::yB>:250 MILLION & 35.6::w>+:more than any\nphone ever
+37.9 | s05_market | .3,.5*1.2>.35,.5*1.6 | | | 38.2::w^:2005, Nigeria
+41.4 | s05_market | w*1.15>w*1.0 | | confetti | 42.5::yBv:1 BILLIONTH PHONE
+44.1 | s05_giant | .45,.6*1.7>w*1.0 | | | 45.0::w^:Nokia grew so huge & 46.2::wv:it swallowed its own economy
+48.5 | s05_stock | w*1.0>w*1.2 | | bills | 50.4::yB^:€200 BILLION
+52.4 | s05_giant | w*1.2>w*1.0 | | confetti | 53.6::yBv:EUROPE'S MOST VALUABLE
+55.7 | s01_carry | w*1.0>w*1.15 | | | 56.9::yB^:4% & 57.9::wv:of Finland's entire GDP
+59.9 | BARS | Nokia's share of Finland; 60.0,GDP,4%,.06; 60.5,Exports,about 20%,.29; 63.1,Stock exchange,70%,1.0 | | |
+66.4 | s05_giant | w*1.0>w*1.1 | | shake | 66.8::w^:When Nokia sneezed...
+67.9 | s13_snow | w*1.0 | winterkid@.45*780~1040 | | 68.7::wv:...Finland caught a cold
+69.8 | BARS | Phones sold in 2007; 71.6,Nokia,1 firm,.98; 73.8,Next three rivals,3 firms,1.0 | | |
+75.8 | s07_stage | w*1.0>w*1.2 | | | 75.9::w^:Remember that year & 77.5::yBv:2007
+78.9 | s07_glass | w*1.0>w*1.3 | | | 79.2::yB^:EVERYTHING CHANGES
+== 6
+0 | s06_drawer | w*1.0>w*1.15 | | dust | 0.7::rBv:THIS PART HURTS
+1.8 | s06_lab | w*1.0>.65,.35*1.4 | | | 2.6::wv:Nokia had already built the future
+4.6 | s06_lab | .65,.35*1.4>.65,.35*1.9 | | | 5.0::yB^:2004 & 6.4::wv:Three years before the iPhone
+8.2 | s06_lab | w*1.0 | worker@.22*850~1060 engineer@.83*850~1060< | | 9.2::w^:Nokia staff show off a prototype
+10.4 | s06_lab | .65,.35*1.9>.65,.35*2.2 | | | 10.7::yBv:INTERNET
+11.9 | s06_lab | .65,.35*2.2>.65,.35*2.5 | | | 12.1::yBv:A LARGE DISPLAY
+13.3 | s06_lab | .65,.35*2.5>.65,.35*3.0 | | burst | 13.5::yBv:A TOUCHSCREEN
+14.8 | s06_meeting | w*1.0>w*1.15 | | | 15.2::w^:Former Nokia marketing manager & 17.0::yv:Ari Hakkarainen
+20.4 | s06_meeting | w*1.0 | boss@.2*800~1060 manager@.5*800~1060 topboss@.8*800~1060 | | 21.6::w^:What can a touchscreen do?
+23.3 | s09_coins | .8,.6*1.2>.8,.7*1.6 | | | 23.7::yBv:EXPENSIVE
+25.5 | s12_train | w*1.0>w*1.2 | | | 26.0::rBv:RISKY
+26.9 | s06_lab | w*1.0 | engineer@.22*930~1060 boss@.76*930~1060< | | 27.0::s0:You just\ntouch it. & 28.1::s0:With your\nfinger!
+29.6 | s06_lab | .8,.45*1.7 | boss@.68*1500~1420< | | 29.7::s0:How much does\nit cost to make?
+31.5 | s06_lab | .25,.45*1.7 | engineer@.32*1500~1420 | | 31.6::s0:A lot. & 32.6::s0:But look,\nno buttons!
+34.4 | s06_lab | .8,.45*1.7 | boss@.68*1500~1420< | | 34.5::s0:No buttons? & 35.7::s0:People love\nbuttons.
+37.5 | s06_drawer | w*1.0>w*1.25 | | | 37.9::w^:In his words: & 38.8::rBv:"THEY KILLED IT"
+40.2 | s07_oldphones | .6,.5*1.4>.6,.5*1.8 | | | 40.7::w^:That year's one touchscreen phone & 44.2::yBv:NOKIA 7710
+45.7 | s07_oldphones | .68,.7*1.9>.68,.7*2.3 | | | 46.4::yBv:WITH A STYLUS
+47.4 | s10_ovistore | w*1.0>w*1.2 | | | 47.8::w^:Few buyers & 49.3::rBv:DISAPPEARED
+50.7 | s09_mountain | w*1.0>w*1.2 | | | 51.6::wv:Hundreds of millions of keypad phones
+54.7 | s06_lab | .65,.35*1.3>.65,.35*1.6 | | bills | 55.5::yBv:AN EXPENSIVE HOBBY
+57.2 | s06_drawer | w*1.0>.5,.5*1.5 | | | 58.1::w^:The future goes back in the drawer & 59.9::rBv:CLOSED
+== 7
+0 | s07_street | w*1.0>w*1.1 | | | 0.8::yB^:JANUARY 9, 2007
+3.1 | s07_stage | w*1.0 | presenter@.17*640~1010 | | 3.2::yv:Steve Jobs, San Francisco
+6.5 | s07_stage | .5,.4*1.2>.5,.4*1.6 | | cameras | 8.3::yBv:THREE PRODUCTS
+10.0 | s07_stage | .5,.4*1.2>.5,.4*1.4 | | dark | 10.2::wm:1. An iPod with touch controls & 12.2::w^+:2. A phone & 13.3::w^+:3. An internet device
+14.9 | s07_stage | w*1.0 | presenter@.17*640~1010 | | 15.3::yv:He repeats the list, again and again
+17.8 | s07_stage | .5,.4*1.2>.5,.4*1.7 | | | 18.7::wv:Until the audience understands
+20.3 | s07_stage | .5,.4*1.4>.5,.4*1.9 | | burst | 20.6::yB^:ONE PRODUCT & 22.4::yBv:iPHONE
+23.6 | s07_oldphones | w*1.0>w*1.15 | | | 24.0::w^:Smartphones at the time
+25.1 | s07_oldphones | .15,.6*1.7>.35,.6*1.7 | | | 25.5::yBv:PLASTIC KEYBOARDS
+26.8 | s07_oldphones | .4,.35*2.0>.4,.35*2.4 | | | 26.9::yBv:TINY SCREENS
+28.1 | s07_oldphones | .68,.7*1.7>.68,.7*2.2 | | | 28.4::yBv:LITTLE STICKS
+30.5 | s07_stage | w*1.0 | presenter@.17*640~1010 | | 31.0::yv:Who would want a stylus?
+32.9 | s07_oldphones | .68,.6*1.5>.68,.6*2.1 | | | 33.3::w^:Get them. & 34.2::w^+:Put them away. & 35.5::rBv:LOSE THEM.
+36.6 | s07_glass | w*1.0>w*1.2 | | | 37.8::w^:The device everyone is born with & 40.3::yBv:A FINGER
+41.4 | s07_glass | .6,.5*1.3>.6,.5*1.6 | | | 41.6::yBv:FLICK & 42.7::w^:The list rolls
+44.6 | s07_glass | .4,.4*1.8>.45,.45*1.2 | | | 44.8::yBv:PINCH & 45.9::w^:The photo shrinks
+46.9 | s07_stage | .5,.35*1.9>.5,.35*2.5 | | | 47.3::w^:Buttons drawn on the glass & 49.1::wv:Every app gets its own
+51.0 | s07_store | w*1.0>w*1.1 | | | 51.3::w^:On paper, easy to mock
+54.5 | s07_store | .5,.4*1.5>.5,.4*2.2 | | | 54.8::yB^:$499 & 56.7::wv:with a two-year contract
+58.4 | s07_stage | .5,.35*1.3>.5,.35*1.4 | | | 58.8::k:NO 3G
+60.2 | s07_stage | .5,.35*1.5>.5,.35*1.6 | | | 60.7::k:NO VIDEO
+61.9 | s07_stage | .5,.35*1.7>.5,.35*1.8 | | | 62.6::k:NO COPY-PASTE
+64.0 | s05_lobby | w*1.0 | nokiafan@.26*850~1060 | | 65.0::w>:Nokia's flagship & 67.1::yB>+:THE N95
+68.3 | s05_covers | w*1.0>w*1.2 | | dark | 68.5::wm:3G & 70.0::w^+:GPS & 71.0::w^+:Video recording & 72.1::w^+:5-megapixel camera
+74.1 | s05_giant | w*1.2>w*1.0 | | confetti | 74.2::w^:Feature by feature & 75.5::yBv:NOKIA WON
+76.7 | s07_street | w*1.0 | nokiafan@.18*930~1060 iphonegirl@.82*930~1060 | | 76.8::s0:Mine has GPS,\n3G, and a\nbetter camera.
+80.6 | s07_street | .8,.45*1.7 | iphonegirl@.68*1500~1420 | | 80.7::s0:Cool. & 81.6::s0:Mine is fun\nto use.
+83.3 | s07_street | .3,.5*1.2>.5,.5*1.4 | | | 83.8::yBv:THE WHOLE PROBLEM
+85.2 | s07_oldphones | w*1.2>w*1.0 | | | 85.9::w^:Nokia was counting features
+87.5 | s07_glass | w*1.0>w*1.3 | | | 87.9::w^:Apple changed what a phone felt like
+89.9 | s07_store | w*1.0>w*1.15 | | | 91.0::yB^:JUNE 29, 2007
+93.2 | s07_store | .5,.4*1.4>.5,.4*2.0 | | confetti | 93.4::w^:74 days later & 95.0::yBv:1 MILLION SOLD
+== 8
+0 | s15_quote | w*1.0>w*1.1 | | | 1.2::w^:The story people tell
+2.4 | s05_lobby | w*1.0 | kallasvuo@.3*780~1060 boss@.68*780~1060< | | 3.0::yB^:NOKIA LAUGHED
+5.2 | s08_report | w*1.0>w*1.2 | | dust | 5.5::rBv:THE TRUTH IS WORSE
+7.1 | s08_report | .78,.7*1.6>.78,.7*2.1 | | | 7.4::w^:Nokia understood the iPhone & 8.2::yBv:ALMOST IMMEDIATELY
+10.1 | s06_meeting | w*1.0 | analyst@.22*800~1060 engineer@.5*800~1060 worker@.78*800~1060< | | 12.4::w^:A team inside Nokia
+13.5 | s08_report | w*1.1>.45,.6*1.5 | | | 13.9::k:CONFIDENTIAL
+15.9 | s08_archive | w*1.0>w*1.15 | | dust | 16.2::w^:Hidden until & 17.0::yBv:JANUARY 2025
+18.9 | s08_archive | w*1.0 | researcher@.3*850~1060 | | 19.4::w^:Found in Nokia's design archive & 21.2::yv:Aalto University, Finland
+24.0 | s08_archive | .8,.75*1.5>.8,.75*2.1 | | | 24.9::rBv:PAINFUL TO READ
+26.6 | s08_report | .4,.65*1.4>.4,.65*1.9 | | | 26.8::w^:It warned: Apple may set & 29.6::yBv:"A NEW STANDARD"
+31.1 | s07_glass | w*1.0>w*1.25 | | dark | 32.8::rBv:"THE BIGGEST THREAT"
+35.6 | s07_store | .5,.4*1.2>.5,.4*1.8 | | | 35.8::w^:If Apple hits its sales target... & 40.1::yv:"a new high-end market"
+42.0 | s08_report | .4,.65*1.1>.4,.65*1.4 | | | 42.5::yBv:THE PRESCRIPTION
+43.8 | s06_lab | .65,.35*1.2>.65,.35*1.9 | | | 44.8::w^:"Develop the touch UI... & 46.5::yBv:...TO FIGHT BACK"
+47.8 | s06_lab | w*1.0 | engineer@.24*850~1060 | | 48.9::w^:Wanted: a chief architect & 50.2::wv:to re-energize Nokia's software
+52.9 | s08_report | .4,.6*1.1>.4,.6*1.4 | | dark | 53.2::wm:The diagnosis: right & 54.9::w^+:The medicine: right & 56.5::y^+:The date: January 2007
+59.1 | s09_coins | .8,.6*1.2>.8,.7*1.5 | | | 59.9::yBv:MONEY
+60.6 | s06_lab | w*1.0>w*1.15 | | | 60.7::yBv:ENGINEERS
+61.7 | s09_coins | .2,.5*1.6>.3,.5*1.6 | | | 61.8::yBv:FACTORIES
+62.7 | EARTH | | | | 63.0::yB^:THE MOST CUSTOMERS
+65.1 | s08_pile | w*1.0 | analyst@.24*930~1060 boss@.82*930~1060< | | 65.2::s0:It's all in\nthe report,\nsir.
+67.0 | s08_pile | .55,.45*1.7 | analyst@.32*1500~1420 | | 67.1::s0:We need touch. & 68.6::s0:Now.
+69.3 | s08_pile | .85,.45*1.7 | boss@.68*1500~1420< | | 69.4::s0:Excellent work. & 70.7::s0:Put it with\nthe others.
+72.1 | s08_pile | .3,.45*1.5 | analyst@.36*1500~1420 | | 72.2::s0:The others?
+73.4 | s08_pile | .3,.5*1.3>w*1.0 | | | 73.7::w>:What Nokia\ndidn't have & 74.8::yBv:SPEED
+== 9
+0 | s09_press | w*1.1>w*1.0 | | cameras | 0.2::w^:In public...
+1.4 | s09_press | w*1.0 | kallasvuo@.72*850~1060< | | 1.5::w<:Nokia's CEO & 2.4::y<+:Olli-Pekka Kallasvuo
+5.1 | s09_press | .4,.4*1.5 | kallasvuo@.73*1250~1280< | | 6.9::yB<:HATS OFF\nTO APPLE
+8.6 | s07_store | .5,.4*1.4>.5,.4*1.9 | | | 9.9::w^:"A credible competitor"
+10.8 | s09_press | w*1.0 | kallasvuo@.72*850~1060< | | 11.9::w<:But for the\ntime being...
+14.0 | EARTH | | | | 14.3::yB^:"A NICHE PLAYER"
+16.3 | s05_stock | .6,.3*1.5>w*1.0 | | | 17.4::wv:The numbers agreed with him
+18.7 | BARS | Phones sold in 2007; 21.4,Apple,under 4 million,.012; 24.3,Nokia,over 400 million,1.0 | | |
+26.3 | s09_mountain | w*1.3>w*1.0 | | | 27.5::yB>:ONE WEEK & 28.5::w>+:beats Apple's year
+30.4 | s12_train | w*1.0>w*1.2 | | dust | 30.8::rBv:THE TRAP
+31.8 | s05_giant | w*1.0>w*1.2 | | | 32.0::w^:When you're that far ahead & 33.7::rv:changing feels dangerous
+36.0 | s11_glue | w*1.0>w*1.15 | | | 37.6::w^:More than swapping keypad for screen
+40.2 | s06_lab | w*1.0>.3,.4*1.5 | | | 40.5::w^:Rebuilding the software & 42.8::yBv:SYMBIAN
+45.0 | s07_oldphones | w*1.0>w*1.2 | | | 46.4::w^:Born for small screens & 47.7::wv:and physical keys
+49.1 | s05_covers | .2,.5*1.4>.8,.5*1.4 | | | 49.7::w^:Dozens of different models
+51.7 | s11_5800 | w*1.0>w*1.25 | | | 52.8::wv:Each needs its own version
+54.5 | s07_glass | w*1.3>w*1.0 | | | 54.8::w^:Turning it into an iPhone?
+56.3 | s09_horse | w*1.0>w*1.1 | | shake | 57.5::yB^:JET ENGINES & 58.6::wv:on a horse carriage
+59.8 | s09_horse | .3,.4*1.5>.8,.55*1.5 | | speed | 60.3::yBv:STILL MOVING
+61.7 | s06_meeting | w*1.0>w*1.15 | | | 62.9::w^:A top manager explains
+65.6 | s12_charts | w*1.0>w*1.1 | | | 65.8::wv:A new system takes years to build
+68.4 | s12_train | .2,.3*1.4>.25,.3*1.8 | | | 69.2::yBv:KEEP THE FAITH
+71.1 | s05_giant | w*1.3>w*1.0 | | | 71.5::w^:Nokia did what giants do
+73.3 | s09_coins | w*1.0>.8,.7*1.6 | | bills | 73.5::w^:It protected what made & 75.3::yBv:MONEY
+== 10
+0 | s10_appstore | w*1.25>w*1.0 | | burst | 0.6::wv:Apple moves the battlefield again
+2.7 | s10_appstore | w*1.0>w*1.1 | | | 2.8::yB^:JULY 10, 2008 & 5.3::yBv:THE APP STORE
+6.2 | s10_appstore | .5,.5*1.5>.5,.5*1.1 | | | 6.4::yBv:500 APPS
+8.0 | s07_store | .5,.4*1.2>.5,.4*1.8 | | confetti | 8.3::w^:The first weekend & 10.3::yBv:10 MILLION DOWNLOADS
+12.2 | s10_appstore | .37,.43*2.3>.37,.43*2.8 | | | 13.5::yBv:A FLUTE
+14.3 | s10_appstore | .66,.43*2.3>.66,.43*2.8 | | | 14.4::yBv:A SPIRIT LEVEL
+15.4 | s10_appstore | .35,.62*2.3>.35,.62*2.8 | | | 15.5::yBv:A MAP
+16.4 | s10_appstore | .54,.62*2.3>.54,.62*2.8 | | | 16.5::yBv:A GAME CONSOLE
+18.0 | s10_appstore | w*1.3>w*1.0 | | | 18.4::wv:Every app made the iPhone better
+20.4 | s07_street | w*1.0 | developer@.28*850~1060 | | 20.6::w>:Apple didn't\nhave to write it
+22.4 | s05_covers | w*1.0>w*1.15 | | | 22.8::yB^:THE IRONY
+24.1 | s05_covers | .8,.5*1.4>.2,.5*1.4 | | | 24.8::w^:Nokia phones already ran apps & 26.6::wv:and had for years
+27.9 | s10_warnings | w*1.4>w*1.1 | | | 28.2::yB^:STEP 1 & 29.0::wv:Find an app on some website
+31.6 | s10_warnings | .2,.75*1.7>.2,.75*2.1 | | | 31.7::yB^:STEP 2 & 32.4::wv:Match your exact model
+34.6 | s10_warnings | .4,.3*1.6>w*1.0 | | | 34.7::yB^:STEP 3 & 35.4::wv:Click through the warnings
+36.8 | s10_warnings | .3,.4*1.5>.3,.4*2.0 | | shake | 38.0::rBv:BOOM?
+39.4 | s07_stage | .5,.35*1.3>.5,.35*1.9 | | | 40.8::yB^:ONE SHOP & 42.1::yBv:ONE BUTTON
+42.9 | s07_glass | w*1.0>w*1.2 | | | 43.3::wv:A few seconds of waiting
+44.8 | s10_warnings | w*1.0>w*1.15 | | dark | 45.0::wB^:SAME IDEA & 47.1::yBv:DIFFERENT EFFORT
+48.9 | s10_army | .2,.75*1.9>.2,.75*1.5 | | | 49.0::w^:Autumn 2008 & 50.0::yBv:THE FIRST ANDROID
+52.0 | s10_army | .4,.6*1.4>w*1.1 | | | 52.6::w^:Any manufacturer could get it & 55.4::yBv:FREE
+57.4 | s07_store | .5,.4*1.8>.5,.4*1.2 | | | 58.6::w^:No longer one expensive phone
+61.2 | s10_army | w*1.25>w*1.0 | | shake | 61.9::rBv:AN ARMY
+62.9 | s05_lobby | w*1.0 | developer@.22*930~1060 manager@.76*930~1060< | | 63.0::s0:I want to\nmake an app\nfor Nokia. & 65.0::s0:Which phone?
+66.1 | s05_lobby | .8,.45*1.7 | manager@.68*1500~1420< | | 66.2::s0:Which of our many\nphones would you\nlike to start with?
+68.7 | s05_lobby | .2,.45*1.7 | developer@.32*1500~1420 | | 68.8::s0:I'll go with\nthe iPhone.
+70.6 | s10_ovistore | w*1.0>w*1.1 | | dust | 71.0::w^:Nokia opens its own shop & 72.7::yBv:THE OVI STORE
+75.4 | s10_ovistore | .42,.3*1.4>.42,.3*1.9 | | shake | 75.8::w^:Day one & 76.8::rBv:SLOW AND UNSTABLE
+78.4 | s09_press | w*1.0 | manager@.7*850~1060< | | 78.9::w<:Nokia has to\napologize
+80.4 | s10_ovistore | .85,.6*1.2>.88,.6*2.1 | | | 82.0::yBv:NEXT DOOR
+== 11
+0 | s07_glass | w*1.2>w*1.0 | | | 0.4::w^:When did Nokia answer the iPhone?
+4.2 | s11_5800 | w*1.0>.53,.42*1.4 | | | 4.4::yB^:OCTOBER 2008 & 6.8::yBv:5800 XPRESSMUSIC
+9.0 | s07_stage | .5,.4*1.1>.5,.4*1.5 | | | 9.6::yBv:21 MONTHS LATER
+12.7 | s06_meeting | w*1.0 | manager@.3*800~1060 boss@.7*800~1060< | | 14.1::w^:Inside Nokia, they admitted it & 15.6::yv:about a year and a half late
+17.2 | s11_5800 | .55,.36*1.8>.55,.36*2.2 | | | 17.4::yB^:CHEAP & 18.3::wv:and it sold well
+19.1 | s11_5800 | w*1.15>w*1.0 | | confetti | 19.4::yBv:8 MILLION IN A YEAR
+21.1 | s11_5800 | .53,.38*1.8>.53,.38*2.6 | | | 21.4::w^:But the screen was & 22.1::rBv:RESISTIVE
+23.2 | s11_glue | .25,.6*1.5>.3,.6*1.9 | | | 23.9::w^:It reacted to pressure & 25.6::yBv:PUSH IT
+26.5 | s07_glass | .65,.5*1.4>.65,.5*1.7 | | | 27.8::yBv:JUST A TOUCH
+29.1 | s11_5800 | .6,.38*1.9>.62,.38*2.8 | | | 30.0::w^:The one thing Jobs made fun of & 32.3::rBv:A STYLUS
+33.4 | s11_5800 | w*1.0 | nokiafan@.22*930~1060 assistant@.76*930~1060< | | 33.5::s0:Why is there\na little stick\nin the box?
+35.6 | s11_5800 | .8,.45*1.7 | assistant@.68*1500~1420< | | 35.7::s0:For the\ntouchscreen, sir.
+37.2 | s11_5800 | .2,.45*1.7 | nokiafan@.32*1500~1420 | | 37.4::s0:The one I'm\nsupposed to touch?
+39.2 | s11_n97snail | .3,.4*1.8>w*1.0 | | | 40.0::yBv:THE BIG ONE
+41.1 | s11_n97snail | .3,.4*1.2>.3,.4*1.6 | | burst | 41.3::w^:June 2009 & 43.7::yBv:NOKIA N97
+45.4 | s07_store | .5,.4*1.2>.5,.4*1.6 | | | 46.1::w^:Many hoped for & 46.8::yBv:THE iPHONE KILLER
+48.1 | s11_n97snail | .3,.35*1.6>.3,.35*2.0 | | | 48.4::wv:Another resistive screen
+49.8 | s11_n97snail | .3,.65*1.7>.3,.65*2.1 | | | 50.5::w^:And, just in case & 52.0::yBv:A FULL KEYBOARD
+53.7 | s11_n97snail | w*1.0>w*1.2 | | | 54.8::w^:Very little free memory & 56.4::rBv:SLOW TO A CRAWL
+57.9 | s06_meeting | w*1.0>w*1.15 | | | 58.3::w^:One top Nokia manager: & 60.3::rBv:"A TOTAL FIASCO"
+61.6 | s11_n97snail | .3,.4*1.9>.3,.4*1.4 | | | 62.2::wv:"in terms of the quality of the product"
+64.0 | s05_lobby | w*1.0 | vanjoki@.28*850~1060 | | 64.1::y>:Anssi Vanjoki & 65.7::w>+:senior executive
+67.8 | s05_lobby | .6,.4*1.5 | vanjoki@.26*1250~1280 | | 69.2::w>:"A tremendous\ndisappointment"
+72.2 | s08_report | .7,.6*1.2>.78,.7*1.6 | | | 72.4::w^:Think about what happened
+74.1 | s07_glass | w*1.0>w*1.35 | | | 74.4::w^:Apple started from & 75.3::yBv:THE FINGER
+77.4 | s11_glue | w*1.3>w*1.0 | | | 78.0::w^:Nokia started from its old phone & 79.8::yBv:AND GLUED A SCREEN ON
+81.7 | s07_oldphones | w*1.0>w*1.15 | | | 82.1::w^:Try something simple & 83.4::wv:scrolling a long list of names
+85.7 | s07_glass | .6,.5*1.5>.5,.5*1.2 | | | 86.9::yBv:FLICK & 87.9::w^:The list glides
+89.2 | s11_n97snail | .3,.4*1.4>.3,.4*1.8 | | | 90.7::w^:Press. & 91.4::w^+:Drag. & 92.3::yBv:HOPE.
+93.4 | s11_n97snail | .3,.4*1.8>.3,.4*1.4 | | | 94.7::w^:One tap to select & 96.8::wv:A second tap to open
+98.5 | s11_5800 | w*1.0 | nokiafan@.25*800~1060 iphonegirl@.75*800~1060 | | 98.9::w^:Customers could feel it & 100.4::yBv:IN 10 SECONDS
+101.9 | s05_giant | w*1.0>w*1.1 | | | 102.2::yB^:2007
+104.0 | BARS | Symbian's share of smartphones sold; 105.2,2007,over 60%,1.0; 108.4,2010,under 40%,.62 | | |
+110.8 | s12_train | .2,.3*1.4>.3,.35*1.9 | | shake | 111.0::rBv:AND FALLING
+== 12
+0 | s06_lab | w*1.0 | engineer@.22*850~1060 worker@.8*850~1060< | | 1.4::w^:Engineers knew Symbian was in trouble
+3.6 | s12_train | w*1.0>w*1.3 | | | 3.8::w^:Why didn't anyone & 4.6::yBv:STOP THE TRAIN?
+6.0 | s08_archive | w*1.0 | researcher@.3*850~1060 | | 6.4::w^:INSEAD and Aalto University
+9.4 | s08_pile | .2,.4*1.4>w*1.0 | | | 9.8::yB>:76\nINTERVIEWS
+14.3 | s12_floors | w*1.0>w*1.2 | | dark | 15.2::w^:They found a chilling answer
+16.6 | s12_floors | .5,.85*1.6>.5,.85*2.0 | | shake | 16.8::rBv:FEAR
+17.9 | s12_charts | w*1.0 | topboss@.3*850~1060< | | 19.4::w^:Afraid of losing to Apple & 21.0::wv:and of admitting it to investors
+23.0 | s06_meeting | w*1.0 | manager@.25*850~1060 topboss@.74*850~1060 | | 24.0::w^:The middle feared the top
+25.6 | s06_meeting | .5,.4*1.5 | topboss@.28*1250~1280< | | 26.5::rB>:FEARSOME\nTEMPERS
+28.2 | s12_floors | .5,.5*1.6>.5,.5*2.1 | | | 28.9::w^:The middle did what scared people do
+30.5 | s06_meeting | w*1.0 | manager@.28*850~1060 | | 30.8::yB>:SILENCE
+32.1 | s12_charts | w*1.1>.65,.35*1.4 | | | 32.6::wv:...or only the good news
+33.7 | s12_charts | w*1.0 | topboss@.22*930~1060< manager@.76*930~1060< | | 33.8::s0:Can Symbian\nbeat the iPhone\nnext quarter?
+36.5 | s12_charts | .8,.45*1.7 | manager@.68*1500~1420< | | 36.6::s0:Uh... yes, sir! & 38.0::s0:Right on\nschedule!
+39.1 | s12_charts | .2,.45*1.7 | engineer@.32*1500~1420 | | 39.2::s0:It doesn't\neven start.
+40.8 | s12_charts | w*1.0 | engineer@.22*930~1060 manager@.76*930~1060< | | 40.9::s1:Quiet, or we're\nboth fired!
+43.0 | s12_floors | w*1.0>w*1.15 | | | 43.8::w^:Every layer filtered the truth
+45.9 | s12_floors | .5,.85*1.5>.5,.85*1.9 | | | 46.1::w^:At the bottom, they knew: & 48.0::rBv:YEARS BEHIND
+49.6 | s12_charts | w*1.1>.65,.35*1.5 | | | 49.9::wv:At the top, green charts
+52.5 | s09_coins | .3,.5*1.5>w*1.0 | | | 53.2::yB^:MORE PHONES & 53.9::yBv:FASTER
+55.2 | s12_charts | w*1.0 | topboss@.3*850~1060< | | 55.4::w^:Nobody told them clearly & 57.4::wv:the phones weren't the problem
+== 13
+0 | s10_ovistore | w*1.0>.88,.6*1.6 | | | 0.2::yB^:2010 & 1.8::wv:One obvious escape hatch
+3.6 | s10_army | .3,.7*1.6>w*1.2 | | | 4.0::yBv:GOOGLE'S ANDROID
+5.2 | s13_podium | .5,.35*1.5>w*1.0 | | confetti | 5.4::yBv:SAMSUNG TAKES OFF
+7.7 | s05_lobby | w*1.0 | kallasvuo@.27*850~1060 | | 8.5::yB>:TOO PROUD & 10.4::w>+:to run Google's\nsoftware
+12.4 | s05_lobby | w*1.0 | vanjoki@.27*850~1060 | | 12.6::w>:September 2010 & 14.1::y>+:Anssi Vanjoki
+15.0 | s10_army | .3,.7*1.4>.5,.6*1.2 | | | 15.6::wv:Phone makers who chose Android?
+17.7 | s13_snow | w*1.0 | winterkid@.42*760~1040 | | 18.3::w^:Like Finnish boys who & 19.0::yBv:PEE IN THEIR PANTS
+21.4 | s13_snow | .5,.6*1.5 | winterkid@.5*1250~1280 | | 22.1::yBv:YES, REALLY
+23.1 | s09_press | w*1.0 | reporter@.72*850~1060< | | 23.4::w<:Reported by the\nFinancial Times
+25.6 | s13_snow | .8,.5*1.3>.8,.5*1.7 | | | 25.8::yBv:WARM FOR A MINUTE
+26.9 | s13_snow | w*1.4>w*1.0 | | snow | 27.1::wBv:FREEZING SOON AFTER
+28.5 | s05_lobby | w*1.0 | vanjoki@.27*850~1060 | | 29.0::w>:A great line & 30.3::w>+:and he had a point
+31.4 | s10_army | .3,.7*1.3>.3,.7*1.6 | | | 33.2::yBv:THIN PROFITS
+34.5 | s13_podium | w*1.2>w*1.0 | | | 35.2::wv:Samsung rode Android past Nokia
+37.9 | s13_podium | .5,.35*1.2>.5,.35*1.6 | | confetti | 38.4::yB^:2012 & 39.9::yBv:NUMBER ONE ON EARTH
+41.9 | s05_giant | w*1.3>w*1.0 | | | 42.2::w^:Nokia had held that title for & 43.4::yBv:14 YEARS
+== 14
+0 | s05_lobby | w*1.2>w*1.0 | | | 1.0::yB^:SEPTEMBER 2010
+2.6 | s05_lobby | w*1.0 | elop@.27*850~1060 | | 3.8::w>:Nokia's first\nforeign CEO & 6.1::y>+:Stephen Elop
+7.4 | s05_lobby | .6,.4*1.5 | elop@.26*1250~1280 | | 8.2::yB>:STRAIGHT FROM\nMICROSOFT
+9.8 | s08_report | w*1.2>w*1.0 | | | 9.9::w^:Five months later & 11.8::yBv:THE MEMO
+12.5 | EARTH | | | | 12.8::rB^:LEAKED TO THE WORLD
+14.4 | s14_oilrig | w*1.0>w*1.15 | | | 14.7::w^:Nokia is a man standing on & 16.6::rBv:A BURNING PLATFORM
+19.3 | s14_oilrig | .75,.35*1.5>.75,.35*1.8 | | shake | 19.8::w^:Choose: & 20.4::yBv:THE FLAMES
+20.9 | s14_oilrig | .25,.6*1.6>.25,.6*1.9 | | | 21.4::wBv:THE FREEZING WATER
+22.8 | s07_store | .5,.4*1.2>.5,.4*1.7 | | | 23.0::w^:"The first iPhone shipped in 2007..."
+26.5 | s14_oilrig | w*1.0 | elop@.22*800~1060 | | 26.8::wv:"...we still don't have a product..."
+30.2 | s14_oilrig | .75,.3*1.4>w*1.0 | | | 30.5::w^:Brutally honest & 32.7::rBv:A COMMERCIAL DISASTER
+34.4 | s11_5800 | w*1.0 | customer@.25*850~1060 assistant@.75*850~1060< | | 35.2::w^:Why buy a Nokia today...
+36.4 | s14_oilrig | .75,.3*1.4>.75,.3*2.0 | | shake | 37.7::rBv:...IF IT'S ON FIRE?
+39.3 | s05_lobby | w*1.0 | elop@.27*850~1060 | | 39.5::w>:Days later...
+41.4 | s12_train | .2,.3*1.4>.25,.3*1.6 | | | 42.0::k:DROP SYMBIAN
+42.9 | s14_signing | w*1.0>w*1.15 | | | 43.2::w^:Bet everything on Microsoft's & 44.9::yBv:WINDOWS PHONE
+46.1 | s14_swipephone | .5,.4*1.7>.5,.4*1.4 | | dust | 46.7::rBv:A CRUEL DETAIL
+47.7 | s14_swipephone | w*1.0>w*1.15 | | burst | 50.0::yB^:NOKIA N9 & 52.5::wv:No buttons on the front at all
+54.5 | s14_swipephone | .47,.4*1.4>.47,.4*1.8 | | | 54.9::yBv:JUST SWIPE
+56.2 | s14_swipephone | w*1.2>w*1.0 | | confetti | 56.7::yBv:REVIEWERS LOVED IT
+57.7 | s14_swipephone | .47,.4*1.1>.47,.4*1.6 | | | 58.6::wv:At last, a real answer to the iPhone
+61.4 | s14_swipephone | .75,.4*1.2>.8,.4*1.5 | | | 61.8::w^:But its software, MeeGo & 64.2::rBv:SENTENCED TO DEATH
+65.6 | s10_ovistore | w*1.0>w*1.2 | | | 66.3::w^:Never launched in the US or Britain
+69.3 | s11_5800 | w*1.0>w*1.25 | | | 69.9::rBv:NEVER CAUGHT UP
+71.3 | s10_ovistore | .3,.4*1.3>.3,.4*1.6 | | | 71.5::w^:It arrived late & 73.3::wv:The apps came later, or never
+74.7 | s14_signing | w*1.0>w*1.15 | | | 75.4::w^:September 2013 & 77.3::yBv:MICROSOFT BUYS THE PHONES
+79.5 | s14_signing | .75,.35*1.4>.75,.35*1.9 | | bills | 80.3::yBv:€5.44 BILLION & 82.9::w^:about $7.2 billion
+85.4 | s05_lobby | w*1.0 | elop@.72*850~1060< | | 85.9::w<:Elop goes back\nto Microsoft
+87.6 | s14_signing | .76,.35*1.7>.76,.35*2.2 | | bills | 88.8::yBv:€18.8 MILLION & 91.4::w^:mostly covered by Microsoft
+93.9 | s09_press | w*1.0 | minister@.72*850~1060< | | 94.1::w<:Finland's\nPrime Minister & 95.2::r<+:"Outrageous"
+96.7 | s14_trojan | w*1.0>w*1.15 | | snow | 97.9::w^:His nickname & 99.1::rBv:THE TROJAN HORSE
+== 15
+0 | s15_bonfire | w*1.3>w*1.0 | | | 0.4::rB^:IT GOT WORSE
+2.2 | s14_signing | w*1.0>w*1.1 | | | 2.4::yB^:JULY 2015 & 4.1::wv:15 months after closing the deal
+6.6 | s15_bonfire | w*1.0>w*1.25 | | bills | 7.1::yB^:$7.6 BILLION & 8.4::wv:written off
+9.5 | BARS | Microsoft and the Nokia phones; 9.8,Paid,$7.2B,.947; 10.5,Written off,$7.6B,1.0 | | |
+11.8 | s10_ovistore | w*1.0>w*1.1 | | | 12.5::yB^:UP TO 7,800 JOBS
+14.8 | s15_bonfire | .5,.85*1.5>.5,.85*1.9 | | dark | 15.4::w^:The phones slowly faded away
+17.7 | s15_quote | w*1.0>w*1.1 | | | 18.7::w^:You've seen the famous quote
+20.4 | s09_press | w*1.0>w*1.15 | | cameras | 21.0::w^:Nokia's CEO, "in tears"
+24.2 | s15_quote | .5,.35*1.4>.5,.35*1.6 | | | 24.4::w^:"We didn't do anything wrong... & 26.1::yv:...but somehow, we lost."
+27.9 | s15_quote | w*1.2>w*1.0 | | | 28.4::w^:On posters & 30.0::wv:In business seminars
+31.6 | s15_quote | .5,.35*1.2>.5,.35*1.3 | | shake | 32.3::k:NO EVIDENCE
+34.5 | s02_helsinki | w*1.0>w*1.15 | | cameras | 35.2::yBv:IT WAS FILMED
+36.3 | s09_press | w*1.0>w*1.1 | | | 36.6::w^:No such line & 38.1::w^+:No tears
+39.5 | s15_quote | .5,.35*1.5>w*1.0 | | | 40.4::wv:It also gets the lesson backwards
+42.2 | s06_drawer | w*1.0>w*1.15 | | | 42.9::rBv:NOKIA GOT IT WRONG
+44.4 | s06_lab | .65,.35*1.4>.65,.35*1.9 | | | 44.7::wv:It saw the touchscreen first
+46.2 | s08_report | .4,.65*1.2>.4,.65*1.6 | | | 46.4::wv:It understood the iPhone early
+48.4 | s09_coins | w*1.0>w*1.15 | | | 48.7::wv:It still protected its old phones
+50.1 | s12_train | w*1.0>w*1.3 | | shake | 50.8::rBv:TOO LATE
+== 16
+0 | s16_towers | w*1.3>w*1.1 | | | 0.2::yB^:BUT WAIT & 1.3::wv:A twist almost nobody knows
+3.7 | s16_towers | w*1.0>w*1.15 | | burst | 4.0::yBv:NOKIA NEVER DIED
+5.6 | s14_signing | w*1.0>w*1.15 | | | 5.8::w^:Only the phones were sold
+7.5 | s09_coins | .8,.6*1.2>.8,.7*1.6 | | | 8.5::yBv:IT KEPT THE CASH
+9.6 | s04_office92 | w*1.0>w*1.2 | | | 10.1::w^:Just like in 1992 & 12.5::yBv:IT REINVENTED ITSELF
+14.5 | s14_signing | w*1.15>w*1.0 | | | 14.7::yB^:2016 & 17.6::yBv:ALCATEL-LUCENT
+19.0 | s08_archive | w*1.0>w*1.15 | | dust | 20.2::yBv:BELL LABS
+21.6 | s16_towers | w*1.0>w*1.2 | | | 22.4::w^:One of the biggest network builders & 24.1::yBv:ON EARTH
+25.1 | s07_street | w*1.0 | iphonegirl@.28*850~1060 | | 25.6::w>:No Nokia in\nyour pocket?
+27.4 | s16_towers | .45,.3*1.4>.45,.3*1.8 | | | 28.8::wv:Your iPhone may be talking to one
+31.9 | s16_moon | w*1.0>w*1.1 | | dust | 32.6::yB^:NASA & 34.3::wv:The first cell network on the Moon
+36.8 | s16_moon | .6,.5*1.2>w*1.0 | | | 37.1::w^:March 2025 & 40.2::wv:Near the lunar south pole
+41.8 | s16_moon | .62,.5*1.3>.62,.5*1.6 | | shake | 42.4::rBv:TIPPED OVER
+43.5 | s16_moon | w*1.3>w*1.0 | | dark | 44.0::w^:Most of the mission was lost
+46.0 | s16_moon | .27,.65*1.7>.27,.65*2.3 | | | 46.9::yB^:SWITCHED ON & 48.7::wv:for about 25 minutes
+50.3 | s16_moon | w*1.0 | astronaut@.87*760~1000< | | 50.6::w^:Of course it did & 51.9::yBv:IT'S A NOKIA
+52.9 | s02_shelf | .13,.42*1.7>.25,.42*1.7 | | | 53.3::yv:From paper and rubber boots
+54.9 | s09_mountain | w*1.2>w*1.0 | | | 55.4::y>:to a quarter of\na billion phones
+58.1 | s16_moon | w*1.15>w*1.0 | | | 58.6::yBv:TO THE MOON
+60.0 | s02_shelf | w*1.15>w*1.0 | | | 60.9::w^:It survived by letting go & 62.5::yBv:TWICE
+64.1 | s06_drawer | w*1.0>w*1.15 | | | 64.5::w^:The one time it held on...
+66.0 | s07_oldphones | .15,.65*1.7>.3,.65*1.7 | | | 66.1::yBv:TO ITS BUTTONS
+67.1 | s07_oldphones | .15,.3*2.0>.4,.3*2.0 | | | 67.2::yBv:TO ITS SOFTWARE
+68.3 | s05_giant | w*1.0>w*1.15 | | | 68.5::yBv:TO ITS PRIDE
+70.0 | s07_glass | w*1.0>w*1.4 | | | 70.2::w^:Apple only needed & 70.9::yBv:A SHEET OF GLASS
