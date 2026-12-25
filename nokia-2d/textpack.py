@@ -1,6 +1,6 @@
 """Captions as pictures. The caption font belongs to Windows and is not on GitHub's machines, so the PC draws every caption once.
 python textpack.py  ->  textpack.npz (drawn captions and text widths; no font inside)"""
-import json, os, sys
+import io, json, os
 import cv2
 import numpy as np
 FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textpack.npz')
@@ -9,7 +9,7 @@ FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textpack.npz')
 def use(e):
     if os.path.exists(e.FONT) and not os.environ.get('TEXTPACK'):
         return
-    z = np.load(FILE)
+    z = np.load(io.BytesIO(open(FILE, 'rb').read()))       # from memory: on Linux the render workers would share one open file
     names, wide, cache = json.loads(str(z['names'])), json.loads(str(z['wide'])), {}
 
     class Font:
