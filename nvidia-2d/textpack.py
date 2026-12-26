@@ -1,5 +1,5 @@
 """Captions as pictures. The caption font belongs to Windows and is not on GitHub's machines, so the PC draws every caption once.
-python textpack.py [part]  ->  textpack.npz (drawn captions and text widths; no font inside)"""
+python textpack.py [parts]  ->  textpack.npz (drawn captions and text widths; no font inside)"""
 import io, json, os, sys
 import cv2
 import numpy as np
@@ -85,8 +85,8 @@ def record(part):
 if __name__ == '__main__':
     from concurrent.futures import ProcessPoolExecutor
     wide, big, parts = {}, {}, range(1, 17)
-    if sys.argv[1:]:                                 # redo one part, keep the rest
-        z, parts = np.load(FILE), [int(sys.argv[1])]
+    if sys.argv[1:]:                                 # redo some parts, keep the rest
+        z, parts = np.load(FILE), [int(a) for a in sys.argv[1:]]
         wide, big = json.loads(str(z['wide'])), {k: (s, z[f'p{i}']) for k, (i, s) in json.loads(str(z['names'])).items()}
     with ProcessPoolExecutor(3, max_tasks_per_child=1) as ex:
         for w, b in ex.map(record, parts):
