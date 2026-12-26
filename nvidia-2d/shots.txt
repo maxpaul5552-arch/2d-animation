@@ -1,475 +1,475 @@
 # start | picture or drawn kind (cards.py) | camera from > to, or title; items | actors name@x*size~feet, < = mirrored | effects | captions  time::style:text
 # styles: w y r colour, B big, k red stamp, ^ v < > place, + under the one before, s0 s1 = spoken by actor 0 / 1
 == 1
-0 | N025 | w*1.0>w*1.1 | | burst | 0.3::yB^:NOVEMBER 12, 2026
-2.66 | N025 | w*1.0 | jensen_jacket@.3*820~1060 | | 3.0::w>:He leaves his job
-4.6 | N026 | w*1.0>.58,.6*1.6 | | | 4.8::w^:Within hours...
-5.8 | N028 | w*1.0>.5,.35*1.5 | | shake | 6.2::rBv:-$600 BILLION
-7.9 | N028 | .5,.3*1.7>.5,.5*1.2 | | | 8.1::w^:Gone from the stock market
-9.64 | N025 | .5,.7*1.5>.5,.65*2.2 | | | 9.8::yB^:11 DAYS LATER
-11.1 | N094 | w*1.0>w*1.15 | | confetti | 11.3::w^:He walks back in
-13.1 | N094 | w*1.0 | jensen_jacket@.5*860~1060 | confetti,bills | 14.5::yB^:+$950 BILLION
-16.0 | N093 | w*1.0>.5,.4*1.2 | | | 16.3::w^:In one single day
-17.68 | N093 | .75,.2*1.7>.77,.18*2.4 | | flash | 18.0::w^:No American stock & 19.1::yv:had ever done that
-20.74 | N060 | w*1.0 | jensen_jacket@.3*900~1060 | flash | 20.9::yB^:JENSEN HUANG
-22.76 | N027 | w*1.0>.5,.4*1.4 | | | 23.0::yBv:NVIDIA
-24.3 | N119 | w*1.0>.5,.3*1.5 | | | 25.5::yBv:CHATGPT
-26.9 | N119 | .8,.72*1.7>.8,.7*2.1 | | | 27.0::yB^:ROBOTS
-27.94 | N119 | .4,.85*1.9>.42,.85*2.3 | | | 28.0::yB^:CARS
-28.9 | N027 | .5,.4*1.8>w*1.0 | | | 29.4::yB^:THE AI BOOM
-32.26 | N097 | w*1.0>.4,.2*1.8 | | | 33.4::yBv:30 DAYS OF CASH
-35.36 | N069 | w*1.15>.5,.5*1.5 | | | 35.5::rBv:OVERHEATING LAPTOPS
-37.16 | N074 | w*1.0>.3,.6*1.5 | | shake | 37.3::yBv:A RAID AT DAWN
-38.58 | N085 | .5,.4*1.2>.5,.3*1.7 | | | 38.8::yBv:AN ALLEGED SPY
-40.6 | N102 | w*1.0>.5,.5*1.4 | | dust | 40.8::w^:And Nvidia computers... & 42.0::rBv:INSIDE ATTACK DRONES
-44.5 | N032 | w*1.0 | jensen_boy@.62*820~1060 | | 45.2::w^:How did a kid who cleaned toilets...
-47.2 | N027 | .5,.3*1.5>.5,.35*1.1 | | | 48.0::yBv:THE MOST VALUABLE COMPANY
-50.42 | N028 | .5,.6*1.3>.5,.3*1.7 | | shake | 50.6::rBv:NEARLY LOST IN A WEEK?
+0 | T001 | w*1.0>w*1.1 |  | burst | 0.3::yB^:NOVEMBER 12, 2026
+2.66 | T001 | 0.340,0.435*2.01>0.340,0.435*2.31 |  |  | 3.0::wv:He leaves his job
+4.6 | T085 | w*1.0>w*1.1 |  |  | 4.8::w^:Within hours...
+5.8 | T085 | 0.5,0.2*1.94>0.5,0.2*1.66 |  | shake | 6.2::rBv:-$600 BILLION
+7.9 | T085 | 0.495,0.473*2.16>0.495,0.473*2.48 |  |  | 8.1::w^:Gone from the stock market
+9.64 | T002 | w*1.0>w*1.1 |  |  | 9.8::yB^:11 DAYS LATER
+11.1 | T091 | w*1.0>w*1.1 |  | confetti | 11.3::w^:He walks back in
+13.1 | T091 | 0.500,0.543*2.16>0.500,0.543*2.48 |  | confetti,bills | 14.5::yB^:+$950 BILLION
+16.0 | T002 | 0.5,0.35*1.62>0.5,0.35*1.38 |  |  | 16.3::w^:In one single day
+17.68 | T060 | w*1.0>w*1.1 |  | flash | 18.0::w^:No American stock & 19.1::yv:had ever done that
+20.74 | T003 | w*1.0>w*1.1 |  | flash | 20.9::yB^:JENSEN HUANG
+22.76 | T003 | 0.41,0.48*2.81>0.41,0.48*2.39 |  |  | 23.0::yBv:NVIDIA
+24.3 | T004 | w*1.0>w*1.1 |  |  | 25.5::yBv:CHATGPT
+26.9 | T004 | 0.2,0.72*2.16>0.2,0.72*1.84 |  |  | 27.0::yB^:ROBOTS
+27.94 | T004 | 0.65,0.62*1.75>0.65,0.62*2.05 |  |  | 28.0::yB^:CARS
+28.9 | T004 | 0.4,0.45*1.51>0.4,0.45*1.29 |  |  | 29.4::yB^:THE AI BOOM
+32.26 | T032 | w*1.0>w*1.1 |  |  | 33.4::yBv:30 DAYS OF CASH
+35.36 | T062 | w*1.0>w*1.1 |  |  | 35.5::rBv:OVERHEATING LAPTOPS
+37.16 | T067 | w*1.0>w*1.1 |  | shake | 37.3::yBv:A RAID AT DAWN
+38.58 | T005 | w*1.0>w*1.1 |  |  | 38.8::yBv:AN ALLEGED SPY
+40.6 | T099 | w*1.0>w*1.1 |  | dust | 40.8::w^:And Nvidia computers... & 42.0::rBv:INSIDE ATTACK DRONES
+44.5 | T006 | w*1.0>w*1.1 |  |  | 45.2::w^:How did a kid who cleaned toilets...
+47.2 | T006 | 0.75,0.5*1.84>0.75,0.5*1.56 |  |  | 48.0::yBv:THE MOST VALUABLE COMPANY
+50.42 | T005 | 0.5,0.45*2.16>0.5,0.45*1.84 |  | shake | 50.6::rBv:NEARLY LOST IN A WEEK?
 == 2
-0 | N030 | w*1.15>w*1.0 | | burst | 0.7::yB^:MEET YOUNG JENSEN
+0 | T007 | w*1.0>w*1.1 |  | burst | 0.7::yB^:MEET YOUNG JENSEN
 1.95 | MAP | home; 2.4~pin~Taiwan~Taiwan~l; 4.4~pin~Thailand~Thailand~r | | |
-5.28 | N030 | w*1.0 | jensen_boy@.25*800~1050 | | 5.5::yB^:AGE 9
-6.54 | N030 | .53,.8*1.4>.53,.8*2.0 | | | 6.9::w^:Sent away with his brother
-8.2 | N030 | .7,.4*1.3>.78,.35*1.8 | | speed | 8.6::w^:To an uncle in America
-10.26 | N031 | w*1.0>w*1.15 | | | 11.0::w^:A nice boarding school & 12.2::yBv:IN KENTUCKY
-13.48 | N031 | .5,.3*1.6>.5,.3*2.3 | | shake | 13.6::rBv:SLIGHT MISTAKE
-15.12 | N031 | .6,.65*1.6>.75,.65*1.6 | | | 15.3::w^:Oneida Baptist Institute & 17.2::yBv:FOR TROUBLED KIDS
-19.14 | N032 | w*1.0>.75,.5*1.3 | | | 19.4::w^:Every student has a job
-21.2 | N032 | w*1.0 | jensen_boy@.6*820~1060 | | 21.7::yB^:HIS: THE TOILETS
-23.18 | N033 | w*1.0 | roommate@.68*900~1060< | | 23.4::yB^:ROOMMATE, AGE 17
-24.88 | N033 | .5,.5*1.5 | roommate@.5*1450~1400< | | 25.0::w^:Tattoos and knife scars
-27.14 | N033 | .8,.7*1.5>.84,.72*2.2 | | | 27.3::rBv:HE CAN'T READ
-28.42 | N033 | w*1.0 | jensen_boy@.3*800~1060 roommate@.7*900~1060< | | 28.9::w^:So they make a deal
-30.26 | N033 | .3,.5*1.5 | jensen_boy@.5*1350~1330 | | 30.3::s0:I teach you\nto read.
-31.7 | N033 | .7,.5*1.5 | roommate@.5*1450~1400< | | 31.8::s0:And I teach you\nto bench press.
-33.9 | N033 | .3,.5*1.5 | jensen_boy@.5*1350~1330 | | 34.0::s0:Am I going\nto need that?
-35.5 | N033 | w*1.0 | jensen_boy@.3*800~1060 roommate@.7*900~1060< | | 35.6::s1:Here? Yes.
-37.12 | N033 | .4,.6*1.4>.42,.6*2.0 | | dust | 37.4::w^:Push-ups, every night & 39.2::yBv:FOR YEARS
+5.28 | T007 | 0.270,0.533*2.16>0.270,0.533*2.48 |  |  | 5.5::yB^:AGE 9
+6.54 | T007 | 0.4,0.6*1.56>0.4,0.6*1.84 |  |  | 6.9::w^:Sent away with his brother
+8.2 | T007 | 0.12,0.35*2.05>0.12,0.35*1.75 |  | speed | 8.6::w^:To an uncle in America
+10.26 | T008 | w*1.0>w*1.1 |  |  | 11.0::w^:A nice boarding school & 12.2::yBv:IN KENTUCKY
+13.48 | T008 | 0.2,0.4*1.62>0.2,0.4*1.38 |  | shake | 13.6::rBv:SLIGHT MISTAKE
+15.12 | T008 | 0.820,0.173*2.16>0.820,0.173*2.48 |  |  | 15.3::w^:Oneida Baptist Institute & 17.2::yBv:FOR TROUBLED KIDS
+19.14 | T009 | w*1.0>w*1.1 |  |  | 19.4::w^:Every student has a job
+21.2 | T009 | 0.620,0.343*2.16>0.620,0.343*2.48 |  |  | 21.7::yB^:HIS: THE TOILETS
+23.18 | T010 | w*1.0>w*1.1 |  |  | 23.4::yB^:ROOMMATE, AGE 17
+24.88 | T010 | 0.645,0.229*2.01>0.645,0.229*2.31 |  |  | 25.0::w^:Tattoos and knife scars
+27.14 | T012 | w*1.0>w*1.1 |  |  | 27.3::rBv:HE CAN'T READ
+28.42 | T010 | w*1.0>w*1.1 |  |  | 28.9::w^:So they make a deal
+30.26 | T010 | 0.465,0.510*1.55 | talk@T010L |  | 30.3::s0:I teach you\nto read.
+31.7 | T012 | 0.600,0.390*1.55 | talk@T012R |  | 31.8::s0:And I teach you\nto bench press.
+33.9 | T010 | 0.465,0.510*1.55 | talk@T010L |  | 34.0::s0:Am I going\nto need that?
+35.5 | T010 | w*1 | talk@T010R |  | 35.6::s0:Here? Yes.
+37.12 | T011 | w*1.0>w*1.1 |  | dust | 37.4::w^:Push-ups, every night & 39.2::yBv:FOR YEARS
 40.56 | MAP | usa; 40.7~pin~Kentucky~Kentucky~l; 41.0~route~Kentucky~Oregon~1.0; 41.8~pin~Oregon~Oregon~r | | |
-42.9 | N034 | w*1.0 | jensen_teen@.3*860~1060 | | 43.2::yB^:AGE 15
-44.6 | N035 | w*1.0>.3,.5*1.4 | | | 45.0::w^:His first real job & 46.4::yBv:DENNY'S
-47.62 | N034 | .75,.55*1.4>.8,.6*1.9 | | | 47.7::yBv:DISHWASHER
-48.76 | N034 | w*1.0 | jensen_teen@.35*860~1060 | | 48.9::w^:Then busboy... & 49.8::yBv:THEN WAITER
-50.84 | N034 | .65,.4*1.9>.65,.25*1.6 | | burst | 52.0::yBv:BEST DISHWASHER EVER
-54.96 | N034 | w*1.0 | jensen_teen@.4*860~1060 | | 55.5::w^:Never left empty-handed & 57.4::w^+:never came back empty-handed
-59.48 | N035 | w*1.0>.3,.6*1.4 | | | 59.6::w^:Remember that restaurant & 61.2::yBv:WE'RE GOING BACK
+42.9 | T013 | w*1.0>w*1.1 |  |  | 43.2::yB^:AGE 15
+44.6 | T014 | w*1.0>w*1.1 |  |  | 45.0::w^:His first real job & 46.4::yBv:DENNY'S
+47.62 | T013 | 0.3,0.4*1.73>0.3,0.4*1.47 |  |  | 47.7::yBv:DISHWASHER
+48.76 | T014 | 0.340,0.279*2.01>0.340,0.279*2.31 |  |  | 48.9::w^:Then busboy... & 49.8::yBv:THEN WAITER
+50.84 | T013 | 0.635,0.400*2.16>0.635,0.400*2.48 |  | burst | 52.0::yBv:BEST DISHWASHER EVER
+54.96 | T014 | 0.35,0.5*1.29>0.35,0.5*1.51 |  |  | 55.5::w^:Never left empty-handed & 57.4::w^+:never came back empty-handed
+59.48 | T015 | w*1.0>w*1.1 |  |  | 59.6::w^:Remember that restaurant & 61.2::yBv:WE'RE GOING BACK
 == 3
-0 | N035 | .35,.5*1.3>w*1.0 | | | 0.2::w^:San Jose, California & 1.9::yBv:1993
-3.4 | N036 | w*1.0 | jensen_founder@.78*880~1060< | | 3.6::yB^:JENSEN, AGE 30
-5.16 | N036 | .35,.3*1.3>.35,.28*1.8 | | | 5.4::w^:An engineer & 6.0::w^+:a wife, two kids, a good job
-8.72 | N036 | w*1.0 | cofounder_tall@.55*860~1060 cofounder_glasses@.85*860~1060< | | 8.9::w^:He keeps meeting two friends
-10.4 | N036 | .7,.5*1.4 | cofounder_tall@.5*1300~1330 | | 10.6::yBv:CHRIS MALACHOWSKY
-11.75 | N036 | .9,.5*1.4 | cofounder_glasses@.5*1300~1330< | | 11.9::yBv:CURTIS PRIEM
-13.12 | N035 | .5,.4*1.2>.8,.55*1.6 | | speed | 13.3::w^:At a Denny's off the highway
-14.72 | N037 | w*1.2>w*1.0 | | | 14.8::w^:Cheap. Quiet. & 17.0::yBv:ENDLESS COFFEE
-18.84 | N035 | .37,.55*1.8>.37,.55*2.6 | | shake | 19.9::rBv:BULLET HOLES
-21.38 | N037 | .8,.35*1.4>.85,.35*1.9 | | | 21.6::w^:A simple idea... & 23.0::yBv:SLIGHTLY INSANE
-24.04 | N041 | w*1.0>.5,.4*1.3 | | | 24.3::w^:Computers will need & 26.4::yBv:3D GRAPHICS
-28.36 | N041 | .52,.35*1.7>.5,.3*2.2 | | burst | 28.5::yBv:FOR VIDEO GAMES
-29.92 | N036 | w*1.0 | cofounder_tall@.5*840~1060 jensen_founder@.7*840~1060 cofounder_glasses@.88*840~1060< | | 30.2::w^:Somebody has to build the chip
-31.96 | N036 | .8,.4*1.5 | waitress@.5*1450~1400< | | 32.0::s0:Are you three\nordering food?
-33.6 | N036 | .4,.4*1.4 | jensen_founder@.5*1400~1370 | | 33.7::s0:We're starting\na company.
-35.1 | N036 | w*1.0 | jensen_founder@.45*860~1060 waitress@.84*860~1060< | | 35.2::s1:So... more coffee.
-36.9 | N037 | .5,.75*1.4>.5,.75*2.0 | | bills | 37.2::yBv:$40,000 TO START
-39.46 | N041 | .2,.85*1.8>.4,.85*1.6 | | | 39.7::w^:They need a name
-41.38 | N041 | .5,.8*1.6>.6,.8*2.0 | | | 42.3::w^:Files marked... & 43.0::yBv:"NV", NEXT VERSION
-45.2 | N038 | w*1.0>.6,.4*1.2 | | | 46.2::yBv:NVISION?
-47.1 | N038 | .4,.6*1.4>.37,.62*2.2 | | shake | 47.3::k:TOO LATE
-48.12 | N038 | .37,.62*2.0>w*1.0 | | | 48.3::w^:A toilet paper maker had it
-50.62 | N032 | .1,.7*1.9>.2,.6*1.4 | | | 50.9::yBv:TOILETS. AGAIN.
-52.38 | N039 | w*1.0>w*1.15 | | dust | 54.3::w^:The Latin word for envy
-56.64 | N039 | .67,.37*1.6>.67,.37*2.3 | | | 56.8::yBv:INVIDIA
-57.7 | N039 | .67,.37*2.2>.6,.4*1.4 | | burst | 57.9::w^:Drop one letter & 59.2::yBv:NVIDIA
-60.52 | N087 | w*1.0 | mother@.3*860~1060 jensen_founder@.68*860~1060< | | 61.0::w^:His mother hears the plan
-62.7 | N087 | .3,.4*1.5 | mother@.5*1450~1400 | | 63.9::yBv:"GO GET A JOB!"
-65.7 | N040 | w*1.0>.7,.5*1.25 | | | 66.7::yBv:INVESTORS
-68.08 | N040 | w*1.0 | old_investor@.3*900~1060 | | 69.4::y>:DON VALENTINE & 70.9::w>+:of Sequoia
-72.0 | N040 | .5,.4*1.5 | old_investor@.5*1450~1400 | | 72.1::w^:He doesn't love the pitch
-73.32 | N040 | .55,.25*1.5>.75,.3*1.6 | | | 73.8::w^:But a man he trusts & 75.0::yv:swears by Jensen
-76.16 | N040 | w*1.0 | old_investor@.27*880~1060 jensen_founder@.73*860~1060< | bills | 77.6::yB^:HE GETS THE MONEY
-79.54 | N040 | .5,.4*1.5 | old_investor@.5*1500~1420 | | 79.7::w^:"If you lose my money..." & 81.8::rBv:"...I'LL KILL YOU"
-83.02 | N042 | w*1.15>w*1.0 | | | 83.2::w^:Now, build a chip & 85.0::yBv:THAT WORKS
+0 | T015 | w*1.14>w*1.02 |  |  | 0.2::w^:San Jose, California & 1.9::yBv:1993
+3.4 | T015 | 0.610,0.329*2.01>0.610,0.329*2.31 |  |  | 3.6::yB^:JENSEN, AGE 30
+5.16 | T023 | 0.260,0.433*2.16>0.260,0.433*2.48 |  |  | 5.4::w^:An engineer & 6.0::w^+:a wife, two kids, a good job
+8.72 | T015 | 0.4,0.45*1.62>0.4,0.45*1.38 |  |  | 8.9::w^:He keeps meeting two friends
+10.4 | T016 | 0.205,0.495*2.01>0.205,0.495*2.31 |  |  | 10.6::yBv:CHRIS MALACHOWSKY
+11.75 | T016 | 0.800,0.490*1.88>0.800,0.490*2.16 |  |  | 11.9::yBv:CURTIS PRIEM
+13.12 | T015 | 0.8,0.4*1.66>0.8,0.4*1.94 |  | speed | 13.3::w^:At a Denny's off the highway
+14.72 | T016 | w*1.0>w*1.1 |  |  | 14.8::w^:Cheap. Quiet. & 17.0::yBv:ENDLESS COFFEE
+18.84 | T015 | 0.93,0.45*2.38>0.93,0.45*2.02 |  | shake | 19.9::rBv:BULLET HOLES
+21.38 | T016 | 0.5,0.7*1.94>0.5,0.7*1.66 |  |  | 21.6::w^:A simple idea... & 23.0::yBv:SLIGHTLY INSANE
+24.04 | T034 | w*1.0>w*1.1 |  |  | 24.3::w^:Computers will need & 26.4::yBv:3D GRAPHICS
+28.36 | T034 | 0.7,0.4*1.84>0.7,0.4*1.56 |  | burst | 28.5::yBv:FOR VIDEO GAMES
+29.92 | T023 | w*1.14>w*1.02 |  |  | 30.2::w^:Somebody has to build the chip
+31.96 | T018 | w*1 | talk@T018L |  | 32.0::s0:Are you three\nordering food?
+33.6 | T017 | 0.400,0.430*1.55 | talk@T017L |  | 33.7::s0:We're starting\na company.
+35.1 | T017 | w*1 | talk@T017R |  | 35.2::s0:So... more coffee.
+36.9 | T023 | 0.5,0.7*1.56>0.5,0.7*1.84 |  | bills | 37.2::yBv:$40,000 TO START
+39.46 | T020 | w*1.0>w*1.1 |  |  | 39.7::w^:They need a name
+41.38 | T020 | 0.740,0.309*2.01>0.740,0.309*2.31 |  |  | 42.3::w^:Files marked... & 43.0::yBv:"NV", NEXT VERSION
+45.2 | T019 | w*1.0>w*1.1 |  |  | 46.2::yBv:NVISION?
+47.1 | T019 | 0.750,0.440*2.16>0.750,0.440*2.48 |  | shake | 47.3::k:TOO LATE
+48.12 | T019 | 0.3,0.5*1.38>0.3,0.5*1.62 |  |  | 48.3::w^:A toilet paper maker had it
+50.62 | T009 | w*1.0>w*1.1 |  |  | 50.9::yBv:TOILETS. AGAIN.
+52.38 | T020 | 0.5,0.6*1.38>0.5,0.6*1.62 |  | dust | 54.3::w^:The Latin word for envy
+56.64 | T020 | 0.5,0.68*2.16>0.5,0.68*1.84 |  |  | 56.8::yBv:INVIDIA
+57.7 | T020 | 0.300,0.299*2.01>0.300,0.299*2.31 |  | burst | 57.9::w^:Drop one letter & 59.2::yBv:NVIDIA
+60.52 | T021 | w*1.0>w*1.1 |  |  | 61.0::w^:His mother hears the plan
+62.7 | T021 | 0.325,0.380*1.88>0.325,0.380*2.16 |  |  | 63.9::yBv:"GO GET A JOB!"
+65.7 | T022 | w*1.0>w*1.1 |  |  | 66.7::yBv:INVESTORS
+68.08 | T022 | 0.320,0.400*2.16>0.320,0.400*2.48 |  |  | 69.4::yv:DON VALENTINE & 70.9::wv+:of Sequoia
+72.0 | T022 | 0.4,0.4*1.38>0.4,0.4*1.62 |  |  | 72.1::w^:He doesn't love the pitch
+73.32 | T022 | 0.740,0.269*2.01>0.740,0.269*2.31 |  |  | 73.8::w^:But a man he trusts & 75.0::yv:swears by Jensen
+76.16 | T022 | 0.4,0.45*1.24>0.4,0.45*1.46 |  | bills | 77.6::yB^:HE GETS THE MONEY
+79.54 | T022 | 0.320,0.273*2.16>0.320,0.273*2.48 |  |  | 79.7::w^:"If you lose my money..." & 81.8::rBv:"...I'LL KILL YOU"
+83.02 | T024 | w*1.0>w*1.1 |  |  | 83.2::w^:Now, build a chip & 85.0::yBv:THAT WORKS
 == 4
-0 | N042 | .5,.5*1.6>.5,.45*2.0 | | shake | 0.1::k:IT DIDN'T
-1.3 | N042 | .4,.6*1.5>w*1.0 | | | 1.5::w^:Nvidia's first chip & 2.8::yBv:THE NV1
-3.9 | N042 | .5,.4*1.2>.5,.4*1.7 | | | 4.4::yB^:1995
-6.06 | N041 | .52,.35*1.4>.5,.35*2.0 | | | 6.3::w^:3D worlds built from & 7.9::yBv:FOUR-SIDED SHAPES
-9.82 | N043 | w*1.2>w*1.0 | | | 10.4::w^:Microsoft picks its own standard
-12.98 | N043 | .4,.55*1.4>.55,.6*1.9 | | | 14.1::yBv:TRIANGLES
-15.3 | N043 | .3,.5*1.6>w*1.0 | | speed | 15.6::w^:The whole industry follows
-17.98 | N043 | .72,.7*1.6>.75,.72*2.3 | | shake | 18.2::rBv:THE WRONG SHAPE
-20.26 | N044 | w*1.0>w*1.15 | | | 20.4::w^:And it gets worse & 23.4::yBv:A CONTRACT WITH SEGA
-24.56 | N044 | .55,.45*1.5>.62,.45*2.2 | | | 25.6::w^:Graphics for its next console
-27.48 | N042 | .5,.45*1.7>.5,.45*2.3 | | | 27.8::rBv:SAME WRONG IDEA
-29.6 | N046 | w*1.0>w*1.15 | | | 29.9::w^:Finish the job? & 31.8::rBv:HOPELESSLY BEHIND
-33.6 | N046 | .4,.5*1.6>.35,.5*2.0 | | | 33.8::w^:Quit? & 35.0::rBv:OUT OF MONEY
-36.22 | N044 | w*1.0 | jensen_founder@.25*860~1060 console_boss@.75*860~1060< | | 36.8::w^:He goes to see Sega's boss & 38.8::y^+:SHOICHIRO IRIMAJIRI
-40.34 | N044 | .3,.3*1.4>w*1.0 | | | 41.0::w^:Almost nobody does this in business
-43.58 | N044 | .3,.5*1.5 | jensen_founder@.5*1450~1400 | burst | 43.7::yBv:HE TELLS THE TRUTH
-44.92 | N044 | w*1.0 | jensen_founder@.26*880~1060 console_boss@.74*880~1060< | | 45.0::s0:Our design is wrong. & 46.5::s0:You should find\nanother partner.
-48.38 | N044 | .7,.5*1.5 | console_boss@.5*1400~1370< | | 48.4::s0:I see. & 49.4::s0:And what do you\nwant from us?
-51.38 | N044 | .3,.5*1.5 | jensen_founder@.5*1450~1400 | | 51.4::s0:We need you\nto pay us anyway.
-53.64 | N044 | w*1.0 | jensen_founder@.26*880~1060 console_boss@.74*880~1060< | | 53.7::s1:That is a very\nunusual sales pitch.
-56.4 | N045 | w*1.0>w*1.15 | | rain | 57.4::yB^:IT WORKED
-58.6 | N045 | .42,.3*1.5>.42,.3*2.1 | | rain,bills | 59.7::yBv:$5 MILLION
-60.92 | N045 | .68,.65*1.5>.68,.65*1.9 | | rain | 61.9::w^:Nvidia can live & 62.8::yBv:6 MORE MONTHS
-65.06 | N046 | w*1.0 | jensen_founder@.5*840~1060 | | 65.8::rB^:STAFF CUT TO THE BONE
-67.22 | N046 | .37,.65*1.7>.5,.5*1.3 | | | 67.5::w^:Old design: out & 69.2::yBv:TRIANGLES: IN
-70.78 | N047 | .4,.4*1.3>w*1.0 | | | 71.9::rBv:NO TIME FOR TESTS
-73.04 | N047 | .4,.3*1.7>.4,.3*2.1 | | | 74.8::w^:Tried only in a simulator
-75.9 | N047 | .4,.35*2.2>.4,.4*2.6 | | | 76.0::yBv:FINGERS CROSSED
-77.26 | N047 | .4,.35*1.5>.55,.8*1.6 | | speed | 78.0::w^:Straight to the factory
-79.56 | N048 | w*1.0>w*1.12 | | burst | 79.9::yB^:1997 & 81.6::yBv:RIVA 128
-83.76 | N048 | .5,.3*1.5>.55,.25*1.9 | | bills | 84.1::yBv:1 MILLION SOLD & 85.6::w^:in about four months
-86.84 | N046 | .7,.45*1.5>w*1.0 | | | 87.1::w^:For years afterward
-89.4 | N046 | w*1.0 | jensen_founder@.3*880~1060 | | 89.6::w^:Every meeting, the same line
-92.28 | N097 | .45,.2*1.5>.42,.15*2.3 | | shake | 92.5::w^:"We are 30 days & 93.6::rBv:FROM GOING BUST"
+0 | T024 | w*1.14>w*1.02 |  | shake | 0.1::k:IT DIDN'T
+1.3 | T024 | 0.45,0.6*1.56>0.45,0.6*1.84 |  |  | 1.5::w^:Nvidia's first chip & 2.8::yBv:THE NV1
+3.9 | T024 | 0.295,0.329*2.01>0.295,0.329*2.31 |  |  | 4.4::yB^:1995
+6.06 | T024 | 0.5,0.7*1.93>0.5,0.7*2.27 |  |  | 6.3::w^:3D worlds built from & 7.9::yBv:FOUR-SIDED SHAPES
+9.82 | T025 | w*1.0>w*1.1 |  |  | 10.4::w^:Microsoft picks its own standard
+12.98 | T025 | 0.15,0.6*1.84>0.15,0.6*1.56 |  |  | 14.1::yBv:TRIANGLES
+15.3 | T025 | 0.275,0.273*2.16>0.275,0.273*2.48 |  | speed | 15.6::w^:The whole industry follows
+17.98 | T025 | 0.85,0.6*1.94>0.85,0.6*1.66 |  | shake | 18.2::rBv:THE WRONG SHAPE
+20.26 | T028 | w*1.0>w*1.1 |  |  | 20.4::w^:And it gets worse & 23.4::yBv:A CONTRACT WITH SEGA
+24.56 | T027 | w*1.0>w*1.1 |  |  | 25.6::w^:Graphics for its next console
+27.48 | T024 | 0.840,0.450*2.16>0.840,0.450*2.48 |  |  | 27.8::rBv:SAME WRONG IDEA
+29.6 | T026 | w*1.0>w*1.1 |  |  | 29.9::w^:Finish the job? & 31.8::rBv:HOPELESSLY BEHIND
+33.6 | T026 | 0.500,0.363*2.16>0.500,0.363*2.48 |  |  | 33.8::w^:Quit? & 35.0::rBv:OUT OF MONEY
+36.22 | T027 | w*1.14>w*1.02 |  |  | 36.8::w^:He goes to see Sega's boss & 38.8::y^+:SHOICHIRO IRIMAJIRI
+40.34 | T027 | 0.5,0.6*1.38>0.5,0.6*1.62 |  |  | 41.0::w^:Almost nobody does this in business
+43.58 | T027 | 0.370,0.430*2.16>0.370,0.430*2.48 |  | burst | 43.7::yBv:HE TELLS THE TRUTH
+44.92 | T027 | w*1 | talk@T027L |  | 45.0::s0:Our design is wrong. & 46.5::s0:You should find\nanother partner.
+48.38 | T028 | w*1 | talk@T028L |  | 48.4::s0:I see. & 49.4::s0:And what do you\nwant from us?
+51.38 | T027 | 0.470,0.410*1.55 | talk@T027L |  | 51.4::s0:We need you\nto pay us anyway.
+53.64 | T027 | w*1 | talk@T027R |  | 53.7::s0:That is a very\nunusual sales pitch.
+56.4 | T029 | w*1.0>w*1.1 |  | rain | 57.4::yB^:IT WORKED
+58.6 | T029 | 0.780,0.420*2.16>0.780,0.420*2.48 |  | rain,bills | 59.7::yBv:$5 MILLION
+60.92 | T029 | 0.375,0.403*2.16>0.375,0.403*2.48 |  | rain | 61.9::w^:Nvidia can live & 62.8::yBv:6 MORE MONTHS
+65.06 | T030 | w*1.0>w*1.1 |  |  | 65.8::rB^:STAFF CUT TO THE BONE
+67.22 | T030 | 0.375,0.323*2.16>0.375,0.323*2.48 |  |  | 67.5::w^:Old design: out & 69.2::yBv:TRIANGLES: IN
+70.78 | T031 | w*1.0>w*1.1 |  |  | 71.9::rBv:NO TIME FOR TESTS
+73.04 | T031 | 0.165,0.493*2.16>0.165,0.493*2.48 |  |  | 74.8::w^:Tried only in a simulator
+75.9 | T031 | 0.75,0.35*1.84>0.75,0.35*2.16 |  |  | 76.0::yBv:FINGERS CROSSED
+77.26 | T031 | 0.8,0.5*1.84>0.8,0.5*1.56 |  | speed | 78.0::w^:Straight to the factory
+79.56 | T033 | w*1.0>w*1.1 |  | burst | 79.9::yB^:1997 & 81.6::yBv:RIVA 128
+83.76 | T033 | 0.65,0.6*1.94>0.65,0.6*1.66 |  | bills | 84.1::yBv:1 MILLION SOLD & 85.6::w^:in about four months
+86.84 | T032 | w*1.14>w*1.02 |  |  | 87.1::w^:For years afterward
+89.4 | T032 | 0.160,0.283*2.16>0.160,0.283*2.48 |  |  | 89.6::w^:Every meeting, the same line
+92.28 | T032 | 0.38,0.5*2.05>0.38,0.5*1.75 |  | shake | 92.5::w^:"We are 30 days & 93.6::rBv:FROM GOING BUST"
 == 5
-0 | N093 | w*1.0>.75,.2*1.5 | | confetti | 0.2::yB^:1999 & 1.6::yBv:ON THE STOCK MARKET
-3.36 | N049 | w*1.0>.5,.5*1.25 | | | 4.5::yBv:GEFORCE 256
-6.66 | N049 | .5,.2*1.6>.5,.22*2.0 | | burst | 7.2::wv:A brand new title
-9.12 | N049 | .5,.55*1.5>.5,.55*2.0 | | | 9.3::w^:The world's first & 10.6::yBv:GPU
-11.32 | N049 | .5,.55*2.0>w*1.0 | | | 11.5::w^:Graphics Processing Unit
-13.5 | N049 | w*1.0 | jensen_founder@.16*820~1060 | | 13.7::yBv:MOSTLY MARKETING
-15.4 | N049 | .5,.3*1.5>.5,.45*1.1 | | burst | 16.4::yBv:A VERY SUCCESSFUL LABEL
-19.62 | N050 | w*1.0>.3,.4*1.4 | | | 19.8::yBv:GAMERS FALL IN LOVE
-21.84 | N050 | .75,.85*1.6>.72,.87*2.2 | | | 22.3::w^:Microsoft picks Nvidia & 23.6::yBv:THE FIRST XBOX
-24.62 | N051 | w*1.15>w*1.0 | | dust | 25.0::yB^:3DFX & 26.8::wv:It once ruled the market
-28.06 | N051 | .3,.4*1.6>.5,.45*1.4 | | dust,shake | 28.3::rBv:COLLAPSED
-29.6 | N051 | .52,.28*1.6>.53,.28*2.4 | | | 30.0::w^:Its key technology & 31.2::yBv:SOLD TO NVIDIA
+0 | T038 | w*1.0>w*1.1 |  | confetti | 0.2::yB^:1999 & 1.6::yBv:ON THE STOCK MARKET
+3.36 | T033 | w*1.0>w*1.1 |  |  | 4.5::yBv:GEFORCE 256
+6.66 | T033 | 0.410,0.340*2.16>0.410,0.340*2.48 |  | burst | 7.2::wv:A brand new title
+9.12 | T033 | 0.64,0.55*1.84>0.64,0.55*2.16 |  |  | 9.3::w^:The world's first & 10.6::yBv:GPU
+11.32 | T033 | 0.5,0.5*1.40>0.5,0.5*1.20 |  |  | 11.5::w^:Graphics Processing Unit
+13.5 | T033 | 0.4,0.45*1.47>0.4,0.45*1.73 |  |  | 13.7::yBv:MOSTLY MARKETING
+15.4 | T038 | 0.420,0.530*2.16>0.420,0.530*2.48 |  | burst | 16.4::yBv:A VERY SUCCESSFUL LABEL
+19.62 | T034 | w*1.0>w*1.1 |  |  | 19.8::yBv:GAMERS FALL IN LOVE
+21.84 | T034 | 0.25,0.7*1.73>0.25,0.7*1.47 |  |  | 22.3::w^:Microsoft picks Nvidia & 23.6::yBv:THE FIRST XBOX
+24.62 | T035 | w*1.0>w*1.1 |  | dust | 25.0::yB^:3DFX & 26.8::wv:It once ruled the market
+28.06 | T035 | 0.4,0.6*1.62>0.4,0.6*1.38 |  | dust,shake | 28.3::rBv:COLLAPSED
+29.6 | T035 | 0.515,0.293*2.16>0.515,0.293*2.48 |  |  | 30.0::w^:Its key technology & 31.2::yBv:SOLD TO NVIDIA
 32.3 | LINE | Nvidia's share price; 32.3~~0~.1; 33.0~~.5~.35; 33.7~$100~.95~.8 | | |
-34.8 | N052 | w*1.0 | jensen_founder@.3*860~1060 | | 34.9::w^:He keeps a promise
-36.68 | N052 | .35,.45*1.4>.75,.5*1.6 | | | 37.0::w^:The company logo... & 38.0::yBv:ON HIS ARM
-39.36 | N052 | w*1.0 | jensen_founder@.27*880~1060 tattooist@.73*880~1060< | | 39.4::s1:Does it hurt?
-40.34 | N052 | .35,.5*1.5 | jensen_founder@.5*1450~1400 | | 40.4::s0:No. These are\ntears of joy.
-43.0 | N052 | .7,.5*1.5 | tattooist@.5*1450~1400< | | 43.1::s0:You're gripping\nmy leg.
-44.7 | N052 | .37,.55*1.6>.37,.55*2.1 | | | 45.7::yBv:HE CRIED LIKE A BABY
-47.64 | N052 | w*1.0 | jensen_founder@.55*860~1060 | | 47.8::rB^:NEVER AGAIN
+34.8 | T036 | w*1.0>w*1.1 |  |  | 34.9::w^:He keeps a promise
+36.68 | T036 | 0.5,0.45*1.94>0.5,0.45*1.66 |  |  | 37.0::w^:The company logo... & 38.0::yBv:ON HIS ARM
+39.36 | T036 | w*1 | talk@T036R |  | 39.4::s0:Does it hurt?
+40.34 | T036 | 0.445,0.380*1.55 | talk@T036L |  | 40.4::s0:No. These are\ntears of joy.
+43.0 | T037 | w*1 | talk@T037L |  | 43.1::s0:You're gripping\nmy leg.
+44.7 | T036 | 0.4,0.5*1.47>0.4,0.5*1.73 |  |  | 45.7::yBv:HE CRIED LIKE A BABY
+47.64 | T036 | w*1.14>w*1.02 |  |  | 47.8::rB^:NEVER AGAIN
 == 6
-0 | N027 | .5,.4*1.2>.5,.4*1.7 | | | 1.0::w^:What Jensen saw & 2.2::yBv:BEFORE THE OTHERS
-4.2 | N053 | w*1.15>w*1.0 | | | 4.4::w^:An ordinary processor & 5.8::yBv:THE CPU
-6.9 | N053 | .5,.55*1.6>.5,.5*2.0 | | | 7.4::w^:A handful of professors
-9.68 | N053 | .5,.65*2.0>.3,.6*1.7 | | | 10.0::w^:One hard problem & 12.0::yBv:STEP BY STEP
-13.62 | N054 | w*1.0>.5,.7*1.4 | | | 13.8::yB^:THE GPU & 14.9::wv:Thousands of schoolchildren
-16.4 | N054 | .3,.85*2.2>.7,.85*2.2 | | | 16.9::w^:Tiny sums & 18.0::yBv:ALL AT ONCE
-19.22 | N054 | .55,.38*2.2>w*1.0 | | | 20.5::yBv:MILLIONS OF PIXELS
-22.14 | N055 | w*1.15>w*1.0 | | | 22.4::w^:But also perfect for & 23.3::yBv:SCIENCE
-24.5 | N055 | .41,.44*2.0>.41,.44*2.3 | | | 24.6::yBv:WEATHER
-25.38 | N055 | .49,.58*2.0>.5,.56*2.4 | | | 25.5::yBv:MEDICINE
-26.5 | N055 | .68,.5*1.8>w*1.0 | | | 26.8::w^:Anything you can chop up
-29.42 | N060 | w*1.0 | jensen_jacket@.3*900~1060 | flash | 29.7::yB^:2006
-31.0 | N060 | .5,.5*1.4 | jensen_jacket@.5*1400~1370 | | 32.0::yBv:CUDA
-33.16 | N050 | .25,.35*1.8>.3,.4*1.3 | | | 34.4::w^:Gaming chips...
-36.2 | N055 | w*1.0>.5,.5*1.3 | | | 36.4::yBv:ANY CALCULATION
-38.14 | N048 | .55,.3*1.7>w*1.0 | | | 39.0::w^:In all its ordinary chips
-40.78 | N050 | w*1.0>.3,.35*1.6 | | | 41.4::yBv:EVEN FOR TEENAGERS
-43.38 | N056 | w*1.0 | wall_street@.27*900~1060 jensen_jacket@.73*900~1060< | | 43.4::s0:What does it cost?
-44.62 | N056 | .7,.5*1.5 | jensen_jacket@.5*1450~1400< | | 44.7::s0:A fortune.
-45.6 | N056 | .3,.5*1.5 | wall_street@.5*1450~1400 | | 45.7::s0:And who's\nasking for it?
-47.14 | N056 | w*1.0 | wall_street@.27*900~1060 jensen_jacket@.73*900~1060< | | 47.2::s1:Nobody. & 48.3::s1:Yet.
-49.16 | N056 | .25,.3*1.6>.28,.3*2.2 | | shake | 49.3::rBv:PROFITS SINK
-51.0 | N056 | w*1.0 | wall_street@.7*900~1060< | | 51.1::w^:So does the stock
+0 | T003 | w*1.0>w*1.1 |  |  | 1.0::w^:What Jensen saw & 2.2::yBv:BEFORE THE OTHERS
+4.2 | T039 | w*1.0>w*1.1 |  |  | 4.4::w^:An ordinary processor & 5.8::yBv:THE CPU
+6.9 | T039 | 0.090,0.363*2.16>0.090,0.363*2.48 |  |  | 7.4::w^:A handful of professors
+9.68 | T039 | 0.3,0.7*1.47>0.3,0.7*1.73 |  |  | 10.0::w^:One hard problem & 12.0::yBv:STEP BY STEP
+13.62 | T039 | 0.75,0.6*1.62>0.75,0.6*1.38 |  |  | 13.8::yB^:THE GPU & 14.9::wv:Thousands of schoolchildren
+16.4 | T039 | 0.8,0.6*2.02>0.8,0.6*2.38 |  |  | 16.9::w^:Tiny sums & 18.0::yBv:ALL AT ONCE
+19.22 | T039 | 0.65,0.7*2.05>0.65,0.7*1.75 |  |  | 20.5::yBv:MILLIONS OF PIXELS
+22.14 | T040 | w*1.0>w*1.1 |  |  | 22.4::w^:But also perfect for & 23.3::yBv:SCIENCE
+24.5 | T040 | 0.75,0.4*1.73>0.75,0.4*1.47 |  |  | 24.6::yBv:WEATHER
+25.38 | T118 | w*1.0>w*1.1 |  |  | 25.5::yBv:MEDICINE
+26.5 | T040 | 0.905,0.373*2.16>0.905,0.373*2.48 |  |  | 26.8::w^:Anything you can chop up
+29.42 | T044 | w*1.0>w*1.1 |  | flash | 29.7::yB^:2006
+31.0 | T044 | 0.320,0.461*1.66>0.320,0.461*1.91 |  |  | 32.0::yBv:CUDA
+33.16 | T034 | w*1.0>w*1.1 |  |  | 34.4::w^:Gaming chips...
+36.2 | T040 | 0.295,0.560*2.16>0.295,0.560*2.48 |  |  | 36.4::yBv:ANY CALCULATION
+38.14 | T033 | 0.64,0.55*1.84>0.64,0.55*1.56 |  |  | 39.0::w^:In all its ordinary chips
+40.78 | T040 | 0.15,0.5*1.56>0.15,0.5*1.84 |  |  | 41.4::yBv:EVEN FOR TEENAGERS
+43.38 | T041 | w*1 | talk@T041L |  | 43.4::s0:What does it cost?
+44.62 | T041 | 0.730,0.480*1.55 | talk@T041R |  | 44.7::s0:A fortune.
+45.6 | T042 | w*1 | talk@T042L |  | 45.7::s0:And who's\nasking for it?
+47.14 | T041 | w*1 | talk@T041R |  | 47.2::s0:Nobody. & 48.3::s0:Yet.
+49.16 | T085 | w*1.14>w*1.02 |  | shake | 49.3::rBv:PROFITS SINK
+51.0 | T041 | 0.305,0.353*2.16>0.305,0.353*2.48 |  |  | 51.1::w^:So does the stock
 52.3 | LINE | Nvidia's shares, 2008; 52.4~~0~.85; 53.2~~.45~.6; 54.1~Most of it: gone~.9~.1~0~-150 | | |
-55.54 | N057 | w*1.0>.6,.5*1.25 | | | 55.8::yB^:HE REFUSES TO STOP
-57.3 | N057 | .65,.55*1.6>.7,.5*2.0 | | | 57.5::yB^:6 YEARS & 59.6::wv:"A very expensive hobby"
-61.42 | N058 | w*1.15>w*1.0 | | | 61.8::yB^:2012 & 63.4::wv:Toronto
-64.6 | N058 | w*1.0 | ai_student@.5*880~1060 | | 64.8::yB^:ALEX KRIZHEVSKY
-66.5 | N059 | w*1.0>.3,.45*1.4 | | | 66.9::w^:A contest for computers & 68.3::yBv:NAME THE PICTURE
-69.9 | N058 | .15,.45*1.5>.15,.4*1.9 | | | 70.2::w^:With Ilya Sutskever & 71.8::w^+:and Geoffrey Hinton
-73.66 | N058 | .8,.5*1.5>.8,.55*1.9 | | | 75.3::yBv:IN HIS BEDROOM
-76.4 | N058 | .38,.5*2.0>.38,.5*2.8 | | | 77.0::yBv:2 GAMING CARDS
-79.08 | N059 | .15,.45*1.8>.6,.5*1.3 | | burst | 79.2::w^:It didn't just win & 80.7::yBv:IT CRUSHED EVERYONE
-83.06 | N058 | w*1.0 | ai_student@.55*880~1060 | confetti | 83.8::yB^:MODERN AI ARRIVES
-85.2 | N049 | .5,.55*1.4>.5,.55*1.9 | | | 85.6::w^:Running on hardware & 86.9::yBv:FOR VIDEO GAMES
+55.54 | T043 | w*1.0>w*1.1 |  |  | 55.8::yB^:HE REFUSES TO STOP
+57.3 | T043 | 0.445,0.253*2.16>0.445,0.253*2.48 |  |  | 57.5::yB^:6 YEARS & 59.6::wv:"A very expensive hobby"
+61.42 | T045 | w*1.0>w*1.1 |  |  | 61.8::yB^:2012 & 63.4::wv:Toronto
+64.6 | T045 | 0.490,0.273*2.16>0.490,0.273*2.48 |  |  | 64.8::yB^:ALEX KRIZHEVSKY
+66.5 | T046 | w*1.0>w*1.1 |  |  | 66.9::w^:A contest for computers & 68.3::yBv:NAME THE PICTURE
+69.9 | T046 | 0.130,0.383*2.16>0.130,0.383*2.48 |  |  | 70.2::w^:With Ilya Sutskever & 71.8::w^+:and Geoffrey Hinton
+73.66 | T045 | 0.12,0.6*1.66>0.12,0.6*1.94 |  |  | 75.3::yBv:IN HIS BEDROOM
+76.4 | T047 | w*1.0>w*1.1 |  |  | 77.0::yBv:2 GAMING CARDS
+79.08 | T046 | 0.55,0.5*1.47>0.55,0.5*1.73 |  | burst | 79.2::w^:It didn't just win & 80.7::yBv:IT CRUSHED EVERYONE
+83.06 | T047 | 0.440,0.231*1.76>0.440,0.231*2.03 |  | confetti | 83.8::yB^:MODERN AI ARRIVES
+85.2 | T047 | 0.6,0.75*1.66>0.6,0.75*1.94 |  |  | 85.6::w^:Running on hardware & 86.9::yBv:FOR VIDEO GAMES
 == 7
-0 | N060 | w*1.0 | jensen_jacket@.3*900~1060 | | 0.3::yB^:ANOTHER BIG BET
-2.3 | N060 | .71,.45*1.6>.71,.42*2.3 | | flash | 2.6::w^:2016 & 4.0::yBv:THE DGX-1
-5.68 | N060 | .71,.45*2.2>.7,.5*1.4 | | | 6.0::w^:An AI supercomputer in a box
-8.44 | N060 | w*1.0 | jensen_jacket@.3*900~1060 | bills | 9.2::w^:Billions to develop
-11.2 | N060 | .71,.5*1.4>.71,.45*2.0 | | bills | 11.4::yBv:$300,000 TO BUY
-13.74 | N061 | w*1.0>w*1.15 | | | 14.3::yBv:SILENCE
-15.68 | N061 | .5,.8*1.5>.5,.7*2.0 | | | 17.4::rBv:ZERO ORDERS
-18.78 | N061 | .5,.4*1.5>.45,.55*2.4 | | | 19.0::w^:Then, one man...
-21.36 | N061 | w*1.0 | rocket_man@.5*900~1060 | cameras | 21.5::yB^:ELON MUSK
-22.6 | N061 | .5,.5*1.4 | rocket_man@.5*1400~1370 | | 23.3::w^:For a non-profit
-24.66 | N060 | .25,.5*1.5 | jensen_jacket@.5*1450~1400 | | 24.7::s0:A non-profit?\nWith what money?
-27.14 | N060 | .3,.5*1.5 | rocket_man@.5*1450~1400< | | 27.2::s0:It's a small lab. & 28.3::s0:You won't have\nheard of it.
-29.76 | N062 | w*1.0>.45,.5*1.2 | | speed | 30.4::w^:He delivers it himself
-31.9 | N062 | .4,.45*1.7>.4,.45*2.4 | | | 32.2::yBv:SEAT BELT ON
-33.3 | N063 | w*1.0>w*1.15 | | | 33.6::w^:A small office & 34.4::yBv:SAN FRANCISCO
-35.54 | N063 | w*1.0 | jensen_jacket@.3*880~1060 ai_student@.7*860~1060< | | 36.2::yB^:OPENAI
-38.02 | N063 | .25,.4*1.6>.6,.45*1.5 | | flash | 38.2::w^:6 years later & 40.0::yBv:CHATGPT
-41.2 | N066 | w*1.0>.5,.6*1.4 | | | 41.7::w^:The whole world wants
-43.3 | N066 | .25,.75*1.7>.75,.75*1.7 | | | 43.5::yBv:THE SAME THING
-45.08 | N048 | w*1.0>.5,.35*1.4 | | bills | 45.2::yBv:NVIDIA CHIPS
-46.48 | N075 | w*1.0>.5,.4*1.3 | | | 46.6::w^:Microsoft. Google. & 48.6::w^+:Meta. Amazon.
-50.56 | N075 | .5,.3*1.5>.5,.25*2.0 | | | 50.8::yBv:EVEN GOVERNMENTS
-52.4 | N064 | w*1.15>w*1.0 | | | 52.8::w^:Rivals can't just copy it
-54.86 | N064 | .15,.7*1.8>.85,.75*1.8 | | | 55.6::w^:A generation of programmers & 57.6::yBv:SPEAKS CUDA
-58.74 | N064 | .4,.8*1.7>.5,.6*1.2 | | | 59.0::w^:The free software nobody wanted
-61.2 | N064 | .5,.4*1.6>w*1.0 | | | 61.5::yBv:THE CASTLE WALL
+0 | T048 | w*1.0>w*1.1 |  |  | 0.3::yB^:ANOTHER BIG BET
+2.3 | T048 | 0.76,0.42*2.05>0.76,0.42*1.75 |  | flash | 2.6::w^:2016 & 4.0::yBv:THE DGX-1
+5.68 | T048 | 0.7,0.45*1.29>0.7,0.45*1.51 |  |  | 6.0::w^:An AI supercomputer in a box
+8.44 | T048 | 0.690,0.263*2.16>0.690,0.263*2.48 |  | bills | 9.2::w^:Billions to develop
+11.2 | T048 | 0.79,0.5*1.66>0.79,0.5*1.94 |  | bills | 11.4::yBv:$300,000 TO BUY
+13.74 | T048 | 0.25,0.6*1.62>0.25,0.6*1.38 |  |  | 14.3::yBv:SILENCE
+15.68 | T049 | w*1.0>w*1.1 |  |  | 17.4::rBv:ZERO ORDERS
+18.78 | T049 | 0.55,0.4*2.05>0.55,0.4*1.75 |  |  | 19.0::w^:Then, one man...
+21.36 | T051 | w*1.0>w*1.1 |  | cameras | 21.5::yBv:ELON MUSK
+22.6 | T050 | w*1.0>w*1.1 |  |  | 23.3::w^:For a non-profit
+24.66 | T050 | 0.405,0.380*1.55 | talk@T050L |  | 24.7::s0:A non-profit?\nWith what money?
+27.14 | T051 | w*1 | talk@T051L |  | 27.2::s0:It's a small lab. & 28.3::s0:You won't have\nheard of it.
+29.76 | T052 | w*1.0>w*1.1 |  | speed | 30.4::w^:He delivers it himself
+31.9 | T052 | 0.65,0.6*2.16>0.65,0.6*1.84 |  |  | 32.2::yBv:SEAT BELT ON
+33.3 | T053 | w*1.0>w*1.1 |  |  | 33.6::w^:A small office & 34.4::yBv:SAN FRANCISCO
+35.54 | T053 | 0.260,0.323*2.16>0.260,0.323*2.48 |  |  | 36.2::yB^:OPENAI
+38.02 | T053 | 0.55,0.45*1.47>0.55,0.45*1.73 |  | flash | 38.2::w^:6 years later & 40.0::yBv:CHATGPT
+41.2 | T054 | w*1.0>w*1.1 |  |  | 41.7::w^:The whole world wants
+43.3 | T054 | 0.7,0.6*1.84>0.7,0.6*1.56 |  |  | 43.5::yBv:THE SAME THING
+45.08 | T054 | 0.240,0.540*2.16>0.240,0.540*2.48 |  | bills | 45.2::yBv:NVIDIA CHIPS
+46.48 | T054 | 0.5,0.6*1.94>0.5,0.6*1.66 |  |  | 46.6::w^:Microsoft. Google. & 48.6::w^+:Meta. Amazon.
+50.56 | T054 | 0.45,0.55*2.02>0.45,0.55*2.38 |  |  | 50.8::yBv:EVEN GOVERNMENTS
+52.4 | T055 | w*1.0>w*1.1 |  |  | 52.8::w^:Rivals can't just copy it
+54.86 | T055 | 0.5,0.85*1.73>0.5,0.85*1.47 |  |  | 55.6::w^:A generation of programmers & 57.6::yBv:SPEAKS CUDA
+58.74 | T044 | w*1.0>w*1.1 |  |  | 59.0::w^:The free software nobody wanted
+61.2 | T055 | 0.5,0.3*1.66>0.5,0.3*1.94 |  |  | 61.5::yBv:THE CASTLE WALL
 == 8
-0 | N065 | w*1.2>w*1.0 | | burst | 0.2::w^:Watch the numbers
-1.78 | N065 | .25,.75*1.6>.45,.6*1.6 | | speed | 2.0::yB^:2023 & 3.7::yBv:$1 TRILLION
-5.76 | N065 | .75,.35*1.6>.82,.22*2.2 | | | 6.0::w^:July 2025 & 7.6::yBv:FIRST IN HISTORY
+0 | T056 | w*1.0>w*1.1 |  | burst | 0.2::w^:Watch the numbers
+1.78 | T056 | 0.510,0.213*2.16>0.510,0.213*2.48 |  | speed | 2.0::yB^:2023 & 3.7::yBv:$1 TRILLION
+5.76 | T056 | 0.85,0.4*1.38>0.85,0.4*1.62 |  |  | 6.0::w^:July 2025 & 7.6::yBv:FIRST IN HISTORY
 8.9 | LINE | What Nvidia was worth; 8.9~$1 trillion~.12~.12~0~-70; 10.3~$4 trillion~.8~.7 | | |
-11.94 | N065 | w*1.0>.8,.25*1.5 | | speed | 12.2::w^:Under four months later & 14.4::yBv:$5 TRILLION
-15.96 | N066 | w*1.0>.5,.35*1.4 | | cameras | 16.2::w^:The kid from the toilets
-17.7 | N094 | w*1.0 | jensen_jacket@.5*880~1060 | cameras | 17.8::yB^:SIGNS AUTOGRAPHS
-19.28 | N094 | .3,.85*1.8>.7,.85*1.8 | | bills | 19.6::w^:Employees who kept their shares & 22.0::yBv:MILLIONAIRES
-23.78 | N067 | .2,.7*2.0>.2,.65*1.5 | | | 24.2::w^:There were warnings
-25.88 | N067 | .2,.7*1.7>w*1.0 | | | 26.2::w^:January 2025 & 28.6::yBv:DEEPSEEK
-29.9 | N067 | .4,.3*1.3>.35,.35*1.8 | | | 30.8::w^:A powerful Chinese AI... & 33.2::yBv:ON THE CHEAP
-34.44 | N067 | .75,.45*1.5>.76,.5*2.0 | | shake | 35.0::rBv:ALMOST -$600 BILLION & 36.9::w^:In one day
-38.22 | N067 | .8,.5*1.8>w*1.0 | | | 38.4::w^:A record at the time
-39.96 | N065 | .5,.55*1.4>.85,.2*1.7 | | speed | 40.4::yBv:RIGHT BACK UP
-41.9 | N064 | .5,.4*1.3>.5,.4*1.7 | | | 42.2::yBv:UNBREAKABLE?
-43.88 | N068 | w*1.0>.5,.4*1.5 | | | 44.6::w^:Open the filing cabinet...
-46.6 | N068 | .5,.42*2.0>.52,.42*2.7 | | shake | 46.9::yBv:A FEW FOLDERS
+11.94 | T056 | 0.2,0.5*1.62>0.2,0.5*1.38 |  | speed | 12.2::w^:Under four months later & 14.4::yBv:$5 TRILLION
+15.96 | T057 | w*1.0>w*1.1 |  | cameras | 16.2::w^:The kid from the toilets
+17.7 | T057 | 0.500,0.313*2.16>0.500,0.313*2.48 |  | cameras | 17.8::yB^:SIGNS AUTOGRAPHS
+19.28 | T058 | w*1.0>w*1.1 |  | bills | 19.6::w^:Employees who kept their shares & 22.0::yBv:MILLIONAIRES
+23.78 | T060 | 0.2,0.6*1.62>0.2,0.6*1.38 |  |  | 24.2::w^:There were warnings
+25.88 | T059 | w*1.0>w*1.1 |  |  | 26.2::w^:January 2025 & 28.6::yBv:DEEPSEEK
+29.9 | T059 | 0.2,0.6*1.84>0.2,0.6*1.56 |  |  | 30.8::w^:A powerful Chinese AI... & 33.2::yBv:ON THE CHEAP
+34.44 | T059 | 0.45,0.4*1.56>0.45,0.4*1.84 |  | shake | 35.0::rBv:ALMOST -$600 BILLION & 36.9::w^:In one day
+38.22 | T059 | 0.790,0.383*2.16>0.790,0.383*2.48 |  |  | 38.4::w^:A record at the time
+39.96 | T060 | w*1.0>w*1.1 |  | speed | 40.4::yBv:RIGHT BACK UP
+41.9 | T060 | 0.620,0.240*2.16>0.620,0.240*2.48 |  |  | 42.2::yBv:UNBREAKABLE?
+43.88 | T061 | w*1.0>w*1.1 |  |  | 44.6::w^:Open the filing cabinet...
+46.6 | T061 | 0.8,0.4*1.94>0.8,0.4*1.66 |  | shake | 46.9::yBv:A FEW FOLDERS
 == 9
-0 | N068 | .5,.25*1.8>.5,.22*2.3 | | | 0.1::yB^:FOLDER 1
-1.32 | N069 | w*1.0>.3,.6*1.4 | | | 1.5::yB^:2008 & 4.2::rBv:LAPTOPS START DYING
-5.82 | N070 | w*1.0>.5,.6*1.4 | | shake | 6.2::w^:Tiny solder joints & 7.2::rBv:CRACKING
-8.4 | N069 | .2,.6*1.7>.8,.6*1.7 | | | 8.7::w^:Apple... Dell... HP
-11.92 | N069 | .9,.45*1.5>.6,.5*1.3 | | bills | 12.9::yBv:UP TO $200 MILLION & 14.9::w^:to clean up the mess
-16.3 | N071 | .5,.5*1.6>w*1.1 | | | 16.4::yB^:FOLDER 2
-17.32 | N071 | w*1.1>w*1.0 | | | 17.5::yB^:2018 & 19.0::wv:The GeForce Partner Program
-21.22 | N071 | .3,.65*1.5>.6,.6*1.5 | | | 22.0::w^:Pressure on computer brands
-24.3 | N071 | .62,.8*1.6>.63,.83*2.3 | | | 24.6::w^:The best gaming names & 26.7::yBv:FOR NVIDIA ONLY
-28.26 | N071 | w*1.0 | trader_two@.2*840~1060 wall_street@.8*840~1060< | | 28.4::rB^:GAMERS ARE FURIOUS
-30.06 | N071 | .63,.83*2.2>.6,.6*1.3 | | shake | 30.6::k:CANCELLED
-32.28 | N068 | .5,.62*1.8>.5,.62*2.2 | | | 32.4::yB^:FOLDER 3
-33.4 | N072 | w*1.0>w*1.2 | | | 33.7::yBv:THE CRYPTO RUSH
-35.28 | N073 | w*1.0>.65,.45*1.5 | | | 36.0::w^:Gaming cards by the truckload
-38.44 | N073 | .2,.6*1.4>.27,.62*2.0 | | | 38.8::yB^:2022 & 39.8::wv:America's financial watchdog
-42.04 | N072 | .5,.6*1.3>.5,.5*1.8 | | | 42.1::yB^:THE SEC & 43.6::wv:Investors not properly told
-46.4 | N072 | .2,.8*1.7>.45,.8*1.7 | | | 46.9::w^:How much growth was crypto?
-48.86 | N072 | w*1.0 | jensen_jacket@.5*900~1060 | bills | 49.6::yB^:$5.5 MILLION
-51.4 | N072 | .5,.5*1.4>w*1.0 | | | 51.6::w^:Nothing admitted or denied
-53.46 | N068 | .5,.8*1.8>.5,.8*2.2 | | | 53.6::yB^:FOLDER 4
-54.68 | N074 | w*1.0>w*1.15 | | | 55.0::yB^:SEPTEMBER 2023 & 56.8::wv:France
-58.2 | N074 | .15,.65*1.6>.75,.65*1.6 | | flash | 58.7::yBv:A RAID AT DAWN
-60.96 | N074 | .65,.5*1.8>.66,.6*2.5 | | | 61.2::w^:They won't say which company
+0 | T061 | 0.82,0.4*2.02>0.82,0.4*2.38 |  |  | 0.1::yB^:FOLDER 1
+1.32 | T062 | w*1.14>w*1.02 |  |  | 1.5::yB^:2008 & 4.2::rBv:LAPTOPS START DYING
+5.82 | T062 | 0.5,0.5*1.66>0.5,0.5*1.94 |  | shake | 6.2::w^:Tiny solder joints & 7.2::rBv:CRACKING
+8.4 | T063 | w*1.0>w*1.1 |  |  | 8.7::w^:Apple... Dell... HP
+11.92 | T063 | 0.755,0.313*2.16>0.755,0.313*2.48 |  | bills | 12.9::yBv:UP TO $200 MILLION & 14.9::w^:to clean up the mess
+16.3 | T061 | 0.75,0.5*1.84>0.75,0.5*1.56 |  |  | 16.4::yB^:FOLDER 2
+17.32 | T064 | w*1.0>w*1.1 |  |  | 17.5::yB^:2018 & 19.0::wv:The GeForce Partner Program
+21.22 | T064 | 0.605,0.343*2.16>0.605,0.343*2.48 |  |  | 22.0::w^:Pressure on computer brands
+24.3 | T064 | 0.9,0.5*1.56>0.9,0.5*1.84 |  |  | 24.6::w^:The best gaming names & 26.7::yBv:FOR NVIDIA ONLY
+28.26 | T064 | 0.140,0.403*2.16>0.140,0.403*2.48 |  |  | 28.4::rB^:GAMERS ARE FURIOUS
+30.06 | T064 | 0.85,0.5*2.02>0.85,0.5*2.38 |  | shake | 30.6::k:CANCELLED
+32.28 | T061 | 0.185,0.299*2.01>0.185,0.299*2.31 |  |  | 32.4::yB^:FOLDER 3
+33.4 | T065 | w*1.0>w*1.1 |  |  | 33.7::yBv:THE CRYPTO RUSH
+35.28 | T065 | 0.2,0.5*1.73>0.2,0.5*1.47 |  |  | 36.0::w^:Gaming cards by the truckload
+38.44 | T066 | w*1.0>w*1.1 |  |  | 38.8::yB^:2022 & 39.8::wv:America's financial watchdog
+42.04 | T066 | 0.310,0.285*1.88>0.310,0.285*2.16 |  |  | 42.1::yB^:THE SEC & 43.6::wv:Investors not properly told
+46.4 | T065 | 0.700,0.423*2.16>0.700,0.423*2.48 |  |  | 46.9::w^:How much growth was crypto?
+48.86 | T066 | 0.55,0.6*1.75>0.55,0.6*2.05 |  | bills | 49.6::yB^:$5.5 MILLION
+51.4 | T066 | 0.750,0.261*1.76>0.750,0.261*2.03 |  |  | 51.6::w^:Nothing admitted or denied
+53.46 | T061 | 0.4,0.5*1.51>0.4,0.5*1.29 |  |  | 53.6::yB^:FOLDER 4
+54.68 | T067 | w*1.14>w*1.02 |  |  | 55.0::yB^:SEPTEMBER 2023 & 56.8::wv:France
+58.2 | T067 | 0.4,0.6*1.56>0.4,0.6*1.84 |  | flash | 58.7::yBv:A RAID AT DAWN
+60.96 | T067 | 0.8,0.4*2.05>0.8,0.4*1.75 |  |  | 61.2::w^:They won't say which company
 62.54 | NEWS | The Morning Paper; 62.6~IT IS\nNVIDIA~~chip | | |
-65.24 | N081 | w*1.15>w*1.0 | | | 65.5::w^:A year later & 66.6::yv:Bloomberg reports
-67.94 | N085 | .4,.6*1.5>.4,.7*2.0 | | | 68.2::w^:The Justice Department & 70.2::yBv:A SUBPOENA?
-71.32 | N026 | w*1.0 | jensen_jacket@.3*900~1060 | | 71.8::w^:Nvidia: we were not subpoenaed
-74.38 | N075 | .3,.6*1.5>.4,.4*1.9 | | | 75.2::w^:Either way, one question
-77.04 | N075 | w*1.0>.5,.55*1.5 | | | 77.4::w^:Everyone needs your product & 79.3::yBv:HOW HARD CAN YOU PUSH?
+65.24 | T076 | w*1.0>w*1.1 |  |  | 65.5::w^:A year later & 66.6::yv:Bloomberg reports
+67.94 | T068 | w*1.0>w*1.1 |  |  | 68.2::w^:The Justice Department & 70.2::yBv:A SUBPOENA?
+71.32 | T068 | 0.690,0.283*2.16>0.690,0.283*2.48 |  |  | 71.8::w^:Nvidia: we were not subpoenaed
+74.38 | T069 | w*1.0>w*1.1 |  |  | 75.2::w^:Either way, one question
+77.04 | T069 | 0.75,0.7*1.73>0.75,0.7*1.47 |  |  | 77.4::w^:Everyone needs your product & 79.3::yBv:HOW HARD CAN YOU PUSH?
 == 10
-0 | N076 | w*1.2>w*1.0 | | | 0.4::yBv:A STRANGER QUESTION
-2.36 | N077 | w*1.0>.5,.5*1.3 | | bills | 3.0::w^:Where does the money come from?
-5.02 | N076 | .5,.4*1.4>.5,.4*1.1 | | | 5.2::yBv:FOLLOW THE ARROWS
-6.66 | N076 | .2,.2*1.8>.4,.12*1.8 | | speed | 7.0::yBv:NVIDIA INVESTS
-9.14 | N078 | w*1.0>w*1.15 | | | 9.6::w^:In AI builders and data centers
+0 | T070 | w*1.0>w*1.1 |  |  | 0.4::yBv:A STRANGER QUESTION
+2.36 | T070 | 0.5,0.55*2.05>0.5,0.55*1.75 |  | bills | 3.0::w^:Where does the money come from?
+5.02 | T071 | w*1.0>w*1.1 |  |  | 5.2::yBv:FOLLOW THE ARROWS
+6.66 | T070 | 0.280,0.375*1.76>0.280,0.375*2.03 |  | speed | 7.0::yBv:NVIDIA INVESTS
+9.14 | T070 | 0.720,0.231*1.76>0.720,0.231*2.03 |  |  | 9.6::w^:In AI builders and data centers
 11.78 | FLOW | *loop; 11.85~Nvidia~chip; 12.5~AI company~office; 13.7~Buys chips~bills | | |
-15.7 | N076 | .52,.65*1.7>w*1.0 | | | 15.9::yBv:BACK TO NVIDIA
-16.94 | N077 | .5,.4*1.2>.5,.6*1.6 | | | 17.2::yB^:SEPTEMBER 2025
-19.9 | N077 | .53,.68*2.0>w*1.0 | | bills | 21.4::yBv:UP TO $100 BILLION
-23.1 | N078 | .8,.4*1.5>.4,.4*1.3 | | | 23.2::w^:For OpenAI... & 24.3::yBv:ITS OWN CUSTOMER
-26.04 | N078 | .3,.5*1.5 | skeptic@.5*1450~1400 | | 26.1::s0:So you give\nthem money... & 27.2::s0:...and they\ngive it back?
-28.58 | N078 | .7,.5*1.5 | optimist@.5*1400~1370< | | 28.7::s0:It's called\nan ecosystem!
-31.1 | N078 | .3,.5*1.5 | skeptic@.5*1450~1400 | | 31.1::s0:In the\nyear 2000... & 32.4::s0:...we called it\na bubble.
-34.1 | N080 | w*1.0>.6,.5*1.3 | | | 34.5::w^:The giant plan & 35.6::rBv:NEVER A FIRM CONTRACT
-36.98 | N080 | .2,.6*1.7>.5,.5*1.5 | | | 37.2::yB^:EARLY 2026 & 39.6::wv:"Never a commitment"
-41.6 | N080 | .75,.4*1.6>w*1.0 | | bills | 41.9::w^:The final investment & 43.1::yBv:$30 BILLION
-44.6 | N078 | w*1.0 | optimist@.68*880~1060< | | 44.9::w^:Supporters: & 45.7::y^+:this is normal
-46.74 | N078 | .2,.45*1.5>.5,.4*1.4 | | | 47.2::w^:Helping a young industry & 49.4::yBv:REAL DEMAND
-51.14 | N079 | w*1.0>.5,.45*1.3 | | | 51.6::w^:Critics: & 52.6::wv:the seller is also the investor
-54.38 | N079 | .85,.17*1.8>.85,.17*2.6 | | | 55.0::yBv:HARD TO TELL
-56.2 | N079 | w*1.0 | skeptic@.2*860~1060 optimist@.8*840~1060< | | 56.4::w^:Nobody has settled it
-58.3 | N081 | w*1.0>w*1.2 | | | 59.0::yB^:AUTUMN 2026
-60.72 | N081 | .8,.8*1.6>.2,.8*1.6 | | | 61.2::yBv:SOMETHING ELSE
+15.7 | T071 | 0.5,0.75*2.05>0.5,0.75*1.75 |  |  | 15.9::yBv:BACK TO NVIDIA
+16.94 | T071 | 0.255,0.221*1.76>0.255,0.221*2.03 |  |  | 17.2::yB^:SEPTEMBER 2025
+19.9 | T070 | 0.45,0.5*1.38>0.45,0.5*1.62 |  | bills | 21.4::yBv:UP TO $100 BILLION
+23.1 | T071 | 0.740,0.231*1.76>0.740,0.231*2.03 |  |  | 23.2::w^:For OpenAI... & 24.3::yBv:ITS OWN CUSTOMER
+26.04 | T073 | w*1 | talk@T073L |  | 26.1::s0:So you give\nthem money... & 27.2::s0:...and they\ngive it back?
+28.58 | T072 | 0.680,0.340*1.55 | talk@T072R |  | 28.7::s0:It's called\nan ecosystem!
+31.1 | T072 | 0.320,0.390*1.55 | talk@T072L |  | 31.1::s0:In the\nyear 2000... & 32.4::s0:...we called it\na bubble.
+34.1 | T075 | w*1.0>w*1.1 |  |  | 34.5::w^:The giant plan & 35.6::rBv:NEVER A FIRM CONTRACT
+36.98 | T075 | 0.5,0.6*1.94>0.5,0.6*1.66 |  |  | 37.2::yB^:EARLY 2026 & 39.6::wv:"Never a commitment"
+41.6 | T075 | 0.145,0.333*2.16>0.145,0.333*2.48 |  | bills | 41.9::w^:The final investment & 43.1::yBv:$30 BILLION
+44.6 | T072 | 0.8,0.4*1.38>0.8,0.4*1.62 |  |  | 44.9::w^:Supporters: & 45.7::y^+:this is normal
+46.74 | T075 | 0.855,0.333*2.16>0.855,0.333*2.48 |  |  | 47.2::w^:Helping a young industry & 49.4::yBv:REAL DEMAND
+51.14 | T074 | w*1.0>w*1.1 |  |  | 51.6::w^:Critics: & 52.6::wv:the seller is also the investor
+54.38 | T074 | 0.72,0.45*1.84>0.72,0.45*1.56 |  |  | 55.0::yBv:HARD TO TELL
+56.2 | T072 | w*1.14>w*1.02 |  |  | 56.4::w^:Nobody has settled it
+58.3 | T074 | 0.210,0.339*2.01>0.210,0.339*2.31 |  |  | 59.0::yB^:AUTUMN 2026
+60.72 | T076 | w*1.14>w*1.02 |  |  | 61.2::yBv:SOMETHING ELSE
 == 11
-0 | N100 | .4,.5*1.2>.6,.2*1.6 | | | 0.2::w^:October 2026 & 2.6::yBv:HIGHEST CLOSE EVER
-4.6 | N100 | .62,.2*1.8>.63,.15*2.6 | | burst | 5.2::yBv:$239
-7.18 | N081 | .5,.4*1.5>.5,.5*1.1 | | | 7.4::yBv:THEN, HEADLINES
-9.4 | N082 | w*1.0>.32,.25*1.6 | | | 9.6::w^:The New York Times
-12.02 | N087 | w*1.0>w*1.15 | | | 12.2::w^:A relationship with & 13.0::yv:Alice Huang
-14.2 | N087 | w*1.0 | jensen_jacket@.3*900~1060 | | 14.4::w^:The same last name & 15.8::y^+:no relation
-17.08 | N083 | w*1.0>w*1.15 | | | 17.4::w^:Once an executive at & 18.7::yBv:MEGASPEED
+0 | T056 | w*1.0>w*1.1 |  |  | 0.2::w^:October 2026 & 2.6::yBv:HIGHEST CLOSE EVER
+4.6 | T056 | 0.2,0.5*1.62>0.2,0.5*1.38 |  | burst | 5.2::yBv:$239
+7.18 | T076 | w*1.0>w*1.1 |  |  | 7.4::yBv:THEN, HEADLINES
+9.4 | T077 | w*1.0>w*1.1 |  |  | 9.6::w^:The New York Times
+12.02 | T078 | w*1.0>w*1.1 |  |  | 12.2::w^:A relationship with & 13.0::yv:Alice Huang
+14.2 | T078 | 0.670,0.283*2.16>0.670,0.283*2.48 |  |  | 14.4::w^:The same last name & 15.8::y^+:no relation
+17.08 | T078 | 0.25,0.5*1.56>0.25,0.5*1.84 |  |  | 17.4::w^:Once an executive at & 18.7::yBv:MEGASPEED
 19.6 | MAP | sea; 19.8~pin~Singapore~Singapore~r | | |
-21.4 | N084 | w*1.0>.5,.5*1.3 | | | 21.8::yBv:BILLIONS IN CHIPS
-23.9 | N085 | w*1.0>.5,.35*1.3 | | | 24.2::w^:According to the reports
-25.68 | N085 | .5,.3*1.6>.5,.3*2.1 | | | 26.4::w^:U.S. officials suspected her
-29.4 | N085 | .3,.7*1.7>w*1.0 | | | 29.6::yB^:LET'S BE CAREFUL
-33.06 | N085 | .45,.72*1.7>.47,.72*2.1 | | | 33.6::k:ALLEGATION
-35.18 | N085 | .75,.35*1.6>w*1.0 | | | 35.5::yBv:NO PUBLIC PROOF
-37.42 | N083 | .75,.45*1.7>.8,.45*1.4 | | | 37.6::w^:China: "pure fabrication"
-39.98 | N083 | .35,.6*1.8>.35,.25*1.8 | | | 40.3::w^:Megaspeed: she left in 2025
-43.0 | N083 | .35,.4*1.6>w*1.0 | | | 43.2::w^:And it denies any wrongdoing
-45.24 | N096 | w*1.0 | jensen_jacket@.22*880~1060 | cameras | 45.6::w^:Jensen tells Congress
-47.0 | N096 | .5,.4*1.5 | jensen_jacket@.5*1450~1400 | | 47.4::w^:He doesn't believe she was a spy
-49.46 | N096 | .5,.75*1.7>.5,.6*1.2 | | | 49.9::w^:And he shared nothing sensitive
+21.4 | T080 | w*1.0>w*1.1 |  |  | 21.8::yBv:BILLIONS IN CHIPS
+23.9 | T079 | w*1.0>w*1.1 |  |  | 24.2::w^:According to the reports
+25.68 | T079 | 0.330,0.383*2.16>0.330,0.383*2.48 |  |  | 26.4::w^:U.S. officials suspected her
+29.4 | T079 | 0.6,0.4*1.56>0.6,0.4*1.84 |  |  | 29.6::yB^:LET'S BE CAREFUL
+33.06 | T079 | 0.330,0.510*2.16>0.330,0.510*2.48 |  |  | 33.6::k:ALLEGATION
+35.18 | T079 | 0.5,0.35*1.38>0.5,0.35*1.62 |  |  | 35.5::yBv:NO PUBLIC PROOF
+37.42 | T112 | w*1.0>w*1.1 |  |  | 37.6::w^:China: "pure fabrication"
+39.98 | T080 | 0.8,0.5*1.73>0.8,0.5*1.47 |  |  | 40.3::w^:Megaspeed: she left in 2025
+43.0 | T080 | 0.180,0.443*2.16>0.180,0.443*2.48 |  |  | 43.2::w^:And it denies any wrongdoing
+45.24 | T093 | w*1.0>w*1.1 |  | cameras | 45.6::w^:Jensen tells Congress
+47.0 | T093 | 0.45,0.6*1.94>0.45,0.6*1.66 |  |  | 47.4::w^:He doesn't believe she was a spy
+49.46 | T093 | 0.5,0.5*1.29>0.5,0.5*1.51 |  |  | 49.9::w^:And he shared nothing sensitive
 51.7 | MAP | sea; 51.9~pin~Singapore~Singapore~r; 52.9~pin~China~China~l | | |
-54.6 | N086 | w*1.0>.4,.5*1.3 | | | 55.0::w^:The most advanced AI chips & 57.2::rBv:NOT ALLOWED IN CHINA
-59.14 | N084 | .6,.55*1.4>.55,.5*2.0 | | | 60.0::w^:Mountains of them
-61.6 | N083 | .8,.4*1.5>w*1.0 | | | 61.8::yBv:RIGHT NEXT DOOR
-64.06 | N086 | .75,.3*1.5>.8,.6*1.6 | | | 64.4::w^:Where did those chips & 65.9::yBv:REALLY END UP?
-68.04 | N087 | w*1.0 | jensen_jacket@.32*900~1060 | | 68.3::w^:Sunday, November 8
-69.74 | N087 | .6,.5*1.5>.6,.52*2.3 | | | 70.3::w^:A public apology & 72.0::yv:He had been unfaithful
-73.98 | N081 | .5,.5*1.5>w*1.0 | | flash,shake | 74.2::w^:Three days later & 75.3::rBv:BOMBSHELL NO. 2
-76.86 | N082 | .7,.6*1.5>.5,.45*1.2 | | | 77.2::w^:Another relationship
-79.42 | N026 | w*1.0>.55,.65*1.5 | | | 80.2::w^:With an Nvidia vice president & 82.0::yv:who reports to him
-83.66 | N026 | w*1.0 | jensen_jacket@.3*900~1060 | | 84.0::w^:No longer a private matter
-85.96 | N026 | .57,.65*1.7>.57,.65*2.4 | | | 86.2::rBv:A PROBLEM FOR ANY BOSS
+54.6 | T114 | w*1.0>w*1.1 |  |  | 55.0::w^:The most advanced AI chips & 57.2::rBv:NOT ALLOWED IN CHINA
+59.14 | T114 | 0.25,0.55*2.05>0.25,0.55*1.75 |  |  | 60.0::w^:Mountains of them
+61.6 | T081 | w*1.0>w*1.1 |  |  | 61.8::yBv:RIGHT NEXT DOOR
+64.06 | T081 | 0.75,0.5*1.73>0.75,0.5*1.47 |  |  | 64.4::w^:Where did those chips & 65.9::yBv:REALLY END UP?
+68.04 | T082 | w*1.0>w*1.1 |  |  | 68.3::w^:Sunday, November 8
+69.74 | T082 | 0.370,0.285*1.88>0.370,0.285*2.16 |  |  | 70.3::w^:A public apology & 72.0::yv:He had been unfaithful
+73.98 | T076 | 0.600,0.253*2.16>0.600,0.253*2.48 |  | flash,shake | 74.2::w^:Three days later & 75.3::rBv:BOMBSHELL NO. 2
+76.86 | T077 | 0.500,0.296*1.17>0.500,0.296*1.35 |  |  | 77.2::w^:Another relationship
+79.42 | T005 | w*1.0>w*1.1 |  |  | 80.2::w^:With an Nvidia vice president & 82.0::yv:who reports to him
+83.66 | T082 | 0.7,0.6*1.47>0.7,0.6*1.73 |  |  | 84.0::w^:No longer a private matter
+85.96 | T005 | 0.5,0.45*2.16>0.5,0.45*1.84 |  |  | 86.2::rBv:A PROBLEM FOR ANY BOSS
 == 12
-0 | N025 | w*1.15>w*1.0 | | | 0.2::yB^:NOVEMBER 12 & 2.4::wv:Nvidia makes it official
-4.18 | N089 | w*1.0>.38,.65*1.4 | | | 4.9::rBv:HE RESIGNS
-6.6 | N089 | .38,.7*1.6>.45,.5*1.3 | | | 6.8::w^:CEO. President. Board seat.
-9.04 | N089 | .5,.4*1.8>w*1.0 | | | 9.3::w^:The company he founded & 10.4::yBv:33 YEARS EARLIER
-12.5 | N090 | w*1.0 | finance_chief@.3*900~1060 | | 12.7::w^:The finance chief & 13.7::y^+:COLETTE KRESS
-14.7 | N090 | .5,.4*1.5 | finance_chief@.5*1450~1400 | | 15.2::w^:In charge, for now
-16.64 | N028 | .5,.4*1.3>.5,.3*1.7 | | shake | 16.9::w^:The worst moment that morning
+0 | T001 | w*1.0>w*1.1 |  |  | 0.2::yB^:NOVEMBER 12 & 2.4::wv:Nvidia makes it official
+4.18 | T083 | w*1.0>w*1.1 |  |  | 4.9::rBv:HE RESIGNS
+6.6 | T083 | 0.250,0.313*2.16>0.250,0.313*2.48 |  |  | 6.8::w^:CEO. President. Board seat.
+9.04 | T083 | 0.6,0.5*1.38>0.6,0.5*1.62 |  |  | 9.3::w^:The company he founded & 10.4::yBv:33 YEARS EARLIER
+12.5 | T084 | w*1.0>w*1.1 |  |  | 12.7::w^:The finance chief & 13.7::y^+:COLETTE KRESS
+14.7 | T084 | 0.385,0.293*2.16>0.385,0.293*2.48 |  |  | 15.2::w^:In charge, for now
+16.64 | T085 | w*1.0>w*1.1 |  | shake | 16.9::w^:The worst moment that morning
 18.5 | LINE | Nvidia, November 12; 18.5~~0~.85; 19.5~-14%~.5~.1~60~-20 | | |
-21.08 | N028 | .5,.3*1.5>w*1.0 | | bills | 21.3::rBv:$600 BILLION
-23.18 | N100 | .25,.65*1.6>.55,.3*1.5 | | | 24.2::w^:By evening, most of it is back
-26.52 | N088 | w*1.0>w*1.15 | | | 27.0::w^:Outside headquarters
-28.0 | N088 | .5,.88*1.7>.55,.88*2.3 | | | 28.3::w^:Flowers and a candle & 31.1::yv:as if a person had died
-32.72 | N090 | w*1.0 | chairman@.3*900~1060 | | 33.0::w^:Five days later & 34.1::y^+:THE CHAIRMAN
-35.38 | N090 | .5,.4*1.5 | chairman@.5*1450~1400 | | 36.0::rBv:HE'S NOT COMING BACK
-37.92 | N091 | w*1.0>w*1.2 | | | 38.3::yBv:180,000+ SIGNATURES
-40.6 | N091 | .2,.8*1.6>.75,.75*1.6 | | | 41.0::w^:They disagree
-42.32 | N113 | .5,.3*1.7>.5,.3*1.4 | | | 42.6::w^:President Trump: & 43.6::yBv:BRING HIM BACK
-44.86 | N090 | w*1.0>.5,.5*1.6 | | | 45.2::w^:Behind closed doors
-47.4 | N090 | .3,.4*1.5>.7,.4*1.5 | | | 47.6::w^:Talks with the government
-49.98 | N092 | w*1.0>.5,.7*1.3 | | | 51.4::rBv:NO REPLACEMENT
-53.42 | N092 | .5,.85*1.7>.5,.88*2.4 | | | 53.6::w^:Think about that
-54.64 | N092 | .5,.5*1.5>w*1.0 | | | 55.5::yB^:$4 TRILLION 
-57.4 | N092 | .5,.5*1.2>.5,.8*1.7 | | | 57.6::rBv:AND NOBODY READY
-60.12 | N091 | .5,.3*1.6>w*1.0 | | | 60.4::w^:Monday, November 23
-62.42 | N090 | .3,.45*1.5>w*1.0 | | burst | 63.4::w^:A unanimous vote & 65.0::yBv:JENSEN IS BACK
-67.04 | N093 | w*1.0 | trader_one@.27*900~1060 trader_two@.73*900~1060< | | 67.1::s0:He's back? & 68.1::s0:He's been gone\neleven days!
-70.3 | N093 | .7,.5*1.5 | trader_two@.5*1450~1400< | | 70.4::s0:My yogurt lasts\nlonger than that.
-72.45 | N093 | .3,.5*1.5 | trader_one@.5*1450~1400 | | 72.5::s0:Stop talking,\nand buy!
-74.84 | N094 | w*1.0 | jensen_jacket@.5*900~1060 | confetti | 75.1::yB^:CHEERS IN THE LOBBY
-77.18 | N094 | .5,.5*1.6>w*1.0 | | confetti | 77.9::w^:"A better CEO & 79.0::yv:the second time around"
-80.76 | N093 | .77,.18*1.8>.77,.18*2.5 | | bills | 81.6::yBv:+31.5%
-83.42 | N093 | w*1.15>w*1.0 | | bills,confetti | 83.7::w^:The biggest one-day gain & 85.4::yv:of any American company
+21.08 | T085 | 0.495,0.600*2.16>0.495,0.600*2.48 |  | bills | 21.3::rBv:$600 BILLION
+23.18 | T085 | 0.5,0.2*1.47>0.5,0.2*1.73 |  |  | 24.2::w^:By evening, most of it is back
+26.52 | T086 | w*1.0>w*1.1 |  |  | 27.0::w^:Outside headquarters
+28.0 | T086 | 0.5,0.65*2.05>0.5,0.65*1.75 |  |  | 28.3::w^:Flowers and a candle & 31.1::yv:as if a person had died
+32.72 | T087 | w*1.0>w*1.1 |  |  | 33.0::w^:Five days later & 34.1::y^+:THE CHAIRMAN
+35.38 | T087 | 0.795,0.440*2.16>0.795,0.440*2.48 |  |  | 36.0::rBv:HE'S NOT COMING BACK
+37.92 | T088 | w*1.0>w*1.1 |  |  | 38.3::yBv:180,000+ SIGNATURES
+40.6 | T088 | 0.5,0.6*1.94>0.5,0.6*1.66 |  |  | 41.0::w^:They disagree
+42.32 | T113 | w*1.0>w*1.1 |  |  | 42.6::w^:President Trump: & 43.6::yBv:BRING HIM BACK
+44.86 | T087 | 0.5,0.5*1.38>0.5,0.5*1.62 |  |  | 45.2::w^:Behind closed doors
+47.4 | T113 | 0.5,0.55*1.62>0.5,0.55*1.38 |  |  | 47.6::w^:Talks with the government
+49.98 | T084 | 0.72,0.5*1.56>0.72,0.5*1.84 |  |  | 51.4::rBv:NO REPLACEMENT
+53.42 | T084 | 0.75,0.4*1.51>0.75,0.4*1.29 |  |  | 53.6::w^:Think about that
+54.64 | T087 | 0.3,0.6*1.84>0.3,0.6*1.56 |  |  | 55.5::yB^:$4 TRILLION
+57.4 | T087 | 0.285,0.840*2.16>0.285,0.840*2.48 |  |  | 57.6::rBv:AND NOBODY READY
+60.12 | T088 | 0.5,0.35*1.38>0.5,0.35*1.62 |  |  | 60.4::w^:Monday, November 23
+62.42 | T091 | w*1.0>w*1.1 |  | burst | 63.4::w^:A unanimous vote & 65.0::yBv:JENSEN IS BACK
+67.04 | T089 | w*1 | talk@T089L |  | 67.1::s0:He's back? & 68.1::s0:He's been gone\neleven days!
+70.3 | T090 | w*1 | talk@T090L |  | 70.4::s0:My yogurt lasts\nlonger than that.
+72.45 | T089 | 0.365,0.380*1.55 | talk@T089L |  | 72.5::s0:Stop talking,\nand buy!
+74.84 | T091 | 0.500,0.543*2.16>0.500,0.543*2.48 |  | confetti | 75.1::yB^:CHEERS IN THE LOBBY
+77.18 | T091 | 0.5,0.5*1.24>0.5,0.5*1.46 |  | confetti | 77.9::w^:"A better CEO & 79.0::yv:the second time around"
+80.76 | T002 | w*1.0>w*1.1 |  | bills | 81.6::yBv:+31.5%
+83.42 | T002 | 0.2,0.6*1.73>0.2,0.6*1.47 |  | bills,confetti | 83.7::w^:The biggest one-day gain & 85.4::yv:of any American company
 == 13
-0 | N095 | w*1.0>w*1.15 | | | 0.2::w^:And then... & 1.2::rBv:ALL GONE
-2.7 | N095 | .5,.8*1.5>.75,.6*1.5 | | | 3.0::w^:Within weeks & 4.9::rBv:RALLY WIPED OUT
-7.1 | N095 | w*1.0 | jensen_jacket@.5*900~1060 | | 7.4::w^:He has his job back...
-8.7 | N098 | w*1.15>w*1.0 | | | 9.2::yBv:INVESTIGATORS STAY
-11.44 | N096 | w*1.0>.5,.5*1.25 | | cameras | 11.6::yB^:DECEMBER 3 & 13.6::wv:The Senate Banking Committee
-15.3 | N096 | w*1.0 | jensen_jacket@.2*880~1060 senator@.8*880~1060< | cameras | 15.5::yB^:UNDER OATH
-18.18 | N096 | .5,.4*1.5 | jensen_jacket@.5*1450~1400 | | 18.8::w^:He knew of real smuggling cases
-21.6 | N086 | .35,.35*1.5>.45,.6*1.8 | | | 21.8::w^:...into China & 23.4::yv:but had not seen Megaspeed do it
-25.48 | N096 | w*1.0 | jensen_jacket@.25*900~1060 | | 26.4::yB^:"MORE CAREFUL"
-27.8 | N097 | w*1.0>.45,.45*1.3 | | | 28.4::w^:A financial report
-31.0 | N097 | .5,.15*1.7>.45,.15*2.3 | | shake | 31.2::rBv:ALREADY LATE
-32.96 | N098 | w*1.0>.3,.45*1.6 | | | 33.8::yBv:JUSTICE DEPARTMENT
-35.04 | N098 | .53,.35*1.7>.52,.35*2.0 | | | 35.1::yBv:THE SEC
-36.12 | N098 | .75,.45*1.7>.72,.45*2.0 | | | 36.3::yBv:COMMERCE DEPARTMENT
-38.48 | N098 | .5,.8*1.7>.5,.8*2.4 | | | 38.8::yBv:ALL ON MEGASPEED
-40.08 | N084 | w*1.0>.85,.6*1.4 | | | 40.4::w^:That same week & 42.0::yv:A businessman is charged
-44.3 | N084 | .6,.5*1.7>.3,.5*1.5 | | bills | 45.7::yBv:$2.5 BILLION
-47.3 | N086 | w*1.15>.75,.65*1.4 | | | 47.6::w^:Servers with Nvidia chips & 49.4::rBv:TO CHINA?
-50.62 | N101 | .2,.4*1.6>w*1.0 | | | 51.2::w^:The report also reveals & 53.8::yBv:A GRAND JURY SUBPOENA
-55.6 | N101 | .72,.5*1.5>.78,.5*2.0 | | | 56.3::yBv:A FULL YEAR EARLIER
-58.12 | N099 | w*1.0>w*1.15 | | | 58.6::w^:What it cost Jensen
-61.5 | N099 | w*1.0 | jensen_jacket@.2*900~1060 | bills | 62.4::w^:Stock awards given up
-64.4 | N099 | .5,.6*1.4>.5,.6*1.9 | | bills | 64.6::yBv:UP TO $189 MILLION
-66.88 | N099 | .5,.62*1.8>.5,.62*3.0 | | | 67.2::w^:His new salary & 68.4::yBv:$1
+0 | T092 | w*1.0>w*1.1 |  |  | 0.2::w^:And then... & 1.2::rBv:ALL GONE
+2.7 | T092 | 0.42,0.58*1.46>0.42,0.58*1.24 |  |  | 3.0::w^:Within weeks & 4.9::rBv:RALLY WIPED OUT
+7.1 | T092 | 0.390,0.393*2.16>0.390,0.393*2.48 |  |  | 7.4::w^:He has his job back...
+8.7 | T095 | w*1.0>w*1.1 |  |  | 9.2::yBv:INVESTIGATORS STAY
+11.44 | T093 | w*1.14>w*1.02 |  | cameras | 11.6::yB^:DECEMBER 3 & 13.6::wv:The Senate Banking Committee
+15.3 | T094 | w*1.0>w*1.1 |  | cameras | 15.5::yBv:UNDER OATH
+18.18 | T093 | 0.45,0.55*1.56>0.45,0.55*1.84 |  |  | 18.8::w^:He knew of real smuggling cases
+21.6 | T081 | w*1.0>w*1.1 |  |  | 21.8::w^:...into China & 23.4::yv:but had not seen Megaspeed do it
+25.48 | T094 | 0.540,0.467*1.28>0.540,0.467*1.47 |  |  | 26.4::yBv:"MORE CAREFUL"
+27.8 | T087 | 0.5,0.45*1.51>0.5,0.45*1.29 |  |  | 28.4::w^:A financial report
+31.0 | T087 | 0.7,0.42*1.56>0.7,0.42*1.84 |  | shake | 31.2::rBv:ALREADY LATE
+32.96 | T095 | 0.245,0.480*2.16>0.245,0.480*2.48 |  |  | 33.8::yBv:JUSTICE DEPARTMENT
+35.04 | T095 | 0.35,0.5*1.66>0.35,0.5*1.94 |  |  | 35.1::yBv:THE SEC
+36.12 | T095 | 0.760,0.490*2.16>0.760,0.490*2.48 |  |  | 36.3::yBv:COMMERCE DEPARTMENT
+38.48 | T095 | 0.5,0.65*1.84>0.5,0.65*2.16 |  |  | 38.8::yBv:ALL ON MEGASPEED
+40.08 | T080 | w*1.14>w*1.02 |  |  | 40.4::w^:That same week & 42.0::yv:A businessman is charged
+44.3 | T080 | 0.3,0.6*1.56>0.3,0.6*1.84 |  | bills | 45.7::yBv:$2.5 BILLION
+47.3 | T114 | w*1.0>w*1.1 |  |  | 47.6::w^:Servers with Nvidia chips & 49.4::rBv:TO CHINA?
+50.62 | T098 | w*1.0>w*1.1 |  |  | 51.2::w^:The report also reveals & 53.8::yBv:A GRAND JURY SUBPOENA
+55.6 | T098 | 0.405,0.420*2.16>0.405,0.420*2.48 |  |  | 56.3::yBv:A FULL YEAR EARLIER
+58.12 | T097 | w*1.0>w*1.1 |  |  | 58.6::w^:What it cost Jensen
+61.5 | T097 | 0.520,0.216*1.17>0.520,0.216*1.35 |  | bills | 62.4::w^:Stock awards given up
+64.4 | T097 | 0.5,0.4*1.29>0.5,0.4*1.51 |  | bills | 64.6::yBv:UP TO $189 MILLION
+66.88 | T096 | 0.5,0.62*1.47>0.5,0.62*1.73 |  |  | 67.2::w^:His new salary & 68.4::yBv:$1
 69.36 | LINE | Nvidia since October; 69.4~$239~.08~.8; 71.0~~.5~.55; 72.3~Cut in half~.88~.15~30~-110 | | |
-74.18 | N100 | .75,.6*1.5>.5,.45*1.2 | | | 74.5::w^:A small bounce since then
-76.56 | N101 | w*1.0>w*1.15 | | | 76.8::w^:Singapore & 78.9::yBv:MEGASPEED TO BE CHARGED
-80.9 | N101 | .85,.6*1.5>.78,.55*1.9 | | | 81.3::w^:It still denies any wrongdoing
-83.2 | N101 | w*1.0 | jensen_jacket@.35*900~1060 | | 83.5::w^:As this video was being made
-85.3 | N101 | .3,.4*1.5>w*1.0 | | | 85.5::w^:Jensen and Nvidia: & 86.9::yBv:NOT CHARGED
-88.86 | N102 | w*1.15>w*1.0 | | dust | 89.1::w^:Three days before Christmas
-91.1 | N102 | .5,.5*1.4>.5,.5*1.9 | | dust | 91.6::yBv:NOBODY EXPECTED THIS
+74.18 | T097 | 0.4,0.3*1.62>0.4,0.3*1.38 |  |  | 74.5::w^:A small bounce since then
+76.56 | T098 | 0.3,0.5*1.38>0.3,0.5*1.62 |  |  | 76.8::w^:Singapore & 78.9::yBv:MEGASPEED TO BE CHARGED
+80.9 | T098 | 0.710,0.353*2.16>0.710,0.353*2.48 |  |  | 81.3::w^:It still denies any wrongdoing
+83.2 | T096 | 0.500,0.403*2.16>0.500,0.403*2.48 |  |  | 83.5::w^:As this video was being made
+85.3 | T005 | w*1.0>w*1.1 |  |  | 85.5::w^:Jensen and Nvidia: & 86.9::yBv:NOT CHARGED
+88.86 | T099 | w*1.14>w*1.02 |  | dust | 89.1::w^:Three days before Christmas
+91.1 | T099 | 0.8,0.6*1.66>0.8,0.6*1.94 |  | dust | 91.6::yBv:NOBODY EXPECTED THIS
 == 14
-0 | N108 | w*1.0>.5,.5*1.25 | | shake | 0.2::w^:Iranian attack drones
-2.2 | N103 | w*1.0>.65,.6*1.3 | | | 2.5::w^:The Middle East
-4.36 | N102 | .5,.5*1.4>.5,.5*1.8 | | dust | 4.9::yBv:SOME NEVER EXPLODED
-6.44 | N102 | w*1.0 | soldier@.15*860~1060 | dust | 7.4::w^:Almost in one piece
-8.82 | N102 | .62,.4*1.8>.4,.65*1.8 | | dust | 9.4::yBv:A GIFT FOR INVESTIGATORS
-11.42 | N104 | w*1.0>.35,.4*1.4 | | | 11.6::yB^:AUGUST & 13.0::wv:Experts open them up
+0 | T100 | w*1.0>w*1.1 |  | shake | 0.2::w^:Iranian attack drones
+2.2 | T100 | 0.7,0.7*1.84>0.7,0.7*1.56 |  |  | 2.5::w^:The Middle East
+4.36 | T099 | 0.205,0.550*2.16>0.205,0.550*2.48 |  | dust | 4.9::yBv:SOME NEVER EXPLODED
+6.44 | T099 | 0.75,0.6*1.84>0.75,0.6*2.16 |  | dust | 7.4::w^:Almost in one piece
+8.82 | T099 | 0.5,0.6*1.40>0.5,0.6*1.20 |  | dust | 9.4::yBv:A GIFT FOR INVESTIGATORS
+11.42 | T101 | w*1.0>w*1.1 |  |  | 11.6::yB^:AUGUST & 13.0::wv:Experts open them up
 15.16 | NEWS | December 22; 15.2~NVIDIA INSIDE\nIRANIAN DRONES~Report~drone | | |
-18.78 | N105 | .5,.55*1.4>.48,.55*2.0 | | | 19.2::yBv:NVIDIA COMPUTERS
-21.76 | N104 | .3,.5*1.5 | soldier@.5*1450~1400 | | 21.8::s0:What does it say\non the chip?
-23.5 | N104 | .7,.5*1.5 | technician@.5*1450~1400< | | 23.6::s0:You're not going\nto like this.
-25.28 | N105 | w*1.0>.4,.4*1.4 | | | 25.9::yBv:IS IT TRUE?
-27.12 | N105 | .5,.6*1.4>w*1.0 | | | 27.4::w^:What we know
-29.04 | N082 | w*1.15>w*1.0 | | | 29.3::w^:From American defense officials & 31.9::yv:who asked not to be named
-33.76 | N118 | .3,.3*1.5>.7,.3*1.5 | | | 34.1::w^:The CIA: no comment
-35.94 | N105 | .5,.5*1.5>.5,.55*1.2 | | | 36.2::w^:A serious report & 37.6::yv:not an official announcement
-39.64 | N114 | w*1.0>.5,.5*1.25 | | | 40.1::w^:Not the giant ChatGPT chips
-43.14 | N105 | .5,.55*1.8>.45,.55*2.4 | | | 44.3::yBv:JETSON
-45.6 | N105 | .68,.75*2.0>.55,.6*1.5 | | | 46.4::w^:It fits in your hand
-48.72 | N106 | w*1.0>.25,.5*1.3 | | | 48.9::yBv:ROBOTS
-49.98 | N106 | .2,.55*1.8>.25,.55*2.1 | | | 50.1::yBv:DELIVERY MACHINES
-51.34 | N106 | .8,.6*1.5>.83,.62*2.0 | | | 52.2::yBv:STUDENT PROJECTS
-53.78 | N111 | w*1.15>w*1.0 | | | 54.2::w^:A starter kit & 55.2::yBv:ABOUT $400
-56.6 | N111 | w*1.0 | ai_student@.85*860~1060< | | 56.8::w^:You can order one online
-57.95 | N108 | w*1.0>.6,.5*1.4 | | | 58.2::yBv:WHY IN A DRONE?
-60.72 | N107 | w*1.0>.5,.5*1.3 | | | 61.5::w^:It looks at a video & 63.0::yBv:AND UNDERSTANDS IT
-65.04 | N108 | .35,.5*1.5>.3,.5*1.8 | | shake | 65.6::w^:Signal jammed? & 66.6::rBv:LOST
-68.48 | N108 | .6,.55*1.7>.6,.55*2.6 | | | 69.0::w^:Its own eyes & 70.3::yBv:ITS OWN BRAIN
-71.5 | N107 | .5,.5*1.5>.52,.5*2.2 | | | 71.8::w^:It might even & 72.9::rBv:PICK A TARGET
-75.0 | N108 | w*1.2>w*1.0 | | | 75.4::w^:Nobody has publicly shown & 77.4::yv:these drones could do that
-79.16 | N107 | w*1.3>w*1.05 | | | 79.6::w^:But experts say & 81.4::yBv:IT IS POSSIBLE
-83.02 | N110 | .65,.85*1.8>w*1.0 | | | 83.3::w^:Now follow the route
-85.18 | N110 | .6,.4*1.5>.6,.35*1.9 | | | 85.5::w^:America bans trade with Iran
-87.8 | N110 | .6,.35*1.9>.5,.45*1.2 | | shake | 88.0::yBv:SINCE 1995
-89.94 | N109 | w*1.0>w*1.15 | | | 90.2::w^:According to the officials
-91.66 | N109 | .3,.6*1.6>.7,.6*1.6 | | | 92.2::yBv:MIDDLEMEN
+18.78 | T101 | 0.4,0.65*2.16>0.4,0.65*1.84 |  |  | 19.2::yBv:NVIDIA COMPUTERS
+21.76 | T102 | 0.440,0.390*1.55 | talk@T102L |  | 21.8::s0:What does it say\non the chip?
+23.5 | T103 | w*1 | talk@T103L |  | 23.6::s0:You're not going\nto like this.
+25.28 | T102 | w*1.14>w*1.02 |  |  | 25.9::yBv:IS IT TRUE?
+27.12 | T102 | 0.5,0.65*1.66>0.5,0.65*1.94 |  |  | 27.4::w^:What we know
+29.04 | T077 | w*1.0>w*1.1 |  |  | 29.3::w^:From American defense officials & 31.9::yv:who asked not to be named
+33.76 | T117 | w*1.0>w*1.1 |  |  | 34.1::w^:The CIA: no comment
+35.94 | T103 | w*1.14>w*1.02 |  |  | 36.2::w^:A serious report & 37.6::yv:not an official announcement
+39.64 | T111 | w*1.0>w*1.1 |  |  | 40.1::w^:Not the giant ChatGPT chips
+43.14 | T104 | w*1.0>w*1.1 |  |  | 44.3::yBv:JETSON
+45.6 | T104 | 0.55,0.65*2.16>0.55,0.65*1.84 |  |  | 46.4::w^:It fits in your hand
+48.72 | T104 | 0.240,0.490*2.16>0.240,0.490*2.48 |  |  | 48.9::yBv:ROBOTS
+49.98 | T104 | 0.5,0.4*1.62>0.5,0.4*1.38 |  |  | 50.1::yBv:DELIVERY MACHINES
+51.34 | T104 | 0.780,0.440*2.16>0.780,0.440*2.48 |  |  | 52.2::yBv:STUDENT PROJECTS
+53.78 | T102 | 0.66,0.4*2.16>0.66,0.4*1.84 |  |  | 54.2::w^:A starter kit & 55.2::yBv:ABOUT $400
+56.6 | T104 | 0.780,0.313*2.16>0.780,0.313*2.48 |  |  | 56.8::w^:You can order one online
+57.95 | T105 | w*1.0>w*1.1 |  |  | 58.2::yBv:WHY IN A DRONE?
+60.72 | T105 | 0.7,0.35*1.94>0.7,0.35*1.66 |  |  | 61.5::w^:It looks at a video & 63.0::yBv:AND UNDERSTANDS IT
+65.04 | T105 | 0.32,0.3*1.66>0.32,0.3*1.94 |  | shake | 65.6::w^:Signal jammed? & 66.6::rBv:LOST
+68.48 | T105 | 0.72,0.35*2.48>0.72,0.35*2.12 |  |  | 69.0::w^:Its own eyes & 70.3::yBv:ITS OWN BRAIN
+71.5 | T105 | 0.65,0.65*1.66>0.65,0.65*1.94 |  |  | 71.8::w^:It might even & 72.9::rBv:PICK A TARGET
+75.0 | T105 | 0.35,0.65*1.94>0.35,0.65*1.66 |  |  | 75.4::w^:Nobody has publicly shown & 77.4::yv:these drones could do that
+79.16 | T101 | 0.580,0.293*2.16>0.580,0.293*2.48 |  |  | 79.6::w^:But experts say & 81.4::yBv:IT IS POSSIBLE
+83.02 | T107 | w*1.0>w*1.1 |  |  | 83.3::w^:Now follow the route
+85.18 | T107 | 0.25,0.5*1.94>0.25,0.5*1.66 |  |  | 85.5::w^:America bans trade with Iran
+87.8 | T107 | 0.540,0.590*2.16>0.540,0.590*2.48 |  | shake | 88.0::yBv:SINCE 1995
+89.94 | T106 | w*1.0>w*1.1 |  |  | 90.2::w^:According to the officials
+91.66 | T106 | 0.5,0.5*1.84>0.5,0.5*1.56 |  |  | 92.2::yBv:MIDDLEMEN
 93.5 | MAP | route; 93.8~pin~Malaysia~Malaysia~r; 95.6~route~Malaysia~China~.6; 96.0~pin~China~China~r; 96.8~route~China~Tehran~.9; 97.5~pin~Tehran~Tehran~r | | |
-98.96 | N110 | w*1.0>.65,.8*1.6 | | | 99.3::w^:Nobody says that Nvidia & 100.4::w^+:sold them to Iran
-102.12 | N025 | w*1.0 | jensen_jacket@.3*900~1060 | | 102.4::yB^:NVIDIA'S ANSWER
-104.3 | N025 | .5,.6*1.6>w*1.0 | | | 104.6::w^:It opposes any use & 105.2::w^+:by enemy armies
-106.46 | N109 | .5,.5*1.8>.5,.6*1.4 | | | 107.0::w^:And supports stopping smuggling
-109.48 | N111 | w*1.0>.5,.5*1.4 | | | 110.9::w^:It can't follow every computer
-112.9 | N111 | .4,.7*1.8>.7,.65*1.6 | | | 113.5::yBv:SOLD SECOND-HAND
-115.26 | N112 | w*1.0>w*1.15 | | snow | 115.5::yB^:A WARNING & 117.0::yBv:2025
-118.5 | N112 | .75,.35*1.5>.8,.35*1.9 | | snow | 118.8::w^:Ukraine's military intelligence
-120.9 | N112 | .45,.7*1.4>.45,.72*2.0 | | snow | 121.4::yBv:A JETSON & 122.9::w^:inside a Shahed drone
-125.02 | N112 | .75,.33*1.7>w*1.0 | | snow | 125.4::w^:Fired by Russia & 126.3::yv:at Ukrainian cities
-127.7 | N103 | w*1.0>.3,.3*1.3 | | | 128.0::w^:We still don't know & 129.0::yBv:HOW MANY DRONES
-130.72 | N103 | .65,.65*1.5>.65,.65*2.1 | | | 131.0::w^:Which bases? & 133.2::yv:Was anyone hurt?
-134.94 | N102 | w*1.0>.5,.5*1.3 | | dust | 135.5::w^:Hard to forget
-137.2 | N106 | w*1.15>w*1.0 | | | 137.5::w^:Built for robots and students
-139.3 | N108 | .5,.5*1.3>.6,.55*1.9 | | shake | 139.6::rBv:FOUND IN A WEAPON
-140.9 | N103 | w*1.0 | soldier@.3*900~1060 | | 141.0::w^:Aimed at soldiers
+98.96 | T106 | 0.175,0.473*2.16>0.175,0.473*2.48 |  |  | 99.3::w^:Nobody says that Nvidia & 100.4::w^+:sold them to Iran
+102.12 | T108 | w*1.0>w*1.1 |  |  | 102.4::yB^:NVIDIA'S ANSWER
+104.3 | T108 | 0.500,0.263*2.16>0.500,0.263*2.48 |  |  | 104.6::w^:It opposes any use & 105.2::w^+:by enemy armies
+106.46 | T106 | 0.880,0.473*2.16>0.880,0.473*2.48 |  |  | 107.0::w^:And supports stopping smuggling
+109.48 | T108 | 0.5,0.62*1.20>0.5,0.62*1.40 |  |  | 110.9::w^:It can't follow every computer
+112.9 | T106 | 0.8,0.5*1.56>0.8,0.5*1.84 |  |  | 113.5::yBv:SOLD SECOND-HAND
+115.26 | T109 | w*1.0>w*1.1 |  | snow | 115.5::yB^:A WARNING & 117.0::yBv:2025
+118.5 | T109 | 0.610,0.323*2.16>0.610,0.323*2.48 |  | snow | 118.8::w^:Ukraine's military intelligence
+120.9 | T109 | 0.35,0.75*1.66>0.35,0.75*1.94 |  | snow | 121.4::yBv:A JETSON & 122.9::w^:inside a Shahed drone
+125.02 | T109 | 0.5,0.3*1.62>0.5,0.3*1.38 |  | snow | 125.4::w^:Fired by Russia & 126.3::yv:at Ukrainian cities
+127.7 | T100 | w*1.0>w*1.1 |  |  | 128.0::w^:We still don't know & 129.0::yBv:HOW MANY DRONES
+130.72 | T100 | 0.65,0.75*2.27>0.65,0.75*1.93 |  |  | 131.0::w^:Which bases? & 133.2::yv:Was anyone hurt?
+134.94 | T099 | w*1.0>w*1.1 |  | dust | 135.5::w^:Hard to forget
+137.2 | T104 | w*1.0>w*1.1 |  |  | 137.5::w^:Built for robots and students
+139.3 | T101 | w*1.14>w*1.02 |  | shake | 139.6::rBv:FOUND IN A WEAPON
+140.9 | T100 | 0.270,0.293*2.16>0.270,0.293*2.48 |  |  | 141.0::w^:Aimed at soldiers
 == 15
-0 | N113 | w*1.0>.5,.35*1.4 | | snow | 0.3::yBv:OUT OF PATIENCE
-3.0 | N113 | .5,.35*1.5>.5,.3*2.0 | | snow | 3.9::w^:The House passes a bill
-5.6 | N113 | .25,.65*1.7>.7,.65*1.7 | | snow | 6.3::w^:On chip exports
-7.8 | N113 | .5,.4*1.2>.5,.3*1.7 | | snow,flash | 8.0::yBv:331 TO 0
-11.1 | N096 | w*1.0 | senator@.25*900~1060 chairman@.75*900~1060< | | 11.4::w^:When did Congress last agree?
-14.4 | N114 | w*1.0>.5,.5*1.25 | | | 14.8::w^:Chipmakers must keep track
-17.2 | N114 | .5,.5*1.5>.52,.55*2.0 | | | 17.6::yBv:WHERE ARE THE CHIPS?
-20.1 | N098 | .5,.8*2.0>.5,.5*1.1 | | | 20.4::w^:If some go missing & 21.4::yBv:WARN WASHINGTON
-22.76 | N113 | .5,.8*1.8>w*1.0 | | snow | 23.0::yB^:CHRISTMAS EVE
-25.0 | N113 | .5,.3*1.4>.5,.3*1.8 | | snow | 25.8::w^:"A lot of problems"... & 27.6::yBv:BUT HE'LL SIGN IT
-28.66 | N115 | w*1.2>w*1.0 | | | 28.9::yBv:ONE CATCH
-30.76 | N114 | .5,.4*1.2>w*1.0 | | | 31.5::w^:The rules are for giant chips
-34.32 | N115 | .52,.5*1.5>.52,.62*2.2 | | | 34.8::w^:Not clearly for a little Jetson
-37.44 | N114 | .25,.7*1.6>.75,.65*1.6 | | | 37.8::yBv:EASY TO GUARD
-41.26 | N115 | .52,.64*2.0>.52,.64*3.2 | | | 41.6::w^:Much harder: & 42.9::yBv:A COAT POCKET
+0 | T110 | w*1.0>w*1.1 |  |  | 0.3::yBv:OUT OF PATIENCE
+3.0 | T110 | 0.2,0.7*1.84>0.2,0.7*1.56 |  |  | 3.9::w^:The House passes a bill
+5.6 | T110 | 0.8,0.7*1.56>0.8,0.7*1.84 |  |  | 6.3::w^:On chip exports
+7.8 | T110 | 0.5,0.4*1.73>0.5,0.4*1.47 |  | flash | 8.0::yBv:331 TO 0
+11.1 | T094 | w*1.0>w*1.1 |  |  | 11.4::w^:When did Congress last agree?
+14.4 | T112 | w*1.14>w*1.02 |  |  | 14.8::w^:Chipmakers must keep track
+17.2 | T112 | 0.385,0.480*2.16>0.385,0.480*2.48 |  |  | 17.6::yBv:WHERE ARE THE CHIPS?
+20.1 | T112 | 0.7,0.4*1.94>0.7,0.4*1.66 |  |  | 20.4::w^:If some go missing & 21.4::yBv:WARN WASHINGTON
+22.76 | T113 | w*1.0>w*1.1 |  |  | 23.0::yB^:CHRISTMAS EVE
+25.0 | T113 | 0.5,0.7*1.84>0.5,0.7*1.56 |  |  | 25.8::w^:"A lot of problems"... & 27.6::yBv:BUT HE'LL SIGN IT
+28.66 | T114 | w*1.14>w*1.02 |  |  | 28.9::yBv:ONE CATCH
+30.76 | T111 | w*1.14>w*1.02 |  |  | 31.5::w^:The rules are for giant chips
+34.32 | T114 | 0.785,0.393*2.16>0.785,0.393*2.48 |  |  | 34.8::w^:Not clearly for a little Jetson
+37.44 | T111 | 0.5,0.5*1.47>0.5,0.5*1.73 |  |  | 37.8::yBv:EASY TO GUARD
+41.26 | T111 | 0.080,0.633*2.16>0.080,0.633*2.48 |  |  | 41.6::w^:Much harder: & 42.9::yBv:A COAT POCKET
 == 16
-0 | N116 | w*1.0>w*1.12 | | | 0.3::yB^:THE WHOLE JOURNEY
-1.96 | N116 | w*1.0 | jensen_boy@.15*760~1060 | | 2.2::w^:A nine-year-old, a toilet brush
-4.32 | N116 | .35,.55*1.8>.35,.55*2.2 | | | 4.5::w^:A booth with free refills
-6.44 | N116 | .6,.4*1.8>.6,.4*2.3 | | | 6.6::yBv:A WRONG CHIP
-7.5 | N044 | w*1.0 | jensen_founder@.26*880~1060 console_boss@.74*880~1060< | | 7.8::w^:An honest conversation
-10.52 | N057 | w*1.15>w*1.0 | | | 10.8::w^:Software nobody wanted
-12.6 | N057 | .65,.5*1.4>.75,.4*1.8 | | | 12.9::w^:A future nobody else could see
-15.26 | N116 | w*1.0 | jensen_jacket@.3*900~1060 | | 15.6::yB^:HE WAS RIGHT
-18.0 | N065 | w*1.15>.75,.3*1.4 | | speed | 19.0::w^:Again and again & 21.0::yBv:FOR 30 YEARS
-22.76 | N117 | w*1.0>.5,.5*1.25 | | | 23.6::rBv:THE DANGER
-24.7 | N117 | .5,.3*1.6>.5,.75*1.8 | | dust | 25.2::w^:One person, always right? & 27.2::yBv:PEOPLE STOP CHECKING
-28.7 | N118 | w*1.0>w*1.2 | | | 29.1::w^:Nobody ready to replace him
-30.9 | N118 | .15,.7*1.6>.85,.7*1.6 | | | 31.3::w^:Where had all the chips gone?
-34.28 | N118 | .55,.6*1.6>.57,.55*2.2 | | | 34.8::w^:One man's private life & 36.0::rBv:$1 TRILLION
-38.3 | N119 | w*1.0>.5,.35*1.4 | | | 38.6::yBv:THE BRAIN OF THE WORLD
-41.18 | N119 | .5,.3*1.8>.5,.3*2.1 | | | 41.4::yBv:CHATBOTS
-42.9 | N119 | .2,.7*1.8>.22,.7*2.0 | | | 43.0::yB^:HOSPITALS
-43.92 | N119 | .42,.85*2.0>.44,.85*2.3 | | | 44.0::yB^:CARS
-44.96 | N119 | .8,.7*1.6>.8,.7*1.9 | | | 45.1::w^:And now...
-46.6 | N112 | .45,.7*1.4>.45,.72*2.0 | | snow | 46.8::rBv:WEAPONS
-49.62 | N120 | w*1.0>w*1.12 | | dust | 50.0::w^:The real lesson
-51.74 | N120 | .55,.88*1.8>.56,.9*2.6 | | dust | 52.3::w^:The most powerful chip on Earth
-54.3 | N120 | .5,.55*1.5>.5,.55*1.2 | | dust | 54.6::w^:You can't always choose
-56.0 | N120 | .55,.85*1.6>w*1.0 | | dust | 56.2::yB^:WHOSE HANDS IT ENDS UP IN
+0 | T115 | w*1.0>w*1.1 |  |  | 0.3::yB^:THE WHOLE JOURNEY
+1.96 | T115 | 0.230,0.593*2.16>0.230,0.593*2.48 |  |  | 2.2::w^:A nine-year-old, a toilet brush
+4.32 | T115 | 0.4,0.6*1.66>0.4,0.6*1.94 |  |  | 4.5::w^:A booth with free refills
+6.44 | T115 | 0.6,0.45*1.94>0.6,0.45*1.66 |  |  | 6.6::yBv:A WRONG CHIP
+7.5 | T027 | w*1.14>w*1.02 |  |  | 7.8::w^:An honest conversation
+10.52 | T044 | w*1.14>w*1.02 |  |  | 10.8::w^:Software nobody wanted
+12.6 | T044 | 0.320,0.296*1.66>0.320,0.296*1.91 |  |  | 12.9::w^:A future nobody else could see
+15.26 | T115 | 0.770,0.173*2.16>0.770,0.173*2.48 |  |  | 15.6::yB^:HE WAS RIGHT
+18.0 | T056 | w*1.0>w*1.1 |  | speed | 19.0::w^:Again and again & 21.0::yBv:FOR 30 YEARS
+22.76 | T116 | w*1.0>w*1.1 |  |  | 23.6::rBv:THE DANGER
+24.7 | T117 | w*1.14>w*1.02 |  | dust | 25.2::w^:One person, always right? & 27.2::yBv:PEOPLE STOP CHECKING
+28.7 | T117 | 0.715,0.303*2.16>0.715,0.303*2.48 |  |  | 29.1::w^:Nobody ready to replace him
+30.9 | T112 | w*1.0>w*1.1 |  |  | 31.3::w^:Where had all the chips gone?
+34.28 | T082 | w*1.14>w*1.02 |  |  | 34.8::w^:One man's private life & 36.0::rBv:$1 TRILLION
+38.3 | T004 | w*1.0>w*1.1 |  |  | 38.6::yBv:THE BRAIN OF THE WORLD
+41.18 | T118 | w*1.14>w*1.02 |  |  | 41.4::yBv:CHATBOTS
+42.9 | T118 | 0.3,0.6*1.56>0.3,0.6*1.84 |  |  | 43.0::yB^:HOSPITALS
+43.92 | T004 | 0.65,0.62*2.05>0.65,0.62*1.75 |  |  | 44.0::yB^:CARS
+44.96 | T119 | w*1.0>w*1.1 |  |  | 45.1::w^:And now...
+46.6 | T109 | w*1.0>w*1.1 |  | snow | 46.8::rBv:WEAPONS
+49.62 | T120 | w*1.0>w*1.1 |  | dust | 50.0::w^:The real lesson
+51.74 | T120 | 0.55,0.85*2.38>0.55,0.85*2.02 |  | dust | 52.3::w^:The most powerful chip on Earth
+54.3 | T120 | 0.890,0.343*2.16>0.890,0.343*2.48 |  | dust | 54.6::w^:You can't always choose
+56.0 | T120 | 0.5,0.55*1.40>0.5,0.55*1.20 |  | dust | 56.2::yB^:WHOSE HANDS IT ENDS UP IN

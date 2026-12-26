@@ -40,7 +40,7 @@ if len(g) > len(shots) * .06:
     bad.append(f'{len(g)} drawn shots (maps, charts, text cards) in {len(shots)}: {int(len(shots) * .06)} at most')
 if any(j - i == 1 for i, j in zip(g, g[1:])):
     bad.append('two drawn shots in a row')
-act = sum(bool(s['act']) for n in P for s in P[n])
+act = sum(bool(s['act']) or s['img'] in getattr(film, 'HEADS', {}) for n in P for s in P[n])
 if act < len(shots) * .2:
     bad.append(f'only {act} shots with characters: {int(len(shots) * .2)} needed')
 avg = shots[-1][1] / len(shots)

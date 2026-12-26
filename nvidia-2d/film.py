@@ -17,6 +17,10 @@ VO = dict(enumerate((52.349388, 62.249796, 85.968980, 95.268571, 49.371429, 88.3
 DUR = {**VO, 16: VO[16] + 2.5}          # the last picture holds a little, then fades
 nrm = lambda s: re.sub(r"[^a-z0-9]", '', s.lower())
 SPECIAL = tuple(cards.KINDS)
+rows = lambda p: [l.split() for l in open(p) if l.strip() and l[0] != '#'] if os.path.exists(p) else []
+HEADS = {r[0]: [tuple(map(float, x.split(','))) for x in r[1:]] for r in rows('heads.txt')}          # drawn heads: x, y, half width
+MOUTHS = {r[0]: tuple(map(float, r[1:])) for r in rows('mouths.txt')}
+FACES = json.load(open('scenes/faces.json')) if os.path.exists('scenes/faces.json') else {}
 _pic, _pup = {}, {}
 
 
@@ -24,6 +28,49 @@ def picture(n):
     if n not in _pic:
         _pic[n] = cv2.resize(cv2.imread(f'scenes/{n}.jpg'), (SW, SH))
     return _pic[n]
+
+
+def mouth(im, key, sh):
+    """The drawn mouth is painted over with the skin around it, then drawn in the shape of the sound."""
+    x, y, a, b = MOUTHS[key]
+    r = HEADS[key[:-1]][0 if key[-1] == 'L' else -1][2]
+    ring = np.array([im[int(y + (b + 5) * math.sin(q)), int(x + (a + 5) * math.cos(q))] for q in np.linspace(0, 6.28, 40)])
+    g = ring.sum(1)
+    e.wipe(im, (x, y), (a, b), np.median(ring[g >= np.percentile(g, 40)], 0))
+    s = r * SW / 95
+    w, h = e.SHAPE.get(sh, (17, 0))
+    if h:
+        e.ell(im, (x, y + h * s * .2), (w * s, h * s), INK)
+        if h > 9:
+            e.ell(im, (x, y + h * s * .7), (w * s * .55, h * s * .35), (70, 60, 190))
+    else:
+        e.line(im, [(x - 14 * s, y + 2 * s), (x, y), (x + 14 * s, y + 2 * s)], INK, 4 * s)
+
+
+def alive(name, t, talk=None, sh=None):
+    """The drawing at time t: eyes blink, heads move a little, the speaker's mouth follows the voice."""
+    im = picture(name)
+    if name not in HEADS:
+        return im
+    im = im.copy()
+    if talk:
+        mouth(im, talk, sh)
+    for k, q in enumerate(FACES.get(name, [])):
+        c = e.mid(q)
+        hd = [i for i, (x, y, r) in enumerate(HEADS[name]) if math.hypot(c[0] - x * SW, c[1] - y * SH) < r * SW]
+        if not hd:
+            continue
+        seed = (e.hash_(name) + k * 37) % 1000 / 1000
+        if (t + seed * 9) % (2.3 + 1.7 * seed) < .13:
+            for ex, ey, ew, eh in q['eyes']:
+                e.wipe(im, (ex, ey), (ew + 2.5, eh + 2.5), q['skin'])
+                e.line(im, [(ex - ew * 1.2, ey + eh * .1), (ex, ey + eh * .3), (ex + ew * 1.2, ey + eh * .1)], INK, max(2, eh * .26))
+        h = HEADS[name][hd[0]][2] * SW / 9
+        if h >= 9:
+            me = bool(talk) and hd[0] == (0 if talk[-1] == 'L' else len(HEADS[name]) - 1)
+            f, s = 1.2 + seed, h / 17
+            e.warp(im, (name, k), dict(q, h=h), .9 * math.sin(t * f + seed * 20) + me * .8 * math.sin(t * 5.1), 1.4 * s * math.sin(t * (f + .7) + seed * 11) + me * 2 * s * math.sin(t * 13))
+    return im
 
 
 def puppet(n, flip):
@@ -64,6 +111,9 @@ def load():
                 if not t - .06 <= float(x[0]):
                     bad.append(f'line {ln}: {x[1]!r} at {x[0]} is before the shot ({t:.2f})')
         act = [(m[1], float(m[2]) * W, float(m[3]), float(m[4]), bool(m[5])) for m in re.finditer(r'(\w+)@([\d.]+)\*(\d+)~(\d+)(<?)', f[3])]
+        talk = f[3][5:] if f[3].startswith('talk@') else None
+        if talk and talk not in MOUTHS:
+            bad.append(f'line {ln}: no mouth {talk}')
         if act and b:
             bad.append(f'line {ln}: the camera moves while characters move')
         if f[1] not in SPECIAL and not os.path.exists(f'scenes/{f[1]}.jpg'):
@@ -73,13 +123,13 @@ def load():
             w, _, r = c.partition('::')
             st, _, tx = r.partition(':')
             caps.append((when(w, t - .05), st, tx.replace('\\n', '\n')))
-        P[part].append(dict(t=t, img=f[1], a=a or 'w*1', b=b or a or 'w*1', act=act, fx=set(filter(None, (x.strip() for x in f[4].split(',')))), caps=caps, ln=ln, spec=spec))
+        P[part].append(dict(t=t, img=f[1], a=a or 'w*1', b=b or a or 'w*1', act=act, talk=talk, fx=set(filter(None, (x.strip() for x in f[4].split(',')))), caps=caps, ln=ln, spec=spec))
         last = t
     i = 0
     for n, S in P.items():
         for j, s in enumerate(S):
             s['end'] = S[j + 1]['t'] if j + 1 < len(S) else DUR[n]
-            s['whip'] = (0, 1, 0, -1, 0)[i % 5] if not s['act'] else 0
+            s['whip'] = (0, 1, 0, -1, 0)[i % 5] if not s['act'] and not s['talk'] else 0
             i += 1
             for x in (s['spec'] or ('', []))[1]:
                 if float(x[0]) > s['end'] - .25:
@@ -156,8 +206,8 @@ def base(part, s, t):
     if 'shake' in s['fx'] and not s['act'] and 0 <= u - q0 < .55:
         q = 26 * (1 - (u - q0) / .55) / z
         dx, dy, z = q * math.sin(u * 71), q * math.cos(u * 57), z * 1.02
-    im, tr = e.camera(picture(s['img']), (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, z), dx, dy)
     say = [c for c in s['caps'] if c[0] - .05 <= t and re.fullmatch(r's\d', c[1])]
+    im, tr = e.camera(alive(s['img'], t, s['talk'] if say else None, viseme(part, t) if say and s['talk'] else None), (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, z), dx, dy)
     for i, (n, x, size, feet, flip) in enumerate(s['act']):
         puppet(n, flip).draw(im, x, feet, size, t, viseme(part, t) if say and int(say[-1][1][1]) == i else None)
     return im, tr
@@ -172,6 +222,9 @@ def frame(part, S, t):
         q = 1 - u / .13
         im = cv2.blur(np.roll(im, int(260 * q * q) * s['whip'], axis=1), (int(20 + 130 * q), 1))
     H_ = [puppet(n, f).head_at(x, feet, size) for n, x, size, feet, f in s['act']]
+    if s['talk']:                                    # the speaker first, then the others in the picture
+        L = [((x * SW - tr[0]) * tr[2], (y * SH - tr[1]) * tr[2], r * SW * tr[2]) for x, y, r in HEADS[s['img']]]
+        H_ = [L.pop(0 if s['talk'][-1] == 'L' else -1)] + L
     live, pos = [], None
     for c in s['caps']:
         t0, st, tx = c
