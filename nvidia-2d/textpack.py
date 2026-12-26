@@ -40,7 +40,7 @@ def use(e):
 
 def record(part):
     import film
-    e, P = film.e, film.load()[0]
+    e = film.e
     wide, big, real, font = {}, {}, e.sprite, e.font
 
     class Font:
@@ -67,6 +67,7 @@ def record(part):
         return r
 
     e.font, e.sprite = Font, sprite
+    P = film.load()[0]                              # after the swap: placing the captions measures them too
     blank = np.zeros((film.H, film.W, 3), np.uint8)
     base = film.base
     film.base = lambda p, s, t: base(p, s, t) if s['img'] in film.SPECIAL else (blank.copy(), (0, 0, 1))

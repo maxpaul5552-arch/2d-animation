@@ -1,5 +1,5 @@
-"""Puts the full-scene pictures (one drawing, characters included) on the timed shots.   python newpics.py DIR_WITH_JPG PREFIX   ->  scenes/, scenes/faces.json, shots.txt (from shots_v1.txt + remap.txt)
-remap.txt: one word per shot, in order.  = keeps a drawn card;  12w wide;  12f biggest face;  12L / 12R left / right face;  12@x,y*z a point;  12W two-shot or close-up while somebody speaks."""
+"""Brings the full-scene pictures (one drawing, characters included) into the episode.   python newpics.py DIR_WITH_JPG PREFIX   ->  scenes/, scenes/faces.json
+The cutting is done by ../henry-ford-3d/recut.py."""
 import glob, json, os, re, sys
 import cv2, numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -48,56 +48,4 @@ for f in sorted(glob.glob(f'{src}/*.jpg')):
         faces.append(dict(eyes=[[round(float(v), 1) for v in e[:4]] for e in (a, b)], skin=[int(v) for v in np.median([a[4], b[4]], 0)], h=round((a[3] + b[3]) / 2, 1), d=round(b[0] - a[0], 1)))
     F[n] = sorted(faces, key=lambda q: -q['d'])[:14]
 json.dump(F, open('scenes/faces.json', 'w'))
-H = {l.split()[0]: [tuple(map(float, x.split(','))) for x in l.split()[1:]] for l in open('heads.txt') if l.strip() and l[0] != '#'}      # x, y, half width
-MO = {l.split()[0] for l in open('mouths.txt') if l.strip() and l[0] != '#'}
-M = [w for l in open('remap.txt') if l.strip() and l[0] != '#' for w in l.split()]
-out, k, miss, seen = [], 0, [], {}
-for l in open('shots_v1.txt', encoding='utf8').read().split('\n'):
-    if not l.strip() or l[0] in '#=':
-        out.append(l); continue
-    if k >= len(M):
-        sys.exit(f'remap too short at {l}')
-    f, w = [x.strip() for x in l.split('|')], M[k]
-    k += 1
-    if f[1].isupper() and not re.fullmatch(r'[A-Z]\d+', f[1]):
-        assert w == '=', (k, w, l); out.append(l); continue
-    m = re.fullmatch(r'(\d+)(w|W|f|L|R|@([\d.]+),([\d.]+)\*([\d.]+))', w)
-    assert m, (k, w, l)
-    n, caps = f'{P}{int(m[1]):03d}', f[5]
-    sp = [int(x) for x in re.findall(r'::s(\d)', caps)]
-    lr = H.get(n, [])
-    caps = caps.replace('>:', 'v:').replace('>+:', 'v+:').replace('<:', 'v:')
-    if n in ('T051', 'T094', 'T096'):
-        caps = caps.replace('B^:', 'Bv:')
-    up = '^:' in caps or '^+:' in caps or re.search(r'::[a-zA-Z]+v?>?:', caps) is None
-    i = seen[n] = seen.get(n, 0) + 1
-    spk = ''
-    if sp:
-        a = re.findall(r'(\w+)@([\d.]+)\*(\d+)', f[3])[sp[0]]
-        side = m[2] if m[2] in 'LR' else 'L' if len(lr) < 2 or float(a[1]) < .5 else 'R'
-        if n + side in MO:
-            q = lr[0] if side == 'L' else lr[-1]
-            spk, caps = f'talk@{n}{side}', re.sub(r'::s\d', '::s0', caps)
-            cam = 'w*1' if m[2] == 'W' else f'{q[0] + (.1 if side == 'L' else -.1):.3f},{q[1] + .05:.3f}*1.55'
-        else:
-            miss.append((n + side, 'mouth'))
-    if not spk:
-        if m[2] in 'fLR' and not lr:
-            miss.append((n, w)); m2 = 'w'
-        else:
-            m2 = m[2][0]
-        if m2 in 'wW':
-            cam = ('w*1.0>w*1.1', 'w*1.14>w*1.02')[i % 2 == 0]
-        elif m2 == '@':
-            x, y, z = map(float, m.groups()[2:])
-            cam = f'{x},{y}*{z * .92:.2f}>{x},{y}*{z * 1.08:.2f}' if i % 2 else f'{x},{y}*{z * 1.08:.2f}>{x},{y}*{z * .92:.2f}'
-        else:
-            q = max(lr, key=lambda q: q[2]) if m2 == 'f' else lr[0] if m2 == 'L' else lr[-1]
-            z = min(2.3, max(1.25, .15 / q[2]))
-            y = q[1] + (-.13 if up else .16) / z
-            cam = f"{q[0]:.3f},{max(0, y):.3f}*{z * .94:.2f}>{q[0]:.3f},{max(0, y):.3f}*{z * 1.08:.2f}"
-    fx = ','.join(x for x in f[4].split(',') if x.strip() and not (x.strip() == 'snow' and n in ('T110', 'T113', 'T094', 'T112')))
-    out.append(f'{f[0]} | {n} | {cam} | {spk} | {fx} | {caps}')
-assert k == len(M), (k, len(M))
-open('shots.txt', 'w', encoding='utf8', newline='\n').write('\n'.join(out))
-print(k, 'shots;', len(seen), 'pictures used; most used', sorted(seen.items(), key=lambda x: -x[1])[:6], '; unused', [n for n in F if n not in seen], '; no face found', miss)
+print(len(F), 'pictures')

@@ -287,7 +287,9 @@ _font, _spr = {}, {}
 
 
 def font(s):
-    return _font.setdefault(s, ImageFont.truetype(FONT, s))
+    if s not in _font:
+        _font[s] = ImageFont.truetype(FONT, s)
+    return _font[s]
 
 
 def sprite(txt, size, col):
