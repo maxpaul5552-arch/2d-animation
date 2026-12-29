@@ -1,0 +1,46 @@
+name: Render a new episode
+# For every episode made from now on. repeatcheck.py must say OK before any part is rendered.
+# Pictures only. The finished film, music and sound effects stay on the PC; the pieces are deleted after a day.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode folder, for example nokia-2d'
+        required: true
+      parts:
+        description: 'JSON list of parts to render'
+        default: '[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]'
+permissions:
+  contents: read
+env:
+  EP: ${{ inputs.episode }}
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[[ "$EP" =~ ^[a-z0-9-]+$ && -f "$EP/film.py" ]]'
+        shell: bash
+      - run: git lfs pull --include "$EP/chars/**,$EP/audio/**,$EP/textpack.npz,$EP/maps/**,henry-ford-3d/maps/**"
+      - run: pip install numpy opencv-python-headless pillow
+      - run: python gate.py "$EP"
+      - run: tar cf assets.tar "$EP" gate.py repeatcheck.py henry-ford-3d/engine.py henry-ford-3d/scenes/faces.json henry-ford-3d/maps
+      - uses: actions/upload-artifact@v4
+        with: {name: assets, path: assets.tar, retention-days: 1, compression-level: 0}
+  render:
+    needs: assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts) }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: assets}
+      - run: tar xf assets.tar
+      - run: pip install numpy opencv-python-headless pillow
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: cd "$EP" && mkdir -p out && python film.py check && python film.py part ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'part-${{ matrix.part }}', path: '${{ inputs.episode }}/out/seg_*.mp4', retention-days: 1, compression-level: 0}

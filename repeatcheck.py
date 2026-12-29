@@ -46,6 +46,10 @@ if act < len(shots) * .2:
 avg = shots[-1][1] / len(shots)
 if avg > 3.1:
     bad.append(f'{avg:.1f} s per shot on average (3.1 at most)')
+f = f'{ep}/sfx.txt'
+snd = sum(bool(l.strip()) and l.lstrip()[0] != '#' for l in open(f, encoding='utf8')) / (shots[-1][1] / 60) if os.path.exists(f) else 0
+if snd < 12:
+    bad.append(f'{snd:.0f} sound effects a minute (12 at least, 18 is the goal)')
 print(f'{len(g)} drawn shots, {act} with characters, {avg:.2f} s per shot, ' + 'pictures that return: ' + str(sum(any(shots[j][0] - shots[i][1] > 12 for i, j in zip(v, v[1:])) for v in use.values())))
 print(f'{len(shots)} shots, {len(use)} pictures, {len(shots) / max(1, len(use)):.1f} shots per picture, {len(old)} older pictures compared')
 print('\n'.join(bad) if bad else 'OK')

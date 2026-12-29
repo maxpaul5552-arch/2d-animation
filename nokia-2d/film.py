@@ -473,6 +473,10 @@ def one(j):
 
 if __name__ == '__main__':
     c = sys.argv[1]
+    if c == 'part' or c == 'render' and (len(sys.argv) < 4 or float(sys.argv[3]) - float(sys.argv[2]) > 180):     # tests of up to 3 minutes stay free
+        sys.path.append(os.path.join(HERE, '..'))
+        import gate
+        gate.require(HERE)
     if c == 'check':
         P, bad = load()
         n = sum(map(len, P.values()))

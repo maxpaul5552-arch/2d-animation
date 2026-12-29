@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: git lfs pull --include "buffett-2d/chars/**,buffett-2d/audio/**,buffett-2d/textpack.npz,henry-ford-3d/maps/**"
-      - run: tar cf assets.tar buffett-2d henry-ford-3d/engine.py henry-ford-3d/scenes/faces.json henry-ford-3d/maps
+      - run: tar cf assets.tar buffett-2d gate.py henry-ford-3d/engine.py henry-ford-3d/scenes/faces.json henry-ford-3d/maps
       - uses: actions/upload-artifact@v4
         with: {name: assets, path: assets.tar, retention-days: 1, compression-level: 0}
   render:
